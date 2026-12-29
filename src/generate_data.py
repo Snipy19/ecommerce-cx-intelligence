@@ -271,7 +271,7 @@ POLICY_KB = [
         ],
         "recommended_channel": "WhatsApp Proactive Alert + App Chat",
         "tone": "Empathetic, transparent, proactive with concrete ETA",
-        "reply_template": "We're sorry for the delay on your order {order_id} ({product}). Per our Late Delivery SOP (POL-01), we have raised a priority trace with our courier hub and requested an expedited delivery slot. You will receive a live tracking update within 24 hours; if the delay exceeds 72 hours past your promised date, you may cancel for a full instant refund or accept a goodwill credit. We're closely tracking this until delivered.",
+        "reply_template": "We can request a courier trace for {order_id} and confirm the next delivery update after checking tracking.",
     },
     {
         "policy_id": "POL-02",
@@ -287,7 +287,7 @@ POLICY_KB = [
         ],
         "recommended_channel": "App Chat / Call (for high-value orders)",
         "tone": "Apologetic, accountable, action-first",
-        "reply_template": "We sincerely apologize for sending the wrong item for order {order_id} ({product}). Under our Mis-Pick Resolution Policy (POL-02), please upload a quick photo of the received item and the outer package barcode label. Once verified, we will prioritize a free doorstep pickup and immediately process either a replacement dispatch or a full refund—no waiting on standard QC cycles.",
+        "reply_template": "Please share the received item and package barcode for {order_id}. An agent can verify the mismatch and review replacement or refund eligibility.",
     },
     {
         "policy_id": "POL-03",
@@ -303,7 +303,7 @@ POLICY_KB = [
         ],
         "recommended_channel": "WhatsApp / Email (with ARN/UTR receipt)",
         "tone": "Reassuring, precise, transparent with dates and reference IDs",
-        "reply_template": "We understand how frustrating it is to wait for your refund on order {order_id}. Under our Refund Escalation SOP (POL-03), we are checking the settlement status with our payments team right away and will share your bank ARN/UTR tracking reference within 12 hours. If the bank transfer has stalled, we can also trigger an expedited re-attempt or instant wallet credit—just let us know your preference.",
+        "reply_template": "We can check the settlement status for {order_id} and request a tracking reference if the payment provider has issued one.",
     },
     {
         "policy_id": "POL-04",
@@ -319,7 +319,7 @@ POLICY_KB = [
         ],
         "recommended_channel": "App Self-Serve Flow / App Chat",
         "tone": "Helpful, solution-oriented, friction-free",
-        "reply_template": "Sorry the fit on your {product} (order {order_id}) wasn't right! Per our Size & Fit Policy (POL-04), you can book a free doorstep size exchange within 14 days as long as original tags are intact. If your preferred size is currently out of stock, we can process an easy return and full refund right away. We've also logged your fit feedback to improve this brand's size chart.",
+        "reply_template": "Please confirm the size and tag condition of {product} for {order_id}. We can check exchange eligibility and stock.",
     },
     {
         "policy_id": "POL-05",
@@ -335,7 +335,7 @@ POLICY_KB = [
         ],
         "recommended_channel": "App Chat / Email",
         "tone": "Empathetic, quality-committed, decisive",
-        "reply_template": "We're really sorry your {product} (order {order_id}) arrived with a quality issue/damage. Under our Defective Merchandise Policy (POL-05), please share 1–2 quick photos of the defect so we can immediately approve a free replacement or full refund. We are also logging this batch ID with our Quality Assurance team to prevent it from happening again.",
+        "reply_template": "Please share a photo of the defect in {product} for {order_id}. An agent can verify the issue and review replacement options.",
     },
     {
         "policy_id": "POL-06",
@@ -351,7 +351,7 @@ POLICY_KB = [
         ],
         "recommended_channel": "App Chat / Call",
         "tone": "Calm, structured, trustworthy",
-        "reply_template": "We're sorry part of your order {order_id} ({product}) appears missing. Per our Partial Shipment Policy (POL-06), we are immediately verifying warehouse pack-weight records and confirming whether your order shipped in multiple parcels. Please share a quick photo of the outer package if available—we will complete verification and initiate a refund or replacement within 24 hours.",
+        "reply_template": "Please share a photo of the package for {order_id}. We can check split shipments and packing records before confirming the next step.",
     },
     {
         "policy_id": "POL-07",
@@ -367,7 +367,7 @@ POLICY_KB = [
         ],
         "recommended_channel": "Call / Priority App Chat",
         "tone": "Urgent, calm, financially reassuring",
-        "reply_template": "We understand duplicate or failed payment debits are stressful—this is marked high priority for order {order_id}. Under our Payment Reconciliation SOP (POL-07), pending debits on failed checkouts usually auto-reverse within 24–48 hours (UPI) or 3–5 business days (cards). Please confirm your UPI/bank reference ID so our FinOps team can verify the gateway log and push an immediate reversal if captured.",
+        "reply_template": "Please provide the payment reference for {order_id}. FinOps can verify duplicate capture and review reversal eligibility.",
     },
     {
         "policy_id": "POL-08",
@@ -383,7 +383,7 @@ POLICY_KB = [
         ],
         "recommended_channel": "WhatsApp / SMS + App Chat",
         "tone": "Apologetic, convenient, proactive",
-        "reply_template": "Sorry for the repeated pickup trouble on order {order_id} ({product})! Per our Pickup Recovery SOP (POL-08), we have automatically extended your return window by 7 days so you won't lose eligibility, and scheduled a prioritized pickup slot with confirmed OTP alerts. Please confirm your preferred time slot and landmark so our partner reaches you without fail.",
+        "reply_template": "Please confirm your pickup slot and landmark for {order_id}. An agent can check carrier availability and whether the return window needs extending.",
     },
     {
         "policy_id": "POL-09",
@@ -399,7 +399,7 @@ POLICY_KB = [
         ],
         "recommended_channel": "App Chat / Push Notification",
         "tone": "Prompt, direct, honest about fulfillment stage",
-        "reply_template": "We've checked the fulfillment status for order {order_id} ({product}). Under our Cancellation Policy (POL-09), orders not yet handed to the courier can be cancelled immediately with a full refund. If the parcel is already dispatched, you can simply refuse it at delivery and your full prepaid refund will trigger automatically once it scans back to our hub.",
+        "reply_template": "We can check the dispatch status for {order_id} and confirm which cancellation options are available.",
     },
     {
         "policy_id": "POL-10",
@@ -415,7 +415,7 @@ POLICY_KB = [
         ],
         "recommended_channel": "App Chat / Email",
         "tone": "Clear, fair, concise",
-        "reply_template": "Thank you for flagging the coupon issue on order {order_id}. Under our Promo Policy (POL-10), we are verifying the exact cart eligibility and offer terms (minimum value, brand inclusion, and payment method). If the discount was dropped due to a checkout display mismatch, we'll credit the exact difference straight to your wallet.",
+        "reply_template": "Please share the offer and cart details for {order_id}. We can check eligibility and review the price difference.",
     },
     {
         "policy_id": "POL-11",
@@ -431,7 +431,7 @@ POLICY_KB = [
         ],
         "recommended_channel": "Email + Senior Agent Callback",
         "tone": "Serious, neutral, respectful, evidence-based",
-        "reply_template": "Thank you for bringing this serious concern regarding order {order_id} ({product}) to our attention. Under our Authenticity & Dispute Escalation SOP (POL-11), I have escalated your case directly to our senior Trust & Safety Dispute Desk. Please reply with photos of the product label/batch code (and unboxing video if available) so we can complete a thorough review within 48 hours and ensure a fair resolution.",
+        "reply_template": "Please share photos of the label and batch code for {order_id}. A specialist can review the authenticity concern.",
     },
     {
         "policy_id": "POL-12",
@@ -447,7 +447,7 @@ POLICY_KB = [
         ],
         "recommended_channel": "App Chat / Self-Serve FAQ",
         "tone": "Friendly, informative, crystal clear",
-        "reply_template": "Happy to clarify your wallet and loyalty points query! Per our Loyalty Policy (POL-12), reward points credit automatically once an order's return window closes. Please note that promotional store credits have an expiry window and apply directly at checkout, while refunded cash credits can be used immediately or traced back to source. I'm checking your ledger now to confirm the exact balance.",
+        "reply_template": "Please confirm the wallet entry for {order_id}. An agent can review the ledger, credit type and expiry date.",
     },
 ]
 

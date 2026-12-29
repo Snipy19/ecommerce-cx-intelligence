@@ -1,7 +1,7 @@
 """Offline Grounded RAG Draft-Reply & SOP Copilot.
 
 Retrieves verified policies from data/raw/policy_kb.json using TF-IDF cosine
-similarity (deterministic, zero hallucination, zero paid API keys required),
+similarity (deterministic policy templates),
 combines them with predicted intent/sentiment/urgency, and generates an
 agent-ready response brief with explicit policy citations and escalation flags.
 
