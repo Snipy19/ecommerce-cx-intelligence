@@ -190,7 +190,7 @@ def build_powerbi_and_evidence_packs() -> dict:
                 f"- **Metric:** {r['metric_name']}\n"
                 f"- **Treated Pre → Post:** {r['treat_pre_pct']}% → {r['treat_post_pct']}%\n"
                 f"- **Control Pre → Post:** {r['ctrl_pre_pct']}% → {r['ctrl_post_pct']}%\n"
-                f"- **Difference-in-Differences (DiD) Impact:** **{r['did_impact_pp']:+.2f} pp**"
+                f"- **Difference-in-Differences (DiD) contrast:** **{r['did_impact_pp']:+.2f} pp**"
             )
 
         md = f"""# Incident Evidence Pack — {gt.incident_id}: {gt.incident_name}
@@ -210,10 +210,10 @@ def build_powerbi_and_evidence_packs() -> dict:
 | **Peak Modified Z-Score** | `{ev.get('peak_modified_z')}` |
 | **Estimated Excess Cost at Risk** | **₹{ev.get('est_cost_at_risk_inr', 0):,.0f}** |
 
-## Root Cause Summary
+## Scenario explanation supplied by the simulator
 {gt.root_cause}
 
-## Post-Fix Impact (Difference-in-Differences)
+## Simulated recovery (Difference-in-Differences)
 {did_section}
 
 ## Recommended Playbook

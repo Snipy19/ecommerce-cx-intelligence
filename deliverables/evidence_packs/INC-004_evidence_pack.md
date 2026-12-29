@@ -12,17 +12,17 @@
 | **Detected?** | YES |
 | **First Alert Date** | `2026-10-22` (lag: **0 days**) |
 | **Days Faster vs Monthly Review** | **9 days** |
-| **Peak Modified Z-Score** | `14.31` |
-| **Estimated Excess Cost at Risk** | **₹94,900** |
+| **Peak Modified Z-Score** | `10.39` |
+| **Estimated Excess Cost at Risk** | **₹83,483** |
 
-## Root Cause Summary
+## Scenario explanation supplied by the simulator
 Diwali volume surge overwhelmed regional 3PL line-haul and reverse-pickup capacity in Tier-2 and Tier-3 hubs.
 
-## Post-Fix Impact (Difference-in-Differences)
+## Simulated recovery (Difference-in-Differences)
 - **Metric:** Tier-2/3 Late Delivery/Pickup Share (%)
 - **Treated Pre → Post:** 59.96% → 24.04%
 - **Control Pre → Post:** 24.69% → 26.59%
-- **Difference-in-Differences (DiD) Impact:** **-37.82 pp**
+- **Difference-in-Differences (DiD) contrast:** **-37.82 pp**
 
 ## Recommended Playbook
 1. **Immediate Containment (0–24h):** Route matching incoming tickets to priority queue with Grounded RAG SOP citations.

@@ -12,17 +12,17 @@
 | **Detected?** | YES |
 | **First Alert Date** | `2026-10-02` (lag: **0 days**) |
 | **Days Faster vs Monthly Review** | **29 days** |
-| **Peak Modified Z-Score** | `9.58` |
-| **Estimated Excess Cost at Risk** | **₹38,154** |
+| **Peak Modified Z-Score** | `8.57` |
+| **Estimated Excess Cost at Risk** | **₹33,166** |
 
-## Root Cause Summary
+## Scenario explanation supplied by the simulator
 UPI/card settlement webhook retry bug delayed automated refunds and caused duplicate debit authorizations.
 
-## Post-Fix Impact (Difference-in-Differences)
+## Simulated recovery (Difference-in-Differences)
 - **Metric:** Prepaid Refund SLA Breach (%)
 - **Treated Pre → Post:** 76.34% → 20.97%
 - **Control Pre → Post:** 32.49% → 34.64%
-- **Difference-in-Differences (DiD) Impact:** **-57.52 pp**
+- **Difference-in-Differences (DiD) contrast:** **-57.52 pp**
 
 ## Recommended Playbook
 1. **Immediate Containment (0–24h):** Route matching incoming tickets to priority queue with Grounded RAG SOP citations.

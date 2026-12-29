@@ -13,16 +13,16 @@
 | **First Alert Date** | `2026-08-10` (lag: **0 days**) |
 | **Days Faster vs Monthly Review** | **21 days** |
 | **Peak Modified Z-Score** | `14.84` |
-| **Estimated Excess Cost at Risk** | **₹27,143** |
+| **Estimated Excess Cost at Risk** | **₹23,049** |
 
-## Root Cause Summary
+## Scenario explanation supplied by the simulator
 Faulty barcode scanner on Mumbai warehouse packing lane B caused SKU swaps and omitted add-on items across multiple brands.
 
-## Post-Fix Impact (Difference-in-Differences)
+## Simulated recovery (Difference-in-Differences)
 - **Metric:** WH-BOM Wrong/Missing Item Share (%)
 - **Treated Pre → Post:** 60.68% → 6.07%
 - **Control Pre → Post:** 11.41% → 12.01%
-- **Difference-in-Differences (DiD) Impact:** **-55.21 pp**
+- **Difference-in-Differences (DiD) contrast:** **-55.21 pp**
 
 ## Recommended Playbook
 1. **Immediate Containment (0–24h):** Route matching incoming tickets to priority queue with Grounded RAG SOP citations.
