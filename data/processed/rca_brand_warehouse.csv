@@ -1,74 +1,4 @@
 warehouse_id,warehouse_name,brand_name,business_type,intent_category,tickets,disputes,support_cost_inr,sla_breach_pct,avg_csat
-WH-HYD,Hyderabad Shamshabad Hub,DewDrop,Beauty,Return Pickup Failed,23,0.0,2603.0,39.13,3.43
-WH-HYD,Hyderabad Shamshabad Hub,AuraGlow,Beauty,Refund Delay,12,0.0,1498.0,50.0,2.92
-WH-BLR,Bengaluru Hoskote Hub,BrassAndCo,Accessories,Late Delivery,59,1.0,7851.0,45.76,3.15
-WH-DEL,Delhi NCR Hub,KoraStudio,Apparel,Size / Fit Issue,21,1.0,2683.0,42.86,2.81
-WH-CCU,Kolkata Uluberia Hub,AetherWear,Apparel,Size / Fit Issue,8,0.0,1124.0,50.0,3.13
-WH-BOM,Mumbai Bhiwandi Hub,ThreadLoom,Apparel,Coupon / Promo Issue,15,0.0,1921.0,46.67,3.53
-WH-HYD,Hyderabad Shamshabad Hub,AuraGlow,Beauty,Return Pickup Failed,14,2.0,1471.0,28.57,3.5
-WH-DEL,Delhi NCR Hub,KoraStudio,Apparel,Late Delivery,41,0.0,5017.0,36.59,3.17
-WH-HYD,Hyderabad Shamshabad Hub,UrbanSutra,Apparel,Counterfeit / Dispute,5,4.0,583.0,20.0,3.6
-WH-CCU,Kolkata Uluberia Hub,CloudStep,Footwear,Damaged / Quality Defect,14,2.0,2365.0,71.43,2.57
-WH-CCU,Kolkata Uluberia Hub,AetherWear,Apparel,Late Delivery,20,1.0,2469.0,40.0,3.1
-WH-BOM,Mumbai Bhiwandi Hub,AuraGlow,Beauty,Wrong Item Delivered,29,4.0,3580.0,44.83,3.03
-WH-BOM,Mumbai Bhiwandi Hub,KoraStudio,Apparel,Size / Fit Issue,16,2.0,1606.0,18.75,3.56
-WH-DEL,Delhi NCR Hub,LuxeTint,Beauty,Refund Delay,37,3.0,4867.0,43.24,2.97
-WH-BLR,Bengaluru Hoskote Hub,VelvetKnot,Apparel,Size / Fit Issue,38,1.0,4277.0,26.32,3.5
-WH-DEL,Delhi NCR Hub,CarryEdge,Accessories,Damaged / Quality Defect,23,5.0,2344.0,30.43,3.35
-WH-BOM,Mumbai Bhiwandi Hub,BrassAndCo,Accessories,Damaged / Quality Defect,25,7.0,2796.0,28.0,3.08
-WH-BLR,Bengaluru Hoskote Hub,VelvetKnot,Apparel,Late Delivery,32,1.0,4417.0,59.38,2.69
-WH-BOM,Mumbai Bhiwandi Hub,BlinkBits,Accessories,Return Pickup Failed,30,1.0,3653.0,43.33,3.27
-WH-DEL,Delhi NCR Hub,CloudStep,Footwear,Size / Fit Issue,34,1.0,4066.0,44.12,2.97
-WH-DEL,Delhi NCR Hub,AuraGlow,Beauty,Order Cancellation Issue,17,0.0,1588.0,35.29,3.35
-WH-BLR,Bengaluru Hoskote Hub,CloudStep,Footwear,Damaged / Quality Defect,24,1.0,3440.0,45.83,2.71
-WH-CCU,Kolkata Uluberia Hub,DewDrop,Beauty,Size / Fit Issue,24,1.0,2714.0,16.67,3.29
-WH-BLR,Bengaluru Hoskote Hub,BrassAndCo,Accessories,Size / Fit Issue,44,2.0,5343.0,31.82,3.07
-WH-HYD,Hyderabad Shamshabad Hub,ThreadLoom,Apparel,Refund Delay,23,1.0,2772.0,21.74,3.35
-WH-BOM,Mumbai Bhiwandi Hub,KoraStudio,Apparel,Missing Item,14,0.0,1846.0,42.86,2.93
-WH-BOM,Mumbai Bhiwandi Hub,BlinkBits,Accessories,Refund Delay,37,4.0,4645.0,45.95,3.0
-WH-HYD,Hyderabad Shamshabad Hub,CloudStep,Footwear,Damaged / Quality Defect,16,5.0,1670.0,12.5,3.38
-WH-BLR,Bengaluru Hoskote Hub,DewDrop,Beauty,Refund Delay,34,2.0,4960.0,47.06,2.71
-WH-HYD,Hyderabad Shamshabad Hub,DewDrop,Beauty,Refund Delay,17,0.0,1985.0,35.29,3.24
-WH-HYD,Hyderabad Shamshabad Hub,BrassAndCo,Accessories,Refund Delay,24,0.0,3088.0,50.0,2.75
-WH-HYD,Hyderabad Shamshabad Hub,BrassAndCo,Accessories,Return Pickup Failed,16,2.0,2080.0,50.0,3.0
-WH-DEL,Delhi NCR Hub,CloudStep,Footwear,Missing Item,16,3.0,2047.0,43.75,2.88
-WH-BOM,Mumbai Bhiwandi Hub,PeakWalk,Footwear,Payment / Double Charge,17,2.0,2137.0,47.06,2.94
-WH-BOM,Mumbai Bhiwandi Hub,DewDrop,Beauty,Counterfeit / Dispute,10,8.0,1232.0,30.0,2.7
-WH-DEL,Delhi NCR Hub,BlinkBits,Accessories,Payment / Double Charge,20,2.0,2309.0,35.0,3.3
-WH-DEL,Delhi NCR Hub,LuxeTint,Beauty,Return Pickup Failed,35,1.0,4063.0,37.14,3.23
-WH-BOM,Mumbai Bhiwandi Hub,AuraGlow,Beauty,Wallet / Loyalty Query,16,3.0,2222.0,50.0,3.06
-WH-DEL,Delhi NCR Hub,AetherWear,Apparel,Size / Fit Issue,16,1.0,1987.0,43.75,3.0
-WH-DEL,Delhi NCR Hub,TickTheory,Accessories,Wrong Item Delivered,20,4.0,2625.0,35.0,2.75
-WH-CCU,Kolkata Uluberia Hub,DewDrop,Beauty,Late Delivery,11,1.0,1443.0,36.36,3.45
-WH-BLR,Bengaluru Hoskote Hub,DewDrop,Beauty,Return Pickup Failed,18,1.0,2367.0,44.44,2.78
-WH-CCU,Kolkata Uluberia Hub,PeakWalk,Footwear,Wrong Item Delivered,18,7.0,1970.0,33.33,3.06
-WH-BOM,Mumbai Bhiwandi Hub,TickTheory,Accessories,Coupon / Promo Issue,15,0.0,1849.0,40.0,3.53
-WH-CCU,Kolkata Uluberia Hub,VelvetKnot,Apparel,Order Cancellation Issue,10,0.0,851.0,20.0,3.2
-WH-DEL,Delhi NCR Hub,CloudStep,Footwear,Late Delivery,38,1.0,4728.0,47.37,3.0
-WH-CCU,Kolkata Uluberia Hub,AetherWear,Apparel,Missing Item,6,0.0,769.0,33.33,2.83
-WH-BLR,Bengaluru Hoskote Hub,UrbanSutra,Apparel,Damaged / Quality Defect,22,6.0,2527.0,27.27,3.05
-WH-HYD,Hyderabad Shamshabad Hub,SoleCraft,Footwear,Coupon / Promo Issue,9,0.0,882.0,33.33,3.44
-WH-HYD,Hyderabad Shamshabad Hub,StrideLab,Footwear,Return Pickup Failed,18,1.0,1770.0,16.67,3.39
-WH-DEL,Delhi NCR Hub,AuraGlow,Beauty,Counterfeit / Dispute,10,10.0,1120.0,10.0,3.5
-WH-DEL,Delhi NCR Hub,TickTheory,Accessories,Wallet / Loyalty Query,11,1.0,1211.0,36.36,3.09
-WH-HYD,Hyderabad Shamshabad Hub,StrideLab,Footwear,Refund Delay,10,1.0,831.0,30.0,3.3
-WH-HYD,Hyderabad Shamshabad Hub,UrbanSutra,Apparel,Order Cancellation Issue,10,0.0,1096.0,40.0,3.6
-WH-CCU,Kolkata Uluberia Hub,PeakWalk,Footwear,Wallet / Loyalty Query,12,1.0,1585.0,41.67,3.5
-WH-DEL,Delhi NCR Hub,AetherWear,Apparel,Late Delivery,34,3.0,4007.0,41.18,3.18
-WH-BLR,Bengaluru Hoskote Hub,IndigoNest,Apparel,Damaged / Quality Defect,18,5.0,1970.0,22.22,3.22
-WH-BOM,Mumbai Bhiwandi Hub,KoraStudio,Apparel,Late Delivery,30,1.0,3855.0,50.0,3.03
-WH-HYD,Hyderabad Shamshabad Hub,IndigoNest,Apparel,Payment / Double Charge,8,2.0,902.0,37.5,2.88
-WH-DEL,Delhi NCR Hub,KoraStudio,Apparel,Missing Item,7,3.0,974.0,57.14,2.43
-WH-CCU,Kolkata Uluberia Hub,PureBotanica,Beauty,Payment / Double Charge,6,3.0,861.0,66.67,2.67
-WH-HYD,Hyderabad Shamshabad Hub,ThreadLoom,Apparel,Return Pickup Failed,22,1.0,2586.0,45.45,3.05
-WH-BLR,Bengaluru Hoskote Hub,BrassAndCo,Accessories,Missing Item,12,2.0,1668.0,50.0,2.75
-WH-BOM,Mumbai Bhiwandi Hub,DewDrop,Beauty,Order Cancellation Issue,9,2.0,1364.0,55.56,3.56
-WH-BLR,Bengaluru Hoskote Hub,TickTheory,Accessories,Order Cancellation Issue,13,2.0,1430.0,38.46,3.46
-WH-BLR,Bengaluru Hoskote Hub,TickTheory,Accessories,Counterfeit / Dispute,6,5.0,855.0,33.33,3.0
-WH-BLR,Bengaluru Hoskote Hub,VelvetKnot,Apparel,Missing Item,8,1.0,1026.0,25.0,3.25
-WH-CCU,Kolkata Uluberia Hub,DewDrop,Beauty,Missing Item,3,1.0,393.0,0.0,3.0
-WH-DEL,Delhi NCR Hub,AetherWear,Apparel,Missing Item,5,1.0,762.0,20.0,3.2
-WH-CCU,Kolkata Uluberia Hub,VelvetKnot,Apparel,Counterfeit / Dispute,2,1.0,460.0,50.0,2.5
 WH-BOM,Mumbai Bhiwandi Hub,BlinkBits,Accessories,Wallet / Loyalty Query,21,2.0,2031.0,33.33,3.95
 WH-DEL,Delhi NCR Hub,PureBotanica,Beauty,Size / Fit Issue,27,5.0,3310.0,40.74,3.07
 WH-BOM,Mumbai Bhiwandi Hub,VelvetKnot,Apparel,Missing Item,18,5.0,2864.0,55.56,2.89
@@ -155,250 +85,63 @@ WH-BLR,Bengaluru Hoskote Hub,AuraGlow,Beauty,Coupon / Promo Issue,7,0.0,677.0,28
 WH-CCU,Kolkata Uluberia Hub,TickTheory,Accessories,Missing Item,7,1.0,713.0,28.57,3.0
 WH-BLR,Bengaluru Hoskote Hub,DewDrop,Beauty,Wrong Item Delivered,12,3.0,1206.0,25.0,3.5
 WH-BOM,Mumbai Bhiwandi Hub,StrideLab,Footwear,Counterfeit / Dispute,6,4.0,687.0,16.67,3.67
-WH-DEL,Delhi NCR Hub,SoleCraft,Footwear,Counterfeit / Dispute,8,7.0,881.0,25.0,2.88
-WH-BLR,Bengaluru Hoskote Hub,IndigoNest,Apparel,Wallet / Loyalty Query,11,0.0,1110.0,27.27,3.64
-WH-BOM,Mumbai Bhiwandi Hub,AetherWear,Apparel,Late Delivery,39,3.0,4442.0,35.9,3.18
-WH-BOM,Mumbai Bhiwandi Hub,CarryEdge,Accessories,Return Pickup Failed,29,1.0,3774.0,41.38,3.14
-WH-DEL,Delhi NCR Hub,CarryEdge,Accessories,Wallet / Loyalty Query,15,0.0,1639.0,13.33,3.4
-WH-DEL,Delhi NCR Hub,TickTheory,Accessories,Damaged / Quality Defect,25,5.0,3192.0,40.0,3.0
-WH-BOM,Mumbai Bhiwandi Hub,PureBotanica,Beauty,Return Pickup Failed,23,2.0,3172.0,52.17,3.09
-WH-BOM,Mumbai Bhiwandi Hub,UrbanSutra,Apparel,Size / Fit Issue,22,1.0,3019.0,50.0,3.0
-WH-BOM,Mumbai Bhiwandi Hub,BrassAndCo,Accessories,Wrong Item Delivered,39,10.0,4834.0,28.21,3.03
-WH-DEL,Delhi NCR Hub,ThreadLoom,Apparel,Refund Delay,34,3.0,4048.0,32.35,3.29
-WH-BOM,Mumbai Bhiwandi Hub,BrassAndCo,Accessories,Wallet / Loyalty Query,16,1.0,2418.0,37.5,3.63
-WH-BOM,Mumbai Bhiwandi Hub,CarryEdge,Accessories,Refund Delay,35,2.0,4454.0,40.0,3.09
-WH-CCU,Kolkata Uluberia Hub,BrassAndCo,Accessories,Payment / Double Charge,14,6.0,1715.0,35.71,3.0
-WH-BLR,Bengaluru Hoskote Hub,PeakWalk,Footwear,Late Delivery,48,3.0,5843.0,37.5,3.04
-WH-BLR,Bengaluru Hoskote Hub,AuraGlow,Beauty,Payment / Double Charge,21,4.0,2102.0,38.1,3.0
-WH-CCU,Kolkata Uluberia Hub,SoleCraft,Footwear,Size / Fit Issue,27,1.0,2609.0,29.63,3.41
-WH-BOM,Mumbai Bhiwandi Hub,AuraGlow,Beauty,Damaged / Quality Defect,28,5.0,3519.0,35.71,3.04
-WH-DEL,Delhi NCR Hub,CarryEdge,Accessories,Wrong Item Delivered,19,2.0,2348.0,26.32,2.89
-WH-BOM,Mumbai Bhiwandi Hub,PureBotanica,Beauty,Refund Delay,19,0.0,2586.0,52.63,2.79
-WH-BLR,Bengaluru Hoskote Hub,PeakWalk,Footwear,Size / Fit Issue,47,1.0,6015.0,38.3,3.21
-WH-BLR,Bengaluru Hoskote Hub,CloudStep,Footwear,Wallet / Loyalty Query,21,0.0,2452.0,42.86,3.33
-WH-CCU,Kolkata Uluberia Hub,CloudStep,Footwear,Wrong Item Delivered,17,3.0,2235.0,35.29,2.94
-WH-BOM,Mumbai Bhiwandi Hub,AetherWear,Apparel,Size / Fit Issue,27,1.0,3397.0,33.33,3.07
-WH-DEL,Delhi NCR Hub,ThreadLoom,Apparel,Return Pickup Failed,31,1.0,3504.0,38.71,3.32
-WH-DEL,Delhi NCR Hub,UrbanSutra,Apparel,Refund Delay,32,0.0,4390.0,40.63,2.97
-WH-BLR,Bengaluru Hoskote Hub,ThreadLoom,Apparel,Payment / Double Charge,20,4.0,2108.0,25.0,3.05
-WH-BLR,Bengaluru Hoskote Hub,KoraStudio,Apparel,Coupon / Promo Issue,12,0.0,1934.0,66.67,2.92
-WH-CCU,Kolkata Uluberia Hub,KoraStudio,Apparel,Coupon / Promo Issue,8,0.0,909.0,25.0,3.75
-WH-BOM,Mumbai Bhiwandi Hub,UrbanSutra,Apparel,Late Delivery,39,2.0,5038.0,41.03,3.13
-WH-CCU,Kolkata Uluberia Hub,SoleCraft,Footwear,Late Delivery,31,1.0,4283.0,38.71,3.13
-WH-BLR,Bengaluru Hoskote Hub,CloudStep,Footwear,Wrong Item Delivered,16,2.0,1975.0,31.25,2.94
-WH-BOM,Mumbai Bhiwandi Hub,AetherWear,Apparel,Missing Item,19,6.0,1641.0,21.05,3.42
-WH-BLR,Bengaluru Hoskote Hub,UrbanSutra,Apparel,Wallet / Loyalty Query,10,0.0,1338.0,30.0,3.7
-WH-DEL,Delhi NCR Hub,StrideLab,Footwear,Order Cancellation Issue,12,0.0,1248.0,25.0,3.42
-WH-HYD,Hyderabad Shamshabad Hub,PureBotanica,Beauty,Missing Item,5,0.0,746.0,40.0,3.0
-WH-CCU,Kolkata Uluberia Hub,PeakWalk,Footwear,Damaged / Quality Defect,11,2.0,1424.0,36.36,2.82
-WH-HYD,Hyderabad Shamshabad Hub,PureBotanica,Beauty,Late Delivery,15,0.0,2134.0,53.33,2.6
-WH-BLR,Bengaluru Hoskote Hub,PeakWalk,Footwear,Missing Item,16,4.0,1790.0,37.5,2.88
-WH-HYD,Hyderabad Shamshabad Hub,VelvetKnot,Apparel,Return Pickup Failed,12,0.0,1339.0,25.0,3.5
-WH-CCU,Kolkata Uluberia Hub,IndigoNest,Apparel,Refund Delay,15,0.0,2442.0,53.33,3.0
-WH-BLR,Bengaluru Hoskote Hub,LuxeTint,Beauty,Payment / Double Charge,15,4.0,2024.0,46.67,2.93
-WH-HYD,Hyderabad Shamshabad Hub,BlinkBits,Accessories,Payment / Double Charge,17,4.0,2318.0,41.18,2.65
-WH-CCU,Kolkata Uluberia Hub,IndigoNest,Apparel,Return Pickup Failed,13,0.0,1831.0,61.54,2.31
-WH-CCU,Kolkata Uluberia Hub,LuxeTint,Beauty,Payment / Double Charge,18,9.0,2228.0,38.89,2.89
-WH-CCU,Kolkata Uluberia Hub,ThreadLoom,Apparel,Payment / Double Charge,14,2.0,2178.0,57.14,2.64
-WH-BLR,Bengaluru Hoskote Hub,CarryEdge,Accessories,Coupon / Promo Issue,12,1.0,1377.0,41.67,3.67
-WH-BLR,Bengaluru Hoskote Hub,IndigoNest,Apparel,Wrong Item Delivered,12,5.0,1514.0,50.0,2.75
-WH-BLR,Bengaluru Hoskote Hub,UrbanSutra,Apparel,Wrong Item Delivered,13,3.0,1331.0,30.77,3.08
-WH-CCU,Kolkata Uluberia Hub,CloudStep,Footwear,Wallet / Loyalty Query,13,0.0,1707.0,38.46,3.23
-WH-CCU,Kolkata Uluberia Hub,SoleCraft,Footwear,Missing Item,5,0.0,714.0,60.0,2.6
-WH-HYD,Hyderabad Shamshabad Hub,VelvetKnot,Apparel,Refund Delay,14,0.0,1527.0,42.86,2.64
-WH-HYD,Hyderabad Shamshabad Hub,CloudStep,Footwear,Wrong Item Delivered,20,3.0,2250.0,30.0,3.15
-WH-BLR,Bengaluru Hoskote Hub,AetherWear,Apparel,Payment / Double Charge,9,0.0,974.0,22.22,3.22
-WH-DEL,Delhi NCR Hub,SoleCraft,Footwear,Order Cancellation Issue,10,0.0,1087.0,30.0,3.5
-WH-HYD,Hyderabad Shamshabad Hub,PureBotanica,Beauty,Size / Fit Issue,15,0.0,1693.0,40.0,3.4
-WH-DEL,Delhi NCR Hub,StrideLab,Footwear,Counterfeit / Dispute,5,5.0,635.0,40.0,3.0
-WH-BOM,Mumbai Bhiwandi Hub,UrbanSutra,Apparel,Missing Item,11,2.0,1419.0,18.18,3.27
-WH-DEL,Delhi NCR Hub,UrbanSutra,Apparel,Return Pickup Failed,22,0.0,2116.0,36.36,3.45
-WH-HYD,Hyderabad Shamshabad Hub,CloudStep,Footwear,Wallet / Loyalty Query,8,0.0,862.0,50.0,3.63
-WH-CCU,Kolkata Uluberia Hub,PureBotanica,Beauty,Coupon / Promo Issue,8,1.0,943.0,37.5,2.88
-WH-HYD,Hyderabad Shamshabad Hub,LuxeTint,Beauty,Order Cancellation Issue,11,1.0,1304.0,36.36,3.27
-WH-HYD,Hyderabad Shamshabad Hub,BrassAndCo,Accessories,Damaged / Quality Defect,19,6.0,1829.0,26.32,3.37
-WH-BOM,Mumbai Bhiwandi Hub,CarryEdge,Accessories,Wrong Item Delivered,32,5.0,3687.0,25.0,3.31
-WH-BLR,Bengaluru Hoskote Hub,IndigoNest,Apparel,Return Pickup Failed,18,1.0,2348.0,50.0,3.17
-WH-HYD,Hyderabad Shamshabad Hub,CloudStep,Footwear,Refund Delay,28,0.0,3698.0,42.86,3.18
-WH-CCU,Kolkata Uluberia Hub,BlinkBits,Accessories,Late Delivery,34,1.0,4330.0,50.0,2.97
-WH-HYD,Hyderabad Shamshabad Hub,VelvetKnot,Apparel,Wallet / Loyalty Query,7,0.0,994.0,57.14,3.14
-WH-BOM,Mumbai Bhiwandi Hub,BlinkBits,Accessories,Damaged / Quality Defect,31,6.0,3881.0,29.03,3.0
-WH-BOM,Mumbai Bhiwandi Hub,PeakWalk,Footwear,Coupon / Promo Issue,15,1.0,1139.0,13.33,4.0
-WH-BLR,Bengaluru Hoskote Hub,PureBotanica,Beauty,Order Cancellation Issue,13,1.0,1500.0,38.46,3.15
-WH-BOM,Mumbai Bhiwandi Hub,BrassAndCo,Accessories,Return Pickup Failed,27,1.0,3832.0,48.15,2.96
-WH-DEL,Delhi NCR Hub,PeakWalk,Footwear,Order Cancellation Issue,26,0.0,3513.0,38.46,3.23
-WH-BLR,Bengaluru Hoskote Hub,CloudStep,Footwear,Return Pickup Failed,32,2.0,3947.0,43.75,2.78
-WH-HYD,Hyderabad Shamshabad Hub,SoleCraft,Footwear,Payment / Double Charge,17,6.0,1926.0,35.29,2.71
-WH-HYD,Hyderabad Shamshabad Hub,CloudStep,Footwear,Return Pickup Failed,23,1.0,2816.0,34.78,3.3
-WH-BLR,Bengaluru Hoskote Hub,DewDrop,Beauty,Damaged / Quality Defect,22,3.0,2807.0,40.91,3.05
-WH-HYD,Hyderabad Shamshabad Hub,DewDrop,Beauty,Damaged / Quality Defect,16,5.0,2045.0,31.25,3.0
-WH-DEL,Delhi NCR Hub,BlinkBits,Accessories,Coupon / Promo Issue,24,1.0,2597.0,33.33,3.67
-WH-HYD,Hyderabad Shamshabad Hub,ThreadLoom,Apparel,Damaged / Quality Defect,16,2.0,1566.0,31.25,3.19
-WH-BOM,Mumbai Bhiwandi Hub,ThreadLoom,Apparel,Payment / Double Charge,16,4.0,1789.0,31.25,3.31
-WH-CCU,Kolkata Uluberia Hub,CloudStep,Footwear,Return Pickup Failed,23,0.0,2970.0,52.17,3.26
-WH-DEL,Delhi NCR Hub,UrbanSutra,Apparel,Wrong Item Delivered,17,4.0,1789.0,11.76,3.47
-WH-DEL,Delhi NCR Hub,CarryEdge,Accessories,Refund Delay,34,1.0,4310.0,32.35,3.32
-WH-DEL,Delhi NCR Hub,PeakWalk,Footwear,Counterfeit / Dispute,12,10.0,1833.0,50.0,2.83
-WH-DEL,Delhi NCR Hub,VelvetKnot,Apparel,Order Cancellation Issue,13,2.0,1453.0,15.38,3.15
-WH-CCU,Kolkata Uluberia Hub,CloudStep,Footwear,Refund Delay,18,0.0,2270.0,44.44,3.17
-WH-DEL,Delhi NCR Hub,UrbanSutra,Apparel,Wallet / Loyalty Query,9,0.0,1507.0,66.67,3.22
-WH-DEL,Delhi NCR Hub,DewDrop,Beauty,Counterfeit / Dispute,5,4.0,811.0,60.0,2.6
-WH-BOM,Mumbai Bhiwandi Hub,PureBotanica,Beauty,Wallet / Loyalty Query,10,0.0,1015.0,20.0,4.1
-WH-CCU,Kolkata Uluberia Hub,StrideLab,Footwear,Late Delivery,12,1.0,1526.0,50.0,2.75
-WH-DEL,Delhi NCR Hub,ThreadLoom,Apparel,Wrong Item Delivered,27,5.0,2495.0,11.11,3.41
-WH-BLR,Bengaluru Hoskote Hub,CloudStep,Footwear,Refund Delay,21,0.0,2719.0,47.62,3.05
-WH-BLR,Bengaluru Hoskote Hub,UrbanSutra,Apparel,Return Pickup Failed,25,0.0,3551.0,48.0,2.92
-WH-DEL,Delhi NCR Hub,CarryEdge,Accessories,Return Pickup Failed,23,2.0,2659.0,47.83,3.26
-WH-CCU,Kolkata Uluberia Hub,BlinkBits,Accessories,Missing Item,7,0.0,855.0,28.57,3.0
-WH-DEL,Delhi NCR Hub,DewDrop,Beauty,Order Cancellation Issue,19,0.0,2507.0,36.84,2.79
-WH-BOM,Mumbai Bhiwandi Hub,BrassAndCo,Accessories,Refund Delay,24,3.0,3247.0,50.0,3.17
-WH-DEL,Delhi NCR Hub,VelvetKnot,Apparel,Counterfeit / Dispute,9,7.0,1058.0,33.33,3.0
-WH-DEL,Delhi NCR Hub,LuxeTint,Beauty,Damaged / Quality Defect,22,5.0,2431.0,22.73,3.14
-WH-CCU,Kolkata Uluberia Hub,BlinkBits,Accessories,Size / Fit Issue,33,1.0,4009.0,39.39,2.82
-WH-HYD,Hyderabad Shamshabad Hub,KoraStudio,Apparel,Size / Fit Issue,15,1.0,1385.0,26.67,3.6
-WH-BLR,Bengaluru Hoskote Hub,IndigoNest,Apparel,Refund Delay,25,1.0,2957.0,36.0,3.36
-WH-HYD,Hyderabad Shamshabad Hub,KoraStudio,Apparel,Late Delivery,20,1.0,2194.0,45.0,3.2
-WH-BOM,Mumbai Bhiwandi Hub,PureBotanica,Beauty,Wrong Item Delivered,20,1.0,2446.0,35.0,3.1
-WH-BOM,Mumbai Bhiwandi Hub,CarryEdge,Accessories,Wallet / Loyalty Query,8,0.0,880.0,37.5,3.63
-WH-BLR,Bengaluru Hoskote Hub,UrbanSutra,Apparel,Refund Delay,19,1.0,2595.0,47.37,2.95
-WH-BOM,Mumbai Bhiwandi Hub,TickTheory,Accessories,Payment / Double Charge,19,6.0,2058.0,31.58,3.21
-WH-CCU,Kolkata Uluberia Hub,CarryEdge,Accessories,Order Cancellation Issue,16,0.0,1682.0,31.25,2.94
-WH-CCU,Kolkata Uluberia Hub,StrideLab,Footwear,Missing Item,5,1.0,471.0,0.0,3.4
-WH-CCU,Kolkata Uluberia Hub,IndigoNest,Apparel,Wrong Item Delivered,14,1.0,1842.0,42.86,3.07
-WH-DEL,Delhi NCR Hub,ThreadLoom,Apparel,Wallet / Loyalty Query,12,1.0,1008.0,16.67,4.08
-WH-HYD,Hyderabad Shamshabad Hub,VelvetKnot,Apparel,Wrong Item Delivered,8,3.0,930.0,37.5,3.0
-WH-CCU,Kolkata Uluberia Hub,StrideLab,Footwear,Size / Fit Issue,14,0.0,1403.0,28.57,3.5
-WH-CCU,Kolkata Uluberia Hub,IndigoNest,Apparel,Wallet / Loyalty Query,14,1.0,1837.0,42.86,2.93
-WH-BLR,Bengaluru Hoskote Hub,PureBotanica,Beauty,Counterfeit / Dispute,6,5.0,925.0,50.0,2.5
-WH-HYD,Hyderabad Shamshabad Hub,KoraStudio,Apparel,Missing Item,4,0.0,321.0,25.0,3.0
-WH-HYD,Hyderabad Shamshabad Hub,LuxeTint,Beauty,Counterfeit / Dispute,5,4.0,967.0,80.0,2.2
-WH-HYD,Hyderabad Shamshabad Hub,StrideLab,Footwear,Damaged / Quality Defect,5,0.0,528.0,40.0,2.8
-WH-CCU,Kolkata Uluberia Hub,CarryEdge,Accessories,Counterfeit / Dispute,9,6.0,748.0,0.0,3.22
-WH-HYD,Hyderabad Shamshabad Hub,AuraGlow,Beauty,Damaged / Quality Defect,8,0.0,1163.0,37.5,3.0
-WH-HYD,Hyderabad Shamshabad Hub,IndigoNest,Apparel,Coupon / Promo Issue,2,0.0,113.0,0.0,4.0
-WH-BOM,Mumbai Bhiwandi Hub,PeakWalk,Footwear,Size / Fit Issue,46,2.0,4872.0,28.26,3.35
-WH-BOM,Mumbai Bhiwandi Hub,StrideLab,Footwear,Refund Delay,14,1.0,1701.0,35.71,3.07
-WH-BOM,Mumbai Bhiwandi Hub,AuraGlow,Beauty,Order Cancellation Issue,19,2.0,2427.0,47.37,3.05
-WH-BLR,Bengaluru Hoskote Hub,StrideLab,Footwear,Return Pickup Failed,16,0.0,1713.0,31.25,3.25
-WH-CCU,Kolkata Uluberia Hub,VelvetKnot,Apparel,Wrong Item Delivered,7,4.0,1063.0,57.14,2.57
-WH-BOM,Mumbai Bhiwandi Hub,PeakWalk,Footwear,Late Delivery,62,5.0,8236.0,48.39,3.06
-WH-BLR,Bengaluru Hoskote Hub,BlinkBits,Accessories,Refund Delay,28,1.0,3554.0,42.86,3.18
-WH-BOM,Mumbai Bhiwandi Hub,DewDrop,Beauty,Wallet / Loyalty Query,14,1.0,1332.0,21.43,4.07
-WH-BOM,Mumbai Bhiwandi Hub,CloudStep,Footwear,Refund Delay,29,3.0,2754.0,20.69,3.41
-WH-BLR,Bengaluru Hoskote Hub,SoleCraft,Footwear,Refund Delay,39,1.0,5182.0,53.85,2.95
-WH-DEL,Delhi NCR Hub,IndigoNest,Apparel,Refund Delay,26,0.0,2721.0,30.77,3.19
-WH-BOM,Mumbai Bhiwandi Hub,AuraGlow,Beauty,Counterfeit / Dispute,15,11.0,1889.0,40.0,2.93
-WH-DEL,Delhi NCR Hub,KoraStudio,Apparel,Payment / Double Charge,9,2.0,1201.0,44.44,2.78
-WH-BLR,Bengaluru Hoskote Hub,TickTheory,Accessories,Wrong Item Delivered,14,2.0,1947.0,42.86,2.64
-WH-DEL,Delhi NCR Hub,CloudStep,Footwear,Payment / Double Charge,18,6.0,2254.0,27.78,3.5
-WH-DEL,Delhi NCR Hub,TickTheory,Accessories,Counterfeit / Dispute,16,14.0,1820.0,31.25,2.75
-WH-HYD,Hyderabad Shamshabad Hub,PeakWalk,Footwear,Refund Delay,24,0.0,2796.0,29.17,3.0
-WH-CCU,Kolkata Uluberia Hub,PeakWalk,Footwear,Order Cancellation Issue,17,0.0,1806.0,29.41,3.06
-WH-DEL,Delhi NCR Hub,SoleCraft,Footwear,Damaged / Quality Defect,18,3.0,2537.0,44.44,2.78
-WH-BOM,Mumbai Bhiwandi Hub,CloudStep,Footwear,Return Pickup Failed,30,1.0,3634.0,50.0,3.1
-WH-CCU,Kolkata Uluberia Hub,StrideLab,Footwear,Coupon / Promo Issue,6,0.0,548.0,16.67,3.17
-WH-DEL,Delhi NCR Hub,BlinkBits,Accessories,Missing Item,15,3.0,1562.0,26.67,3.2
-WH-BOM,Mumbai Bhiwandi Hub,SoleCraft,Footwear,Return Pickup Failed,26,1.0,3583.0,50.0,3.04
-WH-HYD,Hyderabad Shamshabad Hub,IndigoNest,Apparel,Size / Fit Issue,22,0.0,2673.0,50.0,3.14
-WH-DEL,Delhi NCR Hub,BlinkBits,Accessories,Late Delivery,49,4.0,6354.0,42.86,3.31
-WH-CCU,Kolkata Uluberia Hub,PureBotanica,Beauty,Late Delivery,22,1.0,2564.0,36.36,3.14
-WH-HYD,Hyderabad Shamshabad Hub,TickTheory,Accessories,Return Pickup Failed,12,0.0,1221.0,8.33,3.17
-WH-DEL,Delhi NCR Hub,StrideLab,Footwear,Damaged / Quality Defect,13,3.0,1268.0,15.38,3.54
-WH-HYD,Hyderabad Shamshabad Hub,IndigoNest,Apparel,Missing Item,8,2.0,990.0,37.5,2.63
-WH-DEL,Delhi NCR Hub,IndigoNest,Apparel,Return Pickup Failed,25,0.0,2832.0,40.0,3.24
-WH-BOM,Mumbai Bhiwandi Hub,StrideLab,Footwear,Return Pickup Failed,22,0.0,2605.0,45.45,3.09
-WH-HYD,Hyderabad Shamshabad Hub,PeakWalk,Footwear,Return Pickup Failed,24,2.0,3433.0,54.17,2.79
-WH-HYD,Hyderabad Shamshabad Hub,IndigoNest,Apparel,Late Delivery,31,2.0,3665.0,45.16,2.9
-WH-DEL,Delhi NCR Hub,TickTheory,Accessories,Order Cancellation Issue,14,0.0,1791.0,42.86,3.29
-WH-BOM,Mumbai Bhiwandi Hub,PeakWalk,Footwear,Missing Item,28,8.0,3364.0,28.57,3.25
-WH-DEL,Delhi NCR Hub,AuraGlow,Beauty,Wrong Item Delivered,17,2.0,2259.0,29.41,2.94
-WH-CCU,Kolkata Uluberia Hub,VelvetKnot,Apparel,Wallet / Loyalty Query,15,1.0,1712.0,46.67,2.8
-WH-DEL,Delhi NCR Hub,BlinkBits,Accessories,Size / Fit Issue,29,3.0,3461.0,41.38,3.21
-WH-BLR,Bengaluru Hoskote Hub,StrideLab,Footwear,Refund Delay,16,1.0,2361.0,37.5,3.0
-WH-BLR,Bengaluru Hoskote Hub,BlinkBits,Accessories,Return Pickup Failed,22,1.0,2557.0,45.45,3.09
-WH-HYD,Hyderabad Shamshabad Hub,TickTheory,Accessories,Refund Delay,19,1.0,2136.0,21.05,3.05
-WH-HYD,Hyderabad Shamshabad Hub,CarryEdge,Accessories,Refund Delay,20,0.0,2398.0,35.0,3.0
-WH-BOM,Mumbai Bhiwandi Hub,SoleCraft,Footwear,Refund Delay,28,3.0,3663.0,32.14,3.25
-WH-HYD,Hyderabad Shamshabad Hub,UrbanSutra,Apparel,Wrong Item Delivered,10,2.0,1116.0,20.0,4.0
-WH-BOM,Mumbai Bhiwandi Hub,DewDrop,Beauty,Wrong Item Delivered,31,9.0,3943.0,32.26,3.0
-WH-BOM,Mumbai Bhiwandi Hub,KoraStudio,Apparel,Payment / Double Charge,14,2.0,1806.0,42.86,2.36
-WH-CCU,Kolkata Uluberia Hub,DewDrop,Beauty,Payment / Double Charge,9,0.0,1089.0,55.56,2.67
-WH-BLR,Bengaluru Hoskote Hub,BrassAndCo,Accessories,Payment / Double Charge,23,5.0,3005.0,39.13,2.91
-WH-CCU,Kolkata Uluberia Hub,PureBotanica,Beauty,Missing Item,2,1.0,407.0,100.0,2.0
-WH-BLR,Bengaluru Hoskote Hub,SoleCraft,Footwear,Return Pickup Failed,24,1.0,2697.0,25.0,3.17
-WH-CCU,Kolkata Uluberia Hub,PeakWalk,Footwear,Counterfeit / Dispute,6,5.0,599.0,16.67,3.5
-WH-HYD,Hyderabad Shamshabad Hub,KoraStudio,Apparel,Coupon / Promo Issue,8,0.0,645.0,12.5,4.0
-WH-DEL,Delhi NCR Hub,AuraGlow,Beauty,Wallet / Loyalty Query,18,0.0,2136.0,33.33,3.5
-WH-CCU,Kolkata Uluberia Hub,AetherWear,Apparel,Payment / Double Charge,6,1.0,738.0,33.33,2.67
-WH-HYD,Hyderabad Shamshabad Hub,UrbanSutra,Apparel,Wallet / Loyalty Query,8,0.0,886.0,12.5,4.0
-WH-CCU,Kolkata Uluberia Hub,PureBotanica,Beauty,Size / Fit Issue,18,0.0,1907.0,27.78,3.67
-WH-BLR,Bengaluru Hoskote Hub,TickTheory,Accessories,Wallet / Loyalty Query,18,0.0,1759.0,22.22,3.78
-WH-CCU,Kolkata Uluberia Hub,BlinkBits,Accessories,Coupon / Promo Issue,10,0.0,1292.0,40.0,3.6
-WH-DEL,Delhi NCR Hub,AetherWear,Apparel,Payment / Double Charge,11,5.0,1584.0,54.55,2.64
-WH-BLR,Bengaluru Hoskote Hub,VelvetKnot,Apparel,Payment / Double Charge,14,6.0,1957.0,64.29,2.64
-WH-HYD,Hyderabad Shamshabad Hub,CarryEdge,Accessories,Return Pickup Failed,16,0.0,2173.0,50.0,2.56
-WH-DEL,Delhi NCR Hub,KoraStudio,Apparel,Counterfeit / Dispute,5,4.0,673.0,40.0,3.6
-WH-BLR,Bengaluru Hoskote Hub,TickTheory,Accessories,Size / Fit Issue,34,2.0,3535.0,32.35,3.18
-WH-BLR,Bengaluru Hoskote Hub,CarryEdge,Accessories,Return Pickup Failed,21,1.0,2992.0,42.86,2.81
-WH-BOM,Mumbai Bhiwandi Hub,PeakWalk,Footwear,Wrong Item Delivered,42,5.0,5535.0,42.86,2.9
-WH-DEL,Delhi NCR Hub,TickTheory,Accessories,Payment / Double Charge,23,5.0,2739.0,34.78,2.96
-WH-BLR,Bengaluru Hoskote Hub,ThreadLoom,Apparel,Damaged / Quality Defect,23,6.0,3577.0,60.87,2.78
-WH-BOM,Mumbai Bhiwandi Hub,CarryEdge,Accessories,Coupon / Promo Issue,16,2.0,1947.0,43.75,3.5
-WH-DEL,Delhi NCR Hub,AetherWear,Apparel,Order Cancellation Issue,12,0.0,1571.0,50.0,2.58
-WH-BOM,Mumbai Bhiwandi Hub,KoraStudio,Apparel,Counterfeit / Dispute,3,3.0,210.0,0.0,4.0
-WH-BLR,Bengaluru Hoskote Hub,BrassAndCo,Accessories,Counterfeit / Dispute,3,2.0,425.0,0.0,3.67
-WH-BLR,Bengaluru Hoskote Hub,KoraStudio,Apparel,Refund Delay,19,0.0,2266.0,42.11,3.26
-WH-DEL,Delhi NCR Hub,AuraGlow,Beauty,Late Delivery,48,3.0,5760.0,43.75,3.0
-WH-BOM,Mumbai Bhiwandi Hub,DewDrop,Beauty,Late Delivery,39,6.0,5553.0,56.41,2.79
-WH-DEL,Delhi NCR Hub,AetherWear,Apparel,Counterfeit / Dispute,9,6.0,1158.0,44.44,3.11
-WH-BOM,Mumbai Bhiwandi Hub,DewDrop,Beauty,Size / Fit Issue,32,4.0,3774.0,40.63,3.28
-WH-HYD,Hyderabad Shamshabad Hub,VelvetKnot,Apparel,Coupon / Promo Issue,8,0.0,845.0,37.5,3.5
-WH-DEL,Delhi NCR Hub,CloudStep,Footwear,Order Cancellation Issue,12,0.0,1694.0,50.0,3.08
-WH-DEL,Delhi NCR Hub,ThreadLoom,Apparel,Coupon / Promo Issue,19,0.0,2335.0,31.58,3.53
-WH-BLR,Bengaluru Hoskote Hub,VelvetKnot,Apparel,Order Cancellation Issue,12,0.0,1300.0,41.67,3.5
-WH-BOM,Mumbai Bhiwandi Hub,PureBotanica,Beauty,Coupon / Promo Issue,8,1.0,1050.0,50.0,3.88
-WH-BLR,Bengaluru Hoskote Hub,AetherWear,Apparel,Damaged / Quality Defect,16,4.0,2273.0,68.75,2.56
-WH-HYD,Hyderabad Shamshabad Hub,UrbanSutra,Apparel,Size / Fit Issue,24,0.0,2793.0,25.0,2.96
-WH-BOM,Mumbai Bhiwandi Hub,KoraStudio,Apparel,Order Cancellation Issue,8,0.0,1122.0,50.0,3.25
-WH-BLR,Bengaluru Hoskote Hub,CarryEdge,Accessories,Refund Delay,34,0.0,4055.0,41.18,3.32
-WH-BLR,Bengaluru Hoskote Hub,BrassAndCo,Accessories,Order Cancellation Issue,18,0.0,1974.0,38.89,3.28
-WH-DEL,Delhi NCR Hub,AuraGlow,Beauty,Size / Fit Issue,27,1.0,2954.0,29.63,3.52
-WH-DEL,Delhi NCR Hub,AuraGlow,Beauty,Missing Item,10,1.0,836.0,10.0,3.7
-WH-DEL,Delhi NCR Hub,UrbanSutra,Apparel,Coupon / Promo Issue,12,1.0,1498.0,33.33,3.25
-WH-CCU,Kolkata Uluberia Hub,PureBotanica,Beauty,Wrong Item Delivered,9,1.0,915.0,33.33,3.33
-WH-CCU,Kolkata Uluberia Hub,KoraStudio,Apparel,Refund Delay,8,0.0,1097.0,50.0,2.88
-WH-BLR,Bengaluru Hoskote Hub,LuxeTint,Beauty,Damaged / Quality Defect,26,10.0,3838.0,50.0,2.73
-WH-DEL,Delhi NCR Hub,CloudStep,Footwear,Counterfeit / Dispute,9,9.0,1326.0,55.56,3.0
-WH-BLR,Bengaluru Hoskote Hub,AuraGlow,Beauty,Damaged / Quality Defect,19,4.0,2004.0,31.58,3.05
-WH-HYD,Hyderabad Shamshabad Hub,BlinkBits,Accessories,Damaged / Quality Defect,20,4.0,2352.0,35.0,3.05
-WH-CCU,Kolkata Uluberia Hub,VelvetKnot,Apparel,Late Delivery,30,2.0,4276.0,46.67,2.83
-WH-CCU,Kolkata Uluberia Hub,KoraStudio,Apparel,Return Pickup Failed,10,3.0,1301.0,60.0,2.8
-WH-CCU,Kolkata Uluberia Hub,BrassAndCo,Accessories,Damaged / Quality Defect,12,4.0,1416.0,50.0,2.92
-WH-HYD,Hyderabad Shamshabad Hub,UrbanSutra,Apparel,Late Delivery,23,1.0,2908.0,39.13,3.04
-WH-BOM,Mumbai Bhiwandi Hub,DewDrop,Beauty,Missing Item,14,2.0,1673.0,50.0,2.86
-WH-BLR,Bengaluru Hoskote Hub,VelvetKnot,Apparel,Counterfeit / Dispute,7,6.0,714.0,14.29,3.86
-WH-DEL,Delhi NCR Hub,BlinkBits,Accessories,Wrong Item Delivered,21,3.0,2830.0,38.1,2.71
-WH-HYD,Hyderabad Shamshabad Hub,IndigoNest,Apparel,Wallet / Loyalty Query,7,1.0,724.0,42.86,3.43
-WH-DEL,Delhi NCR Hub,KoraStudio,Apparel,Order Cancellation Issue,12,0.0,1299.0,41.67,3.0
-WH-CCU,Kolkata Uluberia Hub,ThreadLoom,Apparel,Damaged / Quality Defect,24,9.0,2394.0,29.17,3.29
-WH-CCU,Kolkata Uluberia Hub,IndigoNest,Apparel,Coupon / Promo Issue,8,0.0,851.0,37.5,3.63
-WH-CCU,Kolkata Uluberia Hub,VelvetKnot,Apparel,Size / Fit Issue,28,0.0,3245.0,28.57,3.25
-WH-BLR,Bengaluru Hoskote Hub,TickTheory,Accessories,Late Delivery,42,1.0,5426.0,47.62,2.98
-WH-CCU,Kolkata Uluberia Hub,AetherWear,Apparel,Order Cancellation Issue,10,0.0,1243.0,30.0,3.1
-WH-DEL,Delhi NCR Hub,BlinkBits,Accessories,Wallet / Loyalty Query,20,1.0,1896.0,30.0,3.55
-WH-BLR,Bengaluru Hoskote Hub,KoraStudio,Apparel,Return Pickup Failed,13,0.0,1469.0,30.77,3.31
-WH-BLR,Bengaluru Hoskote Hub,TickTheory,Accessories,Missing Item,10,2.0,1240.0,30.0,3.0
-WH-BOM,Mumbai Bhiwandi Hub,PeakWalk,Footwear,Wallet / Loyalty Query,12,1.0,1526.0,41.67,3.08
-WH-BOM,Mumbai Bhiwandi Hub,AuraGlow,Beauty,Payment / Double Charge,17,5.0,1975.0,23.53,2.65
-WH-CCU,Kolkata Uluberia Hub,AetherWear,Apparel,Counterfeit / Dispute,6,5.0,717.0,50.0,2.83
-WH-HYD,Hyderabad Shamshabad Hub,IndigoNest,Apparel,Wrong Item Delivered,6,0.0,930.0,33.33,3.33
-WH-CCU,Kolkata Uluberia Hub,DewDrop,Beauty,Counterfeit / Dispute,8,8.0,770.0,25.0,3.25
-WH-CCU,Kolkata Uluberia Hub,PeakWalk,Footwear,Payment / Double Charge,14,4.0,1505.0,42.86,3.14
-WH-CCU,Kolkata Uluberia Hub,LuxeTint,Beauty,Damaged / Quality Defect,17,7.0,1925.0,23.53,3.18
-WH-CCU,Kolkata Uluberia Hub,VelvetKnot,Apparel,Missing Item,1,0.0,65.0,0.0,4.0
-WH-HYD,Hyderabad Shamshabad Hub,UrbanSutra,Apparel,Missing Item,3,0.0,250.0,33.33,3.33
-WH-CCU,Kolkata Uluberia Hub,DewDrop,Beauty,Order Cancellation Issue,6,0.0,780.0,50.0,3.33
-WH-CCU,Kolkata Uluberia Hub,PureBotanica,Beauty,Wallet / Loyalty Query,2,0.0,113.0,0.0,3.0
+WH-BOM,Mumbai Bhiwandi Hub,BlinkBits,Accessories,Coupon / Promo Issue,16,3.0,1876.0,43.75,3.44
+WH-BLR,Bengaluru Hoskote Hub,AetherWear,Apparel,Wallet / Loyalty Query,8,0.0,1006.0,37.5,3.63
+WH-DEL,Delhi NCR Hub,BlinkBits,Accessories,Damaged / Quality Defect,27,6.0,3336.0,33.33,3.11
+WH-DEL,Delhi NCR Hub,SoleCraft,Footwear,Missing Item,16,0.0,1957.0,43.75,2.81
+WH-HYD,Hyderabad Shamshabad Hub,BlinkBits,Accessories,Wallet / Loyalty Query,8,0.0,631.0,12.5,4.0
+WH-BLR,Bengaluru Hoskote Hub,LuxeTint,Beauty,Wrong Item Delivered,20,5.0,2211.0,35.0,3.0
+WH-BLR,Bengaluru Hoskote Hub,PeakWalk,Footwear,Order Cancellation Issue,22,1.0,2432.0,27.27,3.18
+WH-HYD,Hyderabad Shamshabad Hub,SoleCraft,Footwear,Refund Delay,19,2.0,2628.0,42.11,3.16
+WH-BOM,Mumbai Bhiwandi Hub,TickTheory,Accessories,Return Pickup Failed,18,1.0,2451.0,50.0,3.22
+WH-BLR,Bengaluru Hoskote Hub,UrbanSutra,Apparel,Payment / Double Charge,16,4.0,2344.0,62.5,2.44
+WH-BLR,Bengaluru Hoskote Hub,LuxeTint,Beauty,Wallet / Loyalty Query,16,0.0,2487.0,62.5,2.81
+WH-BOM,Mumbai Bhiwandi Hub,BrassAndCo,Accessories,Payment / Double Charge,20,5.0,2690.0,45.0,2.7
+WH-HYD,Hyderabad Shamshabad Hub,DewDrop,Beauty,Coupon / Promo Issue,8,0.0,831.0,12.5,3.88
+WH-DEL,Delhi NCR Hub,LuxeTint,Beauty,Coupon / Promo Issue,18,0.0,1967.0,27.78,3.72
+WH-BOM,Mumbai Bhiwandi Hub,UrbanSutra,Apparel,Counterfeit / Dispute,10,9.0,1295.0,20.0,3.4
+WH-BLR,Bengaluru Hoskote Hub,ThreadLoom,Apparel,Wrong Item Delivered,26,6.0,3302.0,38.46,3.08
+WH-BOM,Mumbai Bhiwandi Hub,PeakWalk,Footwear,Damaged / Quality Defect,30,9.0,2991.0,23.33,3.3
+WH-CCU,Kolkata Uluberia Hub,BrassAndCo,Accessories,Wallet / Loyalty Query,8,1.0,790.0,25.0,4.13
+WH-DEL,Delhi NCR Hub,SoleCraft,Footwear,Size / Fit Issue,39,3.0,4569.0,30.77,3.23
+WH-CCU,Kolkata Uluberia Hub,LuxeTint,Beauty,Wrong Item Delivered,12,2.0,1160.0,25.0,3.17
+WH-CCU,Kolkata Uluberia Hub,BrassAndCo,Accessories,Wrong Item Delivered,13,2.0,1509.0,30.77,3.0
+WH-BOM,Mumbai Bhiwandi Hub,ThreadLoom,Apparel,Return Pickup Failed,38,5.0,5035.0,50.0,2.95
+WH-BOM,Mumbai Bhiwandi Hub,AetherWear,Apparel,Order Cancellation Issue,14,2.0,1596.0,42.86,2.71
+WH-DEL,Delhi NCR Hub,StrideLab,Footwear,Late Delivery,33,6.0,3790.0,39.39,3.21
+WH-DEL,Delhi NCR Hub,CarryEdge,Accessories,Payment / Double Charge,18,1.0,2509.0,33.33,3.11
+WH-HYD,Hyderabad Shamshabad Hub,BlinkBits,Accessories,Wrong Item Delivered,12,1.0,1568.0,25.0,2.75
+WH-BLR,Bengaluru Hoskote Hub,AetherWear,Apparel,Wrong Item Delivered,12,3.0,1352.0,41.67,2.75
+WH-BOM,Mumbai Bhiwandi Hub,ThreadLoom,Apparel,Refund Delay,40,4.0,4846.0,27.5,3.13
+WH-HYD,Hyderabad Shamshabad Hub,CloudStep,Footwear,Payment / Double Charge,8,1.0,1148.0,50.0,2.5
+WH-BLR,Bengaluru Hoskote Hub,ThreadLoom,Apparel,Wallet / Loyalty Query,20,3.0,2605.0,50.0,3.6
+WH-CCU,Kolkata Uluberia Hub,CloudStep,Footwear,Payment / Double Charge,7,0.0,358.0,0.0,3.86
+WH-CCU,Kolkata Uluberia Hub,PureBotanica,Beauty,Damaged / Quality Defect,14,3.0,1751.0,50.0,2.71
+WH-HYD,Hyderabad Shamshabad Hub,IndigoNest,Apparel,Damaged / Quality Defect,12,3.0,1500.0,41.67,3.08
+WH-BLR,Bengaluru Hoskote Hub,AuraGlow,Beauty,Wrong Item Delivered,15,2.0,1642.0,20.0,3.33
+WH-CCU,Kolkata Uluberia Hub,LuxeTint,Beauty,Wallet / Loyalty Query,11,0.0,1457.0,45.45,3.64
+WH-DEL,Delhi NCR Hub,StrideLab,Footwear,Size / Fit Issue,31,1.0,3100.0,25.81,3.29
+WH-CCU,Kolkata Uluberia Hub,ThreadLoom,Apparel,Wrong Item Delivered,13,4.0,1870.0,46.15,2.85
+WH-HYD,Hyderabad Shamshabad Hub,StrideLab,Footwear,Coupon / Promo Issue,14,1.0,1744.0,42.86,2.71
+WH-BLR,Bengaluru Hoskote Hub,CloudStep,Footwear,Payment / Double Charge,19,4.0,2520.0,47.37,2.95
+WH-DEL,Delhi NCR Hub,SoleCraft,Footwear,Late Delivery,35,2.0,4297.0,42.86,2.94
+WH-CCU,Kolkata Uluberia Hub,SoleCraft,Footwear,Order Cancellation Issue,5,0.0,595.0,40.0,3.2
+WH-BOM,Mumbai Bhiwandi Hub,TickTheory,Accessories,Refund Delay,36,2.0,4318.0,38.89,2.89
+WH-DEL,Delhi NCR Hub,StrideLab,Footwear,Missing Item,5,1.0,433.0,20.0,2.6
+WH-HYD,Hyderabad Shamshabad Hub,SoleCraft,Footwear,Return Pickup Failed,14,0.0,1803.0,42.86,3.14
+WH-BOM,Mumbai Bhiwandi Hub,UrbanSutra,Apparel,Order Cancellation Issue,10,1.0,842.0,30.0,3.2
+WH-HYD,Hyderabad Shamshabad Hub,ThreadLoom,Apparel,Coupon / Promo Issue,13,0.0,1635.0,30.77,3.31
+WH-BLR,Bengaluru Hoskote Hub,DewDrop,Beauty,Coupon / Promo Issue,14,1.0,1294.0,28.57,3.86
+WH-HYD,Hyderabad Shamshabad Hub,PureBotanica,Beauty,Counterfeit / Dispute,5,4.0,753.0,60.0,2.4
+WH-CCU,Kolkata Uluberia Hub,SoleCraft,Footwear,Counterfeit / Dispute,6,6.0,653.0,33.33,3.5
+WH-BLR,Bengaluru Hoskote Hub,PeakWalk,Footwear,Counterfeit / Dispute,11,10.0,1336.0,36.36,3.18
+WH-BLR,Bengaluru Hoskote Hub,IndigoNest,Apparel,Payment / Double Charge,17,1.0,2710.0,58.82,2.76
+WH-CCU,Kolkata Uluberia Hub,ThreadLoom,Apparel,Wallet / Loyalty Query,12,0.0,1223.0,25.0,3.67
+WH-BLR,Bengaluru Hoskote Hub,AuraGlow,Beauty,Wallet / Loyalty Query,5,0.0,619.0,40.0,3.8
+WH-HYD,Hyderabad Shamshabad Hub,PureBotanica,Beauty,Order Cancellation Issue,8,0.0,1222.0,50.0,2.63
+WH-HYD,Hyderabad Shamshabad Hub,BrassAndCo,Accessories,Coupon / Promo Issue,11,2.0,1322.0,36.36,3.55
+WH-BOM,Mumbai Bhiwandi Hub,AetherWear,Apparel,Counterfeit / Dispute,8,6.0,1219.0,50.0,3.0
+WH-HYD,Hyderabad Shamshabad Hub,AuraGlow,Beauty,Coupon / Promo Issue,4,0.0,422.0,25.0,3.25
 WH-DEL,Delhi NCR Hub,PureBotanica,Beauty,Counterfeit / Dispute,6,2.0,954.0,66.67,2.33
 WH-BLR,Bengaluru Hoskote Hub,SoleCraft,Footwear,Late Delivery,45,2.0,5232.0,42.22,2.89
 WH-BLR,Bengaluru Hoskote Hub,StrideLab,Footwear,Late Delivery,35,3.0,3957.0,40.0,3.09
@@ -479,379 +222,6 @@ WH-CCU,Kolkata Uluberia Hub,TickTheory,Accessories,Counterfeit / Dispute,7,6.0,7
 WH-DEL,Delhi NCR Hub,PureBotanica,Beauty,Order Cancellation Issue,9,0.0,1089.0,33.33,3.44
 WH-HYD,Hyderabad Shamshabad Hub,AuraGlow,Beauty,Payment / Double Charge,10,3.0,1392.0,50.0,3.2
 WH-CCU,Kolkata Uluberia Hub,TickTheory,Accessories,Order Cancellation Issue,2,0.0,182.0,0.0,4.5
-WH-BOM,Mumbai Bhiwandi Hub,BlinkBits,Accessories,Coupon / Promo Issue,16,3.0,1876.0,43.75,3.44
-WH-BLR,Bengaluru Hoskote Hub,AetherWear,Apparel,Wallet / Loyalty Query,8,0.0,1006.0,37.5,3.63
-WH-DEL,Delhi NCR Hub,BlinkBits,Accessories,Damaged / Quality Defect,27,6.0,3336.0,33.33,3.11
-WH-DEL,Delhi NCR Hub,SoleCraft,Footwear,Missing Item,16,0.0,1957.0,43.75,2.81
-WH-HYD,Hyderabad Shamshabad Hub,BlinkBits,Accessories,Wallet / Loyalty Query,8,0.0,631.0,12.5,4.0
-WH-BLR,Bengaluru Hoskote Hub,LuxeTint,Beauty,Wrong Item Delivered,20,5.0,2211.0,35.0,3.0
-WH-BLR,Bengaluru Hoskote Hub,PeakWalk,Footwear,Order Cancellation Issue,22,1.0,2432.0,27.27,3.18
-WH-HYD,Hyderabad Shamshabad Hub,SoleCraft,Footwear,Refund Delay,19,2.0,2628.0,42.11,3.16
-WH-BOM,Mumbai Bhiwandi Hub,TickTheory,Accessories,Return Pickup Failed,18,1.0,2451.0,50.0,3.22
-WH-BLR,Bengaluru Hoskote Hub,UrbanSutra,Apparel,Payment / Double Charge,16,4.0,2344.0,62.5,2.44
-WH-BLR,Bengaluru Hoskote Hub,LuxeTint,Beauty,Wallet / Loyalty Query,16,0.0,2487.0,62.5,2.81
-WH-BOM,Mumbai Bhiwandi Hub,BrassAndCo,Accessories,Payment / Double Charge,20,5.0,2690.0,45.0,2.7
-WH-HYD,Hyderabad Shamshabad Hub,DewDrop,Beauty,Coupon / Promo Issue,8,0.0,831.0,12.5,3.88
-WH-DEL,Delhi NCR Hub,LuxeTint,Beauty,Coupon / Promo Issue,18,0.0,1967.0,27.78,3.72
-WH-BOM,Mumbai Bhiwandi Hub,UrbanSutra,Apparel,Counterfeit / Dispute,10,9.0,1295.0,20.0,3.4
-WH-BLR,Bengaluru Hoskote Hub,ThreadLoom,Apparel,Wrong Item Delivered,26,6.0,3302.0,38.46,3.08
-WH-BOM,Mumbai Bhiwandi Hub,PeakWalk,Footwear,Damaged / Quality Defect,30,9.0,2991.0,23.33,3.3
-WH-CCU,Kolkata Uluberia Hub,BrassAndCo,Accessories,Wallet / Loyalty Query,8,1.0,790.0,25.0,4.13
-WH-DEL,Delhi NCR Hub,SoleCraft,Footwear,Size / Fit Issue,39,3.0,4569.0,30.77,3.23
-WH-CCU,Kolkata Uluberia Hub,LuxeTint,Beauty,Wrong Item Delivered,12,2.0,1160.0,25.0,3.17
-WH-CCU,Kolkata Uluberia Hub,BrassAndCo,Accessories,Wrong Item Delivered,13,2.0,1509.0,30.77,3.0
-WH-BOM,Mumbai Bhiwandi Hub,ThreadLoom,Apparel,Return Pickup Failed,38,5.0,5035.0,50.0,2.95
-WH-BOM,Mumbai Bhiwandi Hub,AetherWear,Apparel,Order Cancellation Issue,14,2.0,1596.0,42.86,2.71
-WH-DEL,Delhi NCR Hub,StrideLab,Footwear,Late Delivery,33,6.0,3790.0,39.39,3.21
-WH-DEL,Delhi NCR Hub,CarryEdge,Accessories,Payment / Double Charge,18,1.0,2509.0,33.33,3.11
-WH-HYD,Hyderabad Shamshabad Hub,BlinkBits,Accessories,Wrong Item Delivered,12,1.0,1568.0,25.0,2.75
-WH-BLR,Bengaluru Hoskote Hub,AetherWear,Apparel,Wrong Item Delivered,12,3.0,1352.0,41.67,2.75
-WH-BOM,Mumbai Bhiwandi Hub,ThreadLoom,Apparel,Refund Delay,40,4.0,4846.0,27.5,3.13
-WH-HYD,Hyderabad Shamshabad Hub,CloudStep,Footwear,Payment / Double Charge,8,1.0,1148.0,50.0,2.5
-WH-BLR,Bengaluru Hoskote Hub,ThreadLoom,Apparel,Wallet / Loyalty Query,20,3.0,2605.0,50.0,3.6
-WH-CCU,Kolkata Uluberia Hub,CloudStep,Footwear,Payment / Double Charge,7,0.0,358.0,0.0,3.86
-WH-CCU,Kolkata Uluberia Hub,PureBotanica,Beauty,Damaged / Quality Defect,14,3.0,1751.0,50.0,2.71
-WH-HYD,Hyderabad Shamshabad Hub,IndigoNest,Apparel,Damaged / Quality Defect,12,3.0,1500.0,41.67,3.08
-WH-BLR,Bengaluru Hoskote Hub,AuraGlow,Beauty,Wrong Item Delivered,15,2.0,1642.0,20.0,3.33
-WH-CCU,Kolkata Uluberia Hub,LuxeTint,Beauty,Wallet / Loyalty Query,11,0.0,1457.0,45.45,3.64
-WH-DEL,Delhi NCR Hub,StrideLab,Footwear,Size / Fit Issue,31,1.0,3100.0,25.81,3.29
-WH-CCU,Kolkata Uluberia Hub,ThreadLoom,Apparel,Wrong Item Delivered,13,4.0,1870.0,46.15,2.85
-WH-HYD,Hyderabad Shamshabad Hub,StrideLab,Footwear,Coupon / Promo Issue,14,1.0,1744.0,42.86,2.71
-WH-BLR,Bengaluru Hoskote Hub,CloudStep,Footwear,Payment / Double Charge,19,4.0,2520.0,47.37,2.95
-WH-DEL,Delhi NCR Hub,SoleCraft,Footwear,Late Delivery,35,2.0,4297.0,42.86,2.94
-WH-CCU,Kolkata Uluberia Hub,SoleCraft,Footwear,Order Cancellation Issue,5,0.0,595.0,40.0,3.2
-WH-BOM,Mumbai Bhiwandi Hub,TickTheory,Accessories,Refund Delay,36,2.0,4318.0,38.89,2.89
-WH-DEL,Delhi NCR Hub,StrideLab,Footwear,Missing Item,5,1.0,433.0,20.0,2.6
-WH-HYD,Hyderabad Shamshabad Hub,SoleCraft,Footwear,Return Pickup Failed,14,0.0,1803.0,42.86,3.14
-WH-BOM,Mumbai Bhiwandi Hub,UrbanSutra,Apparel,Order Cancellation Issue,10,1.0,842.0,30.0,3.2
-WH-HYD,Hyderabad Shamshabad Hub,ThreadLoom,Apparel,Coupon / Promo Issue,13,0.0,1635.0,30.77,3.31
-WH-BLR,Bengaluru Hoskote Hub,DewDrop,Beauty,Coupon / Promo Issue,14,1.0,1294.0,28.57,3.86
-WH-HYD,Hyderabad Shamshabad Hub,PureBotanica,Beauty,Counterfeit / Dispute,5,4.0,753.0,60.0,2.4
-WH-CCU,Kolkata Uluberia Hub,SoleCraft,Footwear,Counterfeit / Dispute,6,6.0,653.0,33.33,3.5
-WH-BLR,Bengaluru Hoskote Hub,PeakWalk,Footwear,Counterfeit / Dispute,11,10.0,1336.0,36.36,3.18
-WH-BLR,Bengaluru Hoskote Hub,IndigoNest,Apparel,Payment / Double Charge,17,1.0,2710.0,58.82,2.76
-WH-CCU,Kolkata Uluberia Hub,ThreadLoom,Apparel,Wallet / Loyalty Query,12,0.0,1223.0,25.0,3.67
-WH-BLR,Bengaluru Hoskote Hub,AuraGlow,Beauty,Wallet / Loyalty Query,5,0.0,619.0,40.0,3.8
-WH-HYD,Hyderabad Shamshabad Hub,PureBotanica,Beauty,Order Cancellation Issue,8,0.0,1222.0,50.0,2.63
-WH-HYD,Hyderabad Shamshabad Hub,BrassAndCo,Accessories,Coupon / Promo Issue,11,2.0,1322.0,36.36,3.55
-WH-BOM,Mumbai Bhiwandi Hub,AetherWear,Apparel,Counterfeit / Dispute,8,6.0,1219.0,50.0,3.0
-WH-HYD,Hyderabad Shamshabad Hub,AuraGlow,Beauty,Coupon / Promo Issue,4,0.0,422.0,25.0,3.25
-WH-HYD,Hyderabad Shamshabad Hub,TickTheory,Accessories,Damaged / Quality Defect,15,5.0,1974.0,40.0,2.6
-WH-DEL,Delhi NCR Hub,UrbanSutra,Apparel,Order Cancellation Issue,11,1.0,1297.0,45.45,3.18
-WH-HYD,Hyderabad Shamshabad Hub,VelvetKnot,Apparel,Order Cancellation Issue,12,0.0,1689.0,41.67,2.83
-WH-BLR,Bengaluru Hoskote Hub,VelvetKnot,Apparel,Coupon / Promo Issue,16,1.0,1803.0,37.5,3.13
-WH-BOM,Mumbai Bhiwandi Hub,ThreadLoom,Apparel,Late Delivery,47,2.0,6802.0,53.19,2.85
-WH-DEL,Delhi NCR Hub,SoleCraft,Footwear,Return Pickup Failed,33,1.0,4004.0,45.45,3.0
-WH-BLR,Bengaluru Hoskote Hub,BrassAndCo,Accessories,Coupon / Promo Issue,19,0.0,1821.0,31.58,3.68
-WH-BOM,Mumbai Bhiwandi Hub,CarryEdge,Accessories,Counterfeit / Dispute,12,10.0,1494.0,25.0,3.0
-WH-BOM,Mumbai Bhiwandi Hub,TickTheory,Accessories,Late Delivery,51,6.0,6451.0,49.02,2.96
-WH-BOM,Mumbai Bhiwandi Hub,SoleCraft,Footwear,Damaged / Quality Defect,28,3.0,3717.0,39.29,3.11
-WH-DEL,Delhi NCR Hub,PeakWalk,Footwear,Wrong Item Delivered,21,1.0,2270.0,28.57,3.24
-WH-DEL,Delhi NCR Hub,SoleCraft,Footwear,Refund Delay,50,4.0,7021.0,42.0,2.98
-WH-HYD,Hyderabad Shamshabad Hub,LuxeTint,Beauty,Wallet / Loyalty Query,11,1.0,1239.0,45.45,3.82
-WH-DEL,Delhi NCR Hub,UrbanSutra,Apparel,Counterfeit / Dispute,13,12.0,1800.0,46.15,3.0
-WH-HYD,Hyderabad Shamshabad Hub,SoleCraft,Footwear,Size / Fit Issue,28,1.0,3697.0,42.86,3.36
-WH-BOM,Mumbai Bhiwandi Hub,PureBotanica,Beauty,Order Cancellation Issue,15,0.0,2002.0,40.0,2.47
-WH-BOM,Mumbai Bhiwandi Hub,PureBotanica,Beauty,Counterfeit / Dispute,8,5.0,1153.0,50.0,2.63
-WH-DEL,Delhi NCR Hub,IndigoNest,Apparel,Damaged / Quality Defect,30,7.0,3572.0,33.33,3.13
-WH-BLR,Bengaluru Hoskote Hub,SoleCraft,Footwear,Damaged / Quality Defect,19,6.0,2740.0,42.11,2.79
-WH-BOM,Mumbai Bhiwandi Hub,KoraStudio,Apparel,Coupon / Promo Issue,6,0.0,506.0,16.67,3.83
-WH-BLR,Bengaluru Hoskote Hub,PureBotanica,Beauty,Wallet / Loyalty Query,13,1.0,1333.0,23.08,3.38
-WH-BOM,Mumbai Bhiwandi Hub,CloudStep,Footwear,Damaged / Quality Defect,26,6.0,3247.0,50.0,2.81
-WH-BOM,Mumbai Bhiwandi Hub,TickTheory,Accessories,Missing Item,20,6.0,1943.0,20.0,3.25
-WH-DEL,Delhi NCR Hub,CloudStep,Footwear,Coupon / Promo Issue,18,0.0,1982.0,33.33,3.83
-WH-DEL,Delhi NCR Hub,DewDrop,Beauty,Wrong Item Delivered,17,5.0,1744.0,29.41,2.94
-WH-DEL,Delhi NCR Hub,StrideLab,Footwear,Return Pickup Failed,17,1.0,2128.0,29.41,3.12
-WH-BLR,Bengaluru Hoskote Hub,BlinkBits,Accessories,Damaged / Quality Defect,28,9.0,3159.0,32.14,3.29
-WH-BOM,Mumbai Bhiwandi Hub,TickTheory,Accessories,Size / Fit Issue,35,3.0,4053.0,34.29,3.14
-WH-HYD,Hyderabad Shamshabad Hub,SoleCraft,Footwear,Late Delivery,28,0.0,3599.0,42.86,3.0
-WH-DEL,Delhi NCR Hub,StrideLab,Footwear,Refund Delay,17,1.0,2241.0,47.06,2.76
-WH-CCU,Kolkata Uluberia Hub,StrideLab,Footwear,Payment / Double Charge,7,3.0,870.0,28.57,2.86
-WH-BOM,Mumbai Bhiwandi Hub,ThreadLoom,Apparel,Size / Fit Issue,38,1.0,4282.0,34.21,3.08
-WH-HYD,Hyderabad Shamshabad Hub,PeakWalk,Footwear,Damaged / Quality Defect,19,3.0,2029.0,26.32,3.05
-WH-DEL,Delhi NCR Hub,AetherWear,Apparel,Coupon / Promo Issue,17,0.0,2432.0,52.94,3.12
-WH-DEL,Delhi NCR Hub,ThreadLoom,Apparel,Order Cancellation Issue,24,3.0,3587.0,54.17,2.92
-WH-DEL,Delhi NCR Hub,ThreadLoom,Apparel,Counterfeit / Dispute,13,10.0,1531.0,23.08,3.08
-WH-CCU,Kolkata Uluberia Hub,IndigoNest,Apparel,Order Cancellation Issue,14,0.0,1424.0,35.71,3.14
-WH-HYD,Hyderabad Shamshabad Hub,CarryEdge,Accessories,Damaged / Quality Defect,22,4.0,2321.0,27.27,3.41
-WH-HYD,Hyderabad Shamshabad Hub,SoleCraft,Footwear,Missing Item,7,0.0,996.0,71.43,2.29
-WH-DEL,Delhi NCR Hub,VelvetKnot,Apparel,Wrong Item Delivered,17,1.0,1682.0,29.41,2.88
-WH-HYD,Hyderabad Shamshabad Hub,LuxeTint,Beauty,Wrong Item Delivered,13,5.0,1957.0,53.85,2.92
-WH-DEL,Delhi NCR Hub,DewDrop,Beauty,Wallet / Loyalty Query,13,3.0,1156.0,23.08,3.69
-WH-BLR,Bengaluru Hoskote Hub,StrideLab,Footwear,Damaged / Quality Defect,12,1.0,1299.0,41.67,3.0
-WH-BOM,Mumbai Bhiwandi Hub,CarryEdge,Accessories,Order Cancellation Issue,14,0.0,1395.0,7.14,3.71
-WH-DEL,Delhi NCR Hub,PeakWalk,Footwear,Wallet / Loyalty Query,20,1.0,2981.0,65.0,3.05
-WH-CCU,Kolkata Uluberia Hub,BlinkBits,Accessories,Payment / Double Charge,10,6.0,1003.0,10.0,2.9
-WH-DEL,Delhi NCR Hub,VelvetKnot,Apparel,Wallet / Loyalty Query,10,0.0,1368.0,60.0,2.8
-WH-CCU,Kolkata Uluberia Hub,CarryEdge,Accessories,Wallet / Loyalty Query,12,0.0,1267.0,33.33,3.25
-WH-DEL,Delhi NCR Hub,KoraStudio,Apparel,Coupon / Promo Issue,9,0.0,965.0,44.44,3.67
-WH-BLR,Bengaluru Hoskote Hub,PureBotanica,Beauty,Wrong Item Delivered,16,2.0,2286.0,56.25,2.63
-WH-CCU,Kolkata Uluberia Hub,AetherWear,Apparel,Coupon / Promo Issue,2,1.0,145.0,0.0,4.0
-WH-BOM,Mumbai Bhiwandi Hub,StrideLab,Footwear,Damaged / Quality Defect,11,4.0,1044.0,18.18,3.27
-WH-CCU,Kolkata Uluberia Hub,DewDrop,Beauty,Coupon / Promo Issue,5,0.0,455.0,20.0,4.4
-WH-CCU,Kolkata Uluberia Hub,CarryEdge,Accessories,Wrong Item Delivered,8,1.0,617.0,0.0,3.88
-WH-HYD,Hyderabad Shamshabad Hub,KoraStudio,Apparel,Payment / Double Charge,3,0.0,438.0,66.67,2.67
-WH-BOM,Mumbai Bhiwandi Hub,ThreadLoom,Apparel,Missing Item,23,7.0,2521.0,30.43,3.17
-WH-CCU,Kolkata Uluberia Hub,IndigoNest,Apparel,Counterfeit / Dispute,2,2.0,310.0,0.0,3.0
-WH-HYD,Hyderabad Shamshabad Hub,VelvetKnot,Apparel,Counterfeit / Dispute,3,3.0,265.0,0.0,3.67
-WH-BOM,Mumbai Bhiwandi Hub,AetherWear,Apparel,Return Pickup Failed,24,0.0,3122.0,54.17,3.04
-WH-CCU,Kolkata Uluberia Hub,SoleCraft,Footwear,Refund Delay,19,1.0,2197.0,26.32,3.16
-WH-BOM,Mumbai Bhiwandi Hub,LuxeTint,Beauty,Damaged / Quality Defect,35,8.0,3740.0,34.29,3.03
-WH-DEL,Delhi NCR Hub,ThreadLoom,Apparel,Size / Fit Issue,40,1.0,5203.0,50.0,3.08
-WH-HYD,Hyderabad Shamshabad Hub,VelvetKnot,Apparel,Late Delivery,23,0.0,2987.0,52.17,3.04
-WH-BOM,Mumbai Bhiwandi Hub,IndigoNest,Apparel,Damaged / Quality Defect,22,5.0,2609.0,36.36,3.27
-WH-BOM,Mumbai Bhiwandi Hub,CarryEdge,Accessories,Size / Fit Issue,30,2.0,2825.0,26.67,3.33
-WH-BOM,Mumbai Bhiwandi Hub,PureBotanica,Beauty,Missing Item,16,4.0,1453.0,18.75,3.5
-WH-DEL,Delhi NCR Hub,ThreadLoom,Apparel,Late Delivery,53,0.0,7305.0,52.83,3.17
-WH-HYD,Hyderabad Shamshabad Hub,PureBotanica,Beauty,Return Pickup Failed,7,0.0,741.0,14.29,3.86
-WH-HYD,Hyderabad Shamshabad Hub,VelvetKnot,Apparel,Size / Fit Issue,22,1.0,2781.0,36.36,3.18
-WH-HYD,Hyderabad Shamshabad Hub,VelvetKnot,Apparel,Missing Item,11,0.0,1261.0,27.27,3.45
-WH-HYD,Hyderabad Shamshabad Hub,SoleCraft,Footwear,Order Cancellation Issue,9,1.0,829.0,0.0,3.56
-WH-BLR,Bengaluru Hoskote Hub,TickTheory,Accessories,Coupon / Promo Issue,12,0.0,1349.0,41.67,3.17
-WH-BOM,Mumbai Bhiwandi Hub,PureBotanica,Beauty,Late Delivery,37,1.0,4701.0,35.14,3.16
-WH-CCU,Kolkata Uluberia Hub,IndigoNest,Apparel,Size / Fit Issue,24,2.0,2850.0,33.33,2.96
-WH-CCU,Kolkata Uluberia Hub,StrideLab,Footwear,Wallet / Loyalty Query,3,1.0,250.0,33.33,4.0
-WH-DEL,Delhi NCR Hub,UrbanSutra,Apparel,Late Delivery,45,3.0,5589.0,42.22,3.16
-WH-BOM,Mumbai Bhiwandi Hub,CarryEdge,Accessories,Late Delivery,46,5.0,4971.0,34.78,3.22
-WH-BOM,Mumbai Bhiwandi Hub,UrbanSutra,Apparel,Return Pickup Failed,16,1.0,1875.0,31.25,3.63
-WH-DEL,Delhi NCR Hub,UrbanSutra,Apparel,Size / Fit Issue,28,1.0,3269.0,39.29,3.21
-WH-CCU,Kolkata Uluberia Hub,BlinkBits,Accessories,Wallet / Loyalty Query,8,0.0,877.0,25.0,3.38
-WH-HYD,Hyderabad Shamshabad Hub,SoleCraft,Footwear,Counterfeit / Dispute,9,7.0,1149.0,44.44,2.67
-WH-DEL,Delhi NCR Hub,ThreadLoom,Apparel,Missing Item,18,4.0,2430.0,50.0,2.67
-WH-BOM,Mumbai Bhiwandi Hub,UrbanSutra,Apparel,Refund Delay,26,0.0,3252.0,42.31,3.04
-WH-BOM,Mumbai Bhiwandi Hub,ThreadLoom,Apparel,Order Cancellation Issue,23,1.0,2733.0,39.13,3.22
-WH-BOM,Mumbai Bhiwandi Hub,ThreadLoom,Apparel,Counterfeit / Dispute,13,11.0,1733.0,38.46,3.0
-WH-HYD,Hyderabad Shamshabad Hub,PureBotanica,Beauty,Refund Delay,7,1.0,895.0,42.86,3.29
-WH-CCU,Kolkata Uluberia Hub,StrideLab,Footwear,Wrong Item Delivered,5,1.0,600.0,0.0,3.2
-WH-DEL,Delhi NCR Hub,BrassAndCo,Accessories,Damaged / Quality Defect,25,5.0,2805.0,28.0,3.28
-WH-BLR,Bengaluru Hoskote Hub,PeakWalk,Footwear,Refund Delay,38,3.0,4790.0,36.84,2.89
-WH-DEL,Delhi NCR Hub,VelvetKnot,Apparel,Payment / Double Charge,14,4.0,1714.0,42.86,2.93
-WH-CCU,Kolkata Uluberia Hub,IndigoNest,Apparel,Late Delivery,24,1.0,3004.0,54.17,3.0
-WH-BLR,Bengaluru Hoskote Hub,PeakWalk,Footwear,Return Pickup Failed,26,2.0,2644.0,26.92,3.31
-WH-CCU,Kolkata Uluberia Hub,VelvetKnot,Apparel,Coupon / Promo Issue,10,1.0,1159.0,50.0,3.7
-WH-DEL,Delhi NCR Hub,PeakWalk,Footwear,Payment / Double Charge,14,3.0,1742.0,42.86,2.79
-WH-BOM,Mumbai Bhiwandi Hub,AetherWear,Apparel,Refund Delay,21,0.0,2555.0,42.86,2.67
-WH-HYD,Hyderabad Shamshabad Hub,LuxeTint,Beauty,Payment / Double Charge,8,1.0,1074.0,25.0,2.75
-WH-BOM,Mumbai Bhiwandi Hub,VelvetKnot,Apparel,Damaged / Quality Defect,30,4.0,3946.0,43.33,3.07
-WH-BOM,Mumbai Bhiwandi Hub,PureBotanica,Beauty,Size / Fit Issue,19,0.0,1883.0,21.05,3.42
-WH-BOM,Mumbai Bhiwandi Hub,TickTheory,Accessories,Order Cancellation Issue,19,0.0,2188.0,36.84,3.26
-WH-DEL,Delhi NCR Hub,AuraGlow,Beauty,Coupon / Promo Issue,17,1.0,2214.0,41.18,3.41
-WH-CCU,Kolkata Uluberia Hub,UrbanSutra,Apparel,Damaged / Quality Defect,10,1.0,794.0,10.0,2.9
-WH-BOM,Mumbai Bhiwandi Hub,CarryEdge,Accessories,Missing Item,18,3.0,2104.0,38.89,3.28
-WH-HYD,Hyderabad Shamshabad Hub,KoraStudio,Apparel,Wallet / Loyalty Query,7,0.0,1066.0,14.29,3.86
-WH-CCU,Kolkata Uluberia Hub,CarryEdge,Accessories,Payment / Double Charge,9,4.0,1183.0,55.56,2.44
-WH-BOM,Mumbai Bhiwandi Hub,TickTheory,Accessories,Counterfeit / Dispute,9,9.0,1124.0,44.44,2.78
-WH-CCU,Kolkata Uluberia Hub,AuraGlow,Beauty,Damaged / Quality Defect,9,3.0,869.0,22.22,3.56
-WH-DEL,Delhi NCR Hub,DewDrop,Beauty,Payment / Double Charge,14,3.0,1732.0,35.71,3.0
-WH-CCU,Kolkata Uluberia Hub,SoleCraft,Footwear,Return Pickup Failed,17,0.0,1875.0,23.53,3.47
-WH-DEL,Delhi NCR Hub,UrbanSutra,Apparel,Missing Item,7,1.0,1047.0,42.86,2.29
-WH-HYD,Hyderabad Shamshabad Hub,AetherWear,Apparel,Damaged / Quality Defect,9,1.0,916.0,33.33,3.22
-WH-BOM,Mumbai Bhiwandi Hub,DewDrop,Beauty,Coupon / Promo Issue,11,0.0,1150.0,36.36,3.64
-WH-DEL,Delhi NCR Hub,PureBotanica,Beauty,Damaged / Quality Defect,9,1.0,1125.0,33.33,2.78
-WH-BLR,Bengaluru Hoskote Hub,PureBotanica,Beauty,Payment / Double Charge,10,2.0,1397.0,30.0,2.9
-WH-CCU,Kolkata Uluberia Hub,TickTheory,Accessories,Damaged / Quality Defect,5,2.0,788.0,40.0,2.8
-WH-HYD,Hyderabad Shamshabad Hub,KoraStudio,Apparel,Wrong Item Delivered,5,2.0,691.0,40.0,3.4
-WH-CCU,Kolkata Uluberia Hub,IndigoNest,Apparel,Missing Item,7,1.0,875.0,57.14,2.43
-WH-CCU,Kolkata Uluberia Hub,BlinkBits,Accessories,Wrong Item Delivered,7,1.0,939.0,14.29,3.43
-WH-HYD,Hyderabad Shamshabad Hub,UrbanSutra,Apparel,Coupon / Promo Issue,1,0.0,143.0,100.0,2.0
-WH-BLR,Bengaluru Hoskote Hub,LuxeTint,Beauty,Order Cancellation Issue,29,0.0,3440.0,34.48,3.28
-WH-BOM,Mumbai Bhiwandi Hub,StrideLab,Footwear,Coupon / Promo Issue,11,2.0,1484.0,54.55,3.18
-WH-BLR,Bengaluru Hoskote Hub,IndigoNest,Apparel,Late Delivery,38,3.0,4360.0,31.58,3.58
-WH-HYD,Hyderabad Shamshabad Hub,CloudStep,Footwear,Late Delivery,36,1.0,4243.0,36.11,2.89
-WH-DEL,Delhi NCR Hub,CarryEdge,Accessories,Missing Item,15,2.0,1296.0,20.0,3.13
-WH-CCU,Kolkata Uluberia Hub,CloudStep,Footwear,Missing Item,11,1.0,1445.0,45.45,2.82
-WH-BLR,Bengaluru Hoskote Hub,CloudStep,Footwear,Missing Item,15,3.0,2046.0,40.0,2.87
-WH-CCU,Kolkata Uluberia Hub,LuxeTint,Beauty,Counterfeit / Dispute,3,3.0,500.0,33.33,1.67
-WH-HYD,Hyderabad Shamshabad Hub,PureBotanica,Beauty,Wrong Item Delivered,8,2.0,1117.0,50.0,2.5
-WH-HYD,Hyderabad Shamshabad Hub,PureBotanica,Beauty,Wallet / Loyalty Query,6,1.0,405.0,16.67,3.83
-WH-BLR,Bengaluru Hoskote Hub,CloudStep,Footwear,Late Delivery,55,3.0,7391.0,50.91,2.67
-WH-BOM,Mumbai Bhiwandi Hub,BrassAndCo,Accessories,Late Delivery,58,5.0,7979.0,53.45,2.78
-WH-CCU,Kolkata Uluberia Hub,SoleCraft,Footwear,Wallet / Loyalty Query,8,0.0,987.0,50.0,3.38
-WH-BOM,Mumbai Bhiwandi Hub,CloudStep,Footwear,Coupon / Promo Issue,12,0.0,1388.0,58.33,2.67
-WH-CCU,Kolkata Uluberia Hub,BlinkBits,Accessories,Return Pickup Failed,16,1.0,1836.0,37.5,3.25
-WH-DEL,Delhi NCR Hub,CarryEdge,Accessories,Size / Fit Issue,42,2.0,5347.0,35.71,3.14
-WH-BLR,Bengaluru Hoskote Hub,UrbanSutra,Apparel,Late Delivery,32,5.0,3879.0,43.75,2.94
-WH-BOM,Mumbai Bhiwandi Hub,SoleCraft,Footwear,Coupon / Promo Issue,11,0.0,1653.0,54.55,3.55
-WH-BLR,Bengaluru Hoskote Hub,AetherWear,Apparel,Order Cancellation Issue,20,0.0,2388.0,40.0,3.2
-WH-HYD,Hyderabad Shamshabad Hub,BlinkBits,Accessories,Order Cancellation Issue,12,0.0,1470.0,41.67,3.33
-WH-BLR,Bengaluru Hoskote Hub,UrbanSutra,Apparel,Size / Fit Issue,18,2.0,2184.0,27.78,3.33
-WH-BLR,Bengaluru Hoskote Hub,PeakWalk,Footwear,Wrong Item Delivered,17,3.0,2328.0,47.06,3.06
-WH-DEL,Delhi NCR Hub,AetherWear,Apparel,Damaged / Quality Defect,18,3.0,2077.0,27.78,3.39
-WH-DEL,Delhi NCR Hub,SoleCraft,Footwear,Payment / Double Charge,16,4.0,1888.0,25.0,3.06
-WH-CCU,Kolkata Uluberia Hub,CloudStep,Footwear,Late Delivery,21,1.0,3100.0,38.1,2.95
-WH-BLR,Bengaluru Hoskote Hub,AuraGlow,Beauty,Order Cancellation Issue,10,0.0,1265.0,30.0,3.5
-WH-BLR,Bengaluru Hoskote Hub,CloudStep,Footwear,Size / Fit Issue,31,3.0,3851.0,45.16,3.42
-WH-BLR,Bengaluru Hoskote Hub,LuxeTint,Beauty,Counterfeit / Dispute,7,6.0,797.0,42.86,3.43
-WH-HYD,Hyderabad Shamshabad Hub,PeakWalk,Footwear,Coupon / Promo Issue,12,1.0,1520.0,41.67,3.25
-WH-CCU,Kolkata Uluberia Hub,ThreadLoom,Apparel,Counterfeit / Dispute,6,6.0,689.0,33.33,3.0
-WH-HYD,Hyderabad Shamshabad Hub,KoraStudio,Apparel,Refund Delay,9,0.0,1199.0,44.44,3.44
-WH-CCU,Kolkata Uluberia Hub,SoleCraft,Footwear,Wrong Item Delivered,13,2.0,1657.0,38.46,3.23
-WH-BOM,Mumbai Bhiwandi Hub,KoraStudio,Apparel,Damaged / Quality Defect,15,3.0,1928.0,40.0,2.67
-WH-BOM,Mumbai Bhiwandi Hub,BrassAndCo,Accessories,Missing Item,25,3.0,2295.0,16.0,3.48
-WH-BLR,Bengaluru Hoskote Hub,ThreadLoom,Apparel,Counterfeit / Dispute,12,9.0,1674.0,58.33,2.58
-WH-HYD,Hyderabad Shamshabad Hub,BlinkBits,Accessories,Counterfeit / Dispute,8,7.0,905.0,12.5,3.38
-WH-BOM,Mumbai Bhiwandi Hub,UrbanSutra,Apparel,Wallet / Loyalty Query,10,0.0,913.0,20.0,3.2
-WH-HYD,Hyderabad Shamshabad Hub,TickTheory,Accessories,Coupon / Promo Issue,11,0.0,1104.0,27.27,4.0
-WH-DEL,Delhi NCR Hub,StrideLab,Footwear,Payment / Double Charge,9,3.0,1146.0,44.44,2.89
-WH-HYD,Hyderabad Shamshabad Hub,CloudStep,Footwear,Size / Fit Issue,22,1.0,3043.0,50.0,2.91
-WH-CCU,Kolkata Uluberia Hub,BlinkBits,Accessories,Refund Delay,27,0.0,3744.0,51.85,3.0
-WH-BLR,Bengaluru Hoskote Hub,IndigoNest,Apparel,Size / Fit Issue,39,2.0,4373.0,30.77,3.26
-WH-BLR,Bengaluru Hoskote Hub,BrassAndCo,Accessories,Damaged / Quality Defect,16,3.0,2118.0,43.75,2.81
-WH-BLR,Bengaluru Hoskote Hub,VelvetKnot,Apparel,Damaged / Quality Defect,24,9.0,2441.0,25.0,3.08
-WH-BLR,Bengaluru Hoskote Hub,SoleCraft,Footwear,Coupon / Promo Issue,11,1.0,1514.0,36.36,3.45
-WH-BOM,Mumbai Bhiwandi Hub,UrbanSutra,Apparel,Wrong Item Delivered,25,5.0,3174.0,28.0,3.0
-WH-DEL,Delhi NCR Hub,KoraStudio,Apparel,Damaged / Quality Defect,16,1.0,1888.0,31.25,3.31
-WH-BLR,Bengaluru Hoskote Hub,AetherWear,Apparel,Counterfeit / Dispute,10,10.0,1620.0,60.0,2.6
-WH-BOM,Mumbai Bhiwandi Hub,BrassAndCo,Accessories,Size / Fit Issue,27,1.0,3301.0,40.74,3.19
-WH-DEL,Delhi NCR Hub,CloudStep,Footwear,Damaged / Quality Defect,35,9.0,4147.0,34.29,3.11
-WH-HYD,Hyderabad Shamshabad Hub,KoraStudio,Apparel,Return Pickup Failed,8,0.0,1115.0,75.0,3.63
-WH-BLR,Bengaluru Hoskote Hub,IndigoNest,Apparel,Missing Item,12,3.0,1527.0,41.67,2.75
-WH-DEL,Delhi NCR Hub,CarryEdge,Accessories,Late Delivery,46,2.0,5561.0,39.13,3.15
-WH-BLR,Bengaluru Hoskote Hub,BlinkBits,Accessories,Coupon / Promo Issue,14,1.0,1344.0,14.29,3.71
-WH-BLR,Bengaluru Hoskote Hub,StrideLab,Footwear,Coupon / Promo Issue,7,0.0,780.0,42.86,3.86
-WH-HYD,Hyderabad Shamshabad Hub,CloudStep,Footwear,Missing Item,9,2.0,1466.0,44.44,2.78
-WH-BLR,Bengaluru Hoskote Hub,PeakWalk,Footwear,Wallet / Loyalty Query,15,0.0,1996.0,53.33,2.87
-WH-BLR,Bengaluru Hoskote Hub,ThreadLoom,Apparel,Order Cancellation Issue,16,0.0,2378.0,56.25,2.75
-WH-BOM,Mumbai Bhiwandi Hub,AetherWear,Apparel,Wallet / Loyalty Query,6,0.0,729.0,50.0,3.67
-WH-CCU,Kolkata Uluberia Hub,AetherWear,Apparel,Damaged / Quality Defect,8,2.0,814.0,25.0,3.5
-WH-BOM,Mumbai Bhiwandi Hub,AetherWear,Apparel,Wrong Item Delivered,19,3.0,2445.0,42.11,3.11
-WH-DEL,Delhi NCR Hub,IndigoNest,Apparel,Coupon / Promo Issue,15,0.0,1830.0,40.0,3.33
-WH-BLR,Bengaluru Hoskote Hub,UrbanSutra,Apparel,Missing Item,9,3.0,1187.0,55.56,3.33
-WH-CCU,Kolkata Uluberia Hub,BrassAndCo,Accessories,Order Cancellation Issue,7,0.0,928.0,28.57,3.43
-WH-BLR,Bengaluru Hoskote Hub,AuraGlow,Beauty,Counterfeit / Dispute,8,7.0,957.0,25.0,3.13
-WH-CCU,Kolkata Uluberia Hub,StrideLab,Footwear,Return Pickup Failed,11,1.0,1712.0,54.55,3.45
-WH-CCU,Kolkata Uluberia Hub,LuxeTint,Beauty,Order Cancellation Issue,10,1.0,780.0,10.0,3.6
-WH-CCU,Kolkata Uluberia Hub,CloudStep,Footwear,Size / Fit Issue,17,1.0,2570.0,47.06,2.94
-WH-CCU,Kolkata Uluberia Hub,DewDrop,Beauty,Damaged / Quality Defect,5,1.0,393.0,0.0,3.6
-WH-HYD,Hyderabad Shamshabad Hub,CarryEdge,Accessories,Coupon / Promo Issue,2,1.0,107.0,0.0,4.0
-WH-CCU,Kolkata Uluberia Hub,StrideLab,Footwear,Refund Delay,5,0.0,609.0,20.0,2.8
-WH-CCU,Kolkata Uluberia Hub,BrassAndCo,Accessories,Counterfeit / Dispute,8,7.0,1059.0,50.0,2.75
-WH-CCU,Kolkata Uluberia Hub,ThreadLoom,Apparel,Order Cancellation Issue,5,1.0,574.0,40.0,3.0
-WH-DEL,Delhi NCR Hub,PeakWalk,Footwear,Size / Fit Issue,49,2.0,6129.0,44.9,2.94
-WH-BOM,Mumbai Bhiwandi Hub,AuraGlow,Beauty,Coupon / Promo Issue,18,0.0,2435.0,50.0,2.83
-WH-BLR,Bengaluru Hoskote Hub,PureBotanica,Beauty,Missing Item,10,3.0,1106.0,30.0,3.1
-WH-HYD,Hyderabad Shamshabad Hub,LuxeTint,Beauty,Size / Fit Issue,23,1.0,3058.0,56.52,3.0
-WH-DEL,Delhi NCR Hub,VelvetKnot,Apparel,Late Delivery,43,3.0,4909.0,34.88,3.12
-WH-CCU,Kolkata Uluberia Hub,ThreadLoom,Apparel,Return Pickup Failed,26,3.0,3213.0,30.77,3.27
-WH-DEL,Delhi NCR Hub,VelvetKnot,Apparel,Missing Item,18,3.0,2254.0,27.78,3.0
-WH-HYD,Hyderabad Shamshabad Hub,LuxeTint,Beauty,Late Delivery,32,2.0,4014.0,50.0,2.84
-WH-HYD,Hyderabad Shamshabad Hub,SoleCraft,Footwear,Wrong Item Delivered,10,2.0,1253.0,30.0,2.9
-WH-BOM,Mumbai Bhiwandi Hub,ThreadLoom,Apparel,Wallet / Loyalty Query,13,1.0,1173.0,15.38,3.92
-WH-CCU,Kolkata Uluberia Hub,IndigoNest,Apparel,Payment / Double Charge,9,1.0,1334.0,55.56,2.78
-WH-BLR,Bengaluru Hoskote Hub,AuraGlow,Beauty,Refund Delay,23,0.0,2861.0,47.83,3.09
-WH-CCU,Kolkata Uluberia Hub,KoraStudio,Apparel,Damaged / Quality Defect,5,0.0,445.0,20.0,2.6
-WH-BLR,Bengaluru Hoskote Hub,LuxeTint,Beauty,Return Pickup Failed,30,0.0,3762.0,43.33,2.9
-WH-BOM,Mumbai Bhiwandi Hub,ThreadLoom,Apparel,Wrong Item Delivered,43,10.0,5406.0,41.86,2.84
-WH-BLR,Bengaluru Hoskote Hub,CarryEdge,Accessories,Damaged / Quality Defect,21,3.0,2154.0,33.33,2.76
-WH-BLR,Bengaluru Hoskote Hub,LuxeTint,Beauty,Refund Delay,38,2.0,4752.0,36.84,3.08
-WH-HYD,Hyderabad Shamshabad Hub,SoleCraft,Footwear,Wallet / Loyalty Query,11,1.0,1359.0,36.36,3.64
-WH-CCU,Kolkata Uluberia Hub,CarryEdge,Accessories,Size / Fit Issue,14,2.0,1719.0,35.71,3.5
-WH-BLR,Bengaluru Hoskote Hub,AetherWear,Apparel,Refund Delay,11,0.0,1785.0,63.64,3.09
-WH-BLR,Bengaluru Hoskote Hub,PureBotanica,Beauty,Size / Fit Issue,19,0.0,2209.0,42.11,3.0
-WH-DEL,Delhi NCR Hub,TickTheory,Accessories,Coupon / Promo Issue,20,2.0,2375.0,40.0,3.65
-WH-BLR,Bengaluru Hoskote Hub,ThreadLoom,Apparel,Refund Delay,40,0.0,5245.0,37.5,2.98
-WH-CCU,Kolkata Uluberia Hub,ThreadLoom,Apparel,Refund Delay,23,0.0,3030.0,34.78,2.87
-WH-CCU,Kolkata Uluberia Hub,PeakWalk,Footwear,Coupon / Promo Issue,10,1.0,802.0,20.0,4.0
-WH-BLR,Bengaluru Hoskote Hub,ThreadLoom,Apparel,Return Pickup Failed,37,1.0,4497.0,40.54,3.3
-WH-CCU,Kolkata Uluberia Hub,BlinkBits,Accessories,Order Cancellation Issue,8,0.0,923.0,37.5,3.63
-WH-DEL,Delhi NCR Hub,VelvetKnot,Apparel,Size / Fit Issue,49,5.0,5498.0,32.65,3.2
-WH-HYD,Hyderabad Shamshabad Hub,BlinkBits,Accessories,Return Pickup Failed,22,3.0,2501.0,36.36,3.32
-WH-BOM,Mumbai Bhiwandi Hub,TickTheory,Accessories,Wallet / Loyalty Query,16,3.0,1558.0,31.25,3.38
-WH-DEL,Delhi NCR Hub,DewDrop,Beauty,Late Delivery,43,2.0,5815.0,44.19,2.95
-WH-CCU,Kolkata Uluberia Hub,CarryEdge,Accessories,Late Delivery,20,0.0,2054.0,40.0,3.65
-WH-DEL,Delhi NCR Hub,ThreadLoom,Apparel,Payment / Double Charge,18,4.0,2090.0,44.44,2.94
-WH-DEL,Delhi NCR Hub,PeakWalk,Footwear,Late Delivery,58,2.0,7633.0,51.72,2.83
-WH-HYD,Hyderabad Shamshabad Hub,KoraStudio,Apparel,Order Cancellation Issue,9,0.0,746.0,11.11,3.33
-WH-CCU,Kolkata Uluberia Hub,BrassAndCo,Accessories,Return Pickup Failed,19,2.0,2016.0,26.32,3.16
-WH-BLR,Bengaluru Hoskote Hub,PureBotanica,Beauty,Late Delivery,28,1.0,2852.0,25.0,3.39
-WH-HYD,Hyderabad Shamshabad Hub,LuxeTint,Beauty,Missing Item,12,3.0,1758.0,50.0,2.67
-WH-CCU,Kolkata Uluberia Hub,LuxeTint,Beauty,Return Pickup Failed,13,1.0,2091.0,61.54,2.85
-WH-CCU,Kolkata Uluberia Hub,LuxeTint,Beauty,Refund Delay,16,1.0,1798.0,31.25,3.25
-WH-HYD,Hyderabad Shamshabad Hub,VelvetKnot,Apparel,Payment / Double Charge,11,0.0,1517.0,63.64,2.82
-WH-BLR,Bengaluru Hoskote Hub,AuraGlow,Beauty,Return Pickup Failed,23,2.0,3208.0,56.52,2.87
-WH-DEL,Delhi NCR Hub,DewDrop,Beauty,Size / Fit Issue,24,0.0,3248.0,45.83,3.04
-WH-DEL,Delhi NCR Hub,PeakWalk,Footwear,Missing Item,15,3.0,1615.0,26.67,3.47
-WH-BOM,Mumbai Bhiwandi Hub,PureBotanica,Beauty,Payment / Double Charge,19,4.0,1857.0,21.05,3.05
-WH-BOM,Mumbai Bhiwandi Hub,CarryEdge,Accessories,Payment / Double Charge,17,4.0,1838.0,35.29,3.12
-WH-HYD,Hyderabad Shamshabad Hub,BlinkBits,Accessories,Refund Delay,15,0.0,2080.0,40.0,3.27
-WH-DEL,Delhi NCR Hub,DewDrop,Beauty,Missing Item,10,2.0,1296.0,40.0,3.0
-WH-BLR,Bengaluru Hoskote Hub,AetherWear,Apparel,Return Pickup Failed,12,0.0,1407.0,25.0,3.17
-WH-CCU,Kolkata Uluberia Hub,CarryEdge,Accessories,Missing Item,9,3.0,1162.0,33.33,2.89
-WH-BOM,Mumbai Bhiwandi Hub,TickTheory,Accessories,Wrong Item Delivered,24,8.0,2732.0,29.17,3.29
-WH-BLR,Bengaluru Hoskote Hub,KoraStudio,Apparel,Damaged / Quality Defect,12,3.0,1422.0,16.67,3.0
-WH-CCU,Kolkata Uluberia Hub,BlinkBits,Accessories,Counterfeit / Dispute,8,7.0,1073.0,50.0,2.88
-WH-DEL,Delhi NCR Hub,UrbanSutra,Apparel,Payment / Double Charge,11,2.0,1412.0,45.45,2.82
-WH-CCU,Kolkata Uluberia Hub,StrideLab,Footwear,Order Cancellation Issue,2,0.0,163.0,0.0,4.0
-WH-CCU,Kolkata Uluberia Hub,BrassAndCo,Accessories,Refund Delay,13,1.0,1339.0,15.38,3.62
-WH-CCU,Kolkata Uluberia Hub,StrideLab,Footwear,Counterfeit / Dispute,3,1.0,472.0,66.67,2.67
-WH-HYD,Hyderabad Shamshabad Hub,KoraStudio,Apparel,Counterfeit / Dispute,3,3.0,450.0,33.33,3.0
-WH-BOM,Mumbai Bhiwandi Hub,AuraGlow,Beauty,Late Delivery,42,0.0,5908.0,59.52,2.76
-WH-DEL,Delhi NCR Hub,CloudStep,Footwear,Wallet / Loyalty Query,15,1.0,1574.0,20.0,3.93
-WH-BOM,Mumbai Bhiwandi Hub,VelvetKnot,Apparel,Return Pickup Failed,22,0.0,2882.0,54.55,2.68
-WH-DEL,Delhi NCR Hub,TickTheory,Accessories,Missing Item,19,2.0,2304.0,36.84,3.0
-WH-DEL,Delhi NCR Hub,DewDrop,Beauty,Coupon / Promo Issue,16,0.0,2223.0,50.0,3.13
-WH-BOM,Mumbai Bhiwandi Hub,UrbanSutra,Apparel,Damaged / Quality Defect,16,4.0,1601.0,25.0,3.06
-WH-BOM,Mumbai Bhiwandi Hub,VelvetKnot,Apparel,Refund Delay,32,2.0,4587.0,43.75,2.97
-WH-DEL,Delhi NCR Hub,BlinkBits,Accessories,Order Cancellation Issue,14,2.0,1650.0,21.43,3.64
-WH-BLR,Bengaluru Hoskote Hub,PeakWalk,Footwear,Damaged / Quality Defect,28,7.0,3371.0,35.71,2.93
-WH-BLR,Bengaluru Hoskote Hub,VelvetKnot,Apparel,Wallet / Loyalty Query,10,1.0,1124.0,40.0,3.5
-WH-BLR,Bengaluru Hoskote Hub,TickTheory,Accessories,Payment / Double Charge,15,4.0,2041.0,40.0,2.93
-WH-BOM,Mumbai Bhiwandi Hub,PeakWalk,Footwear,Order Cancellation Issue,21,0.0,2693.0,47.62,3.1
-WH-HYD,Hyderabad Shamshabad Hub,PureBotanica,Beauty,Damaged / Quality Defect,12,1.0,1236.0,16.67,3.33
-WH-BOM,Mumbai Bhiwandi Hub,LuxeTint,Beauty,Return Pickup Failed,27,2.0,3370.0,44.44,3.07
-WH-DEL,Delhi NCR Hub,VelvetKnot,Apparel,Coupon / Promo Issue,17,3.0,1609.0,23.53,3.82
-WH-DEL,Delhi NCR Hub,PureBotanica,Beauty,Refund Delay,25,2.0,3327.0,48.0,2.84
-WH-CCU,Kolkata Uluberia Hub,DewDrop,Beauty,Wrong Item Delivered,12,4.0,1389.0,33.33,3.08
-WH-CCU,Kolkata Uluberia Hub,PeakWalk,Footwear,Late Delivery,39,1.0,5690.0,51.28,2.77
-WH-DEL,Delhi NCR Hub,TickTheory,Accessories,Late Delivery,38,4.0,4370.0,34.21,3.32
-WH-CCU,Kolkata Uluberia Hub,AuraGlow,Beauty,Refund Delay,21,1.0,2589.0,33.33,2.9
-WH-BLR,Bengaluru Hoskote Hub,BrassAndCo,Accessories,Wallet / Loyalty Query,21,0.0,2626.0,52.38,3.52
-WH-BOM,Mumbai Bhiwandi Hub,DewDrop,Beauty,Payment / Double Charge,13,3.0,1413.0,23.08,3.08
-WH-BOM,Mumbai Bhiwandi Hub,IndigoNest,Apparel,Refund Delay,26,0.0,2972.0,26.92,3.12
-WH-DEL,Delhi NCR Hub,AetherWear,Apparel,Wallet / Loyalty Query,12,0.0,1382.0,33.33,3.67
-WH-CCU,Kolkata Uluberia Hub,PeakWalk,Footwear,Size / Fit Issue,35,1.0,3923.0,34.29,2.91
-WH-CCU,Kolkata Uluberia Hub,CarryEdge,Accessories,Coupon / Promo Issue,13,1.0,1388.0,38.46,3.54
-WH-HYD,Hyderabad Shamshabad Hub,LuxeTint,Beauty,Coupon / Promo Issue,9,0.0,781.0,11.11,3.67
-WH-BLR,Bengaluru Hoskote Hub,VelvetKnot,Apparel,Wrong Item Delivered,13,2.0,1492.0,30.77,2.69
-WH-BOM,Mumbai Bhiwandi Hub,LuxeTint,Beauty,Refund Delay,33,1.0,4451.0,39.39,2.88
-WH-DEL,Delhi NCR Hub,BrassAndCo,Accessories,Return Pickup Failed,19,0.0,2578.0,47.37,3.05
-WH-HYD,Hyderabad Shamshabad Hub,UrbanSutra,Apparel,Payment / Double Charge,11,3.0,1549.0,54.55,2.73
-WH-DEL,Delhi NCR Hub,BrassAndCo,Accessories,Refund Delay,30,1.0,4284.0,46.67,2.83
-WH-DEL,Delhi NCR Hub,AetherWear,Apparel,Wrong Item Delivered,14,4.0,1915.0,64.29,2.64
-WH-CCU,Kolkata Uluberia Hub,UrbanSutra,Apparel,Return Pickup Failed,22,1.0,2652.0,36.36,3.23
-WH-DEL,Delhi NCR Hub,TickTheory,Accessories,Size / Fit Issue,34,1.0,4273.0,47.06,3.03
-WH-CCU,Kolkata Uluberia Hub,PureBotanica,Beauty,Order Cancellation Issue,11,2.0,1285.0,36.36,3.27
-WH-BOM,Mumbai Bhiwandi Hub,AuraGlow,Beauty,Missing Item,22,4.0,2673.0,36.36,3.0
-WH-CCU,Kolkata Uluberia Hub,PeakWalk,Footwear,Missing Item,7,3.0,632.0,28.57,3.43
-WH-BOM,Mumbai Bhiwandi Hub,AetherWear,Apparel,Damaged / Quality Defect,12,5.0,1670.0,41.67,2.75
-WH-CCU,Kolkata Uluberia Hub,TickTheory,Accessories,Refund Delay,25,1.0,2813.0,28.0,3.2
-WH-CCU,Kolkata Uluberia Hub,TickTheory,Accessories,Return Pickup Failed,16,0.0,2679.0,75.0,2.56
-WH-DEL,Delhi NCR Hub,PureBotanica,Beauty,Return Pickup Failed,22,2.0,3395.0,50.0,2.73
-WH-DEL,Delhi NCR Hub,KoraStudio,Apparel,Wallet / Loyalty Query,10,0.0,1309.0,40.0,3.6
-WH-BOM,Mumbai Bhiwandi Hub,IndigoNest,Apparel,Return Pickup Failed,24,1.0,3104.0,54.17,3.08
-WH-DEL,Delhi NCR Hub,BlinkBits,Accessories,Counterfeit / Dispute,10,9.0,1226.0,10.0,3.4
-WH-BOM,Mumbai Bhiwandi Hub,PeakWalk,Footwear,Counterfeit / Dispute,15,14.0,1769.0,26.67,3.4
-WH-CCU,Kolkata Uluberia Hub,PureBotanica,Beauty,Counterfeit / Dispute,2,1.0,480.0,100.0,1.5
-WH-BOM,Mumbai Bhiwandi Hub,KoraStudio,Apparel,Wrong Item Delivered,16,2.0,2102.0,56.25,2.25
-WH-CCU,Kolkata Uluberia Hub,AuraGlow,Beauty,Return Pickup Failed,12,0.0,1582.0,50.0,2.92
-WH-DEL,Delhi NCR Hub,CloudStep,Footwear,Wrong Item Delivered,13,5.0,1492.0,46.15,3.23
-WH-CCU,Kolkata Uluberia Hub,AetherWear,Apparel,Wrong Item Delivered,11,5.0,1044.0,36.36,3.45
-WH-HYD,Hyderabad Shamshabad Hub,AetherWear,Apparel,Refund Delay,13,0.0,1503.0,38.46,3.08
-WH-CCU,Kolkata Uluberia Hub,AetherWear,Apparel,Wallet / Loyalty Query,15,1.0,1366.0,20.0,3.67
-WH-BLR,Bengaluru Hoskote Hub,BrassAndCo,Accessories,Wrong Item Delivered,14,4.0,1570.0,35.71,2.93
-WH-BOM,Mumbai Bhiwandi Hub,KoraStudio,Apparel,Wallet / Loyalty Query,9,1.0,967.0,22.22,3.44
-WH-CCU,Kolkata Uluberia Hub,SoleCraft,Footwear,Damaged / Quality Defect,13,3.0,1685.0,30.77,2.62
-WH-BLR,Bengaluru Hoskote Hub,PureBotanica,Beauty,Coupon / Promo Issue,10,0.0,1108.0,30.0,3.9
-WH-DEL,Delhi NCR Hub,AuraGlow,Beauty,Payment / Double Charge,15,4.0,1806.0,33.33,3.2
-WH-DEL,Delhi NCR Hub,KoraStudio,Apparel,Wrong Item Delivered,8,1.0,816.0,25.0,3.13
-WH-CCU,Kolkata Uluberia Hub,DewDrop,Beauty,Wallet / Loyalty Query,5,0.0,424.0,40.0,4.0
-WH-BOM,Mumbai Bhiwandi Hub,AuraGlow,Beauty,Size / Fit Issue,30,1.0,2865.0,23.33,3.5
-WH-CCU,Kolkata Uluberia Hub,UrbanSutra,Apparel,Refund Delay,20,1.0,2137.0,25.0,3.05
-WH-HYD,Hyderabad Shamshabad Hub,IndigoNest,Apparel,Counterfeit / Dispute,6,5.0,1012.0,66.67,2.5
-WH-CCU,Kolkata Uluberia Hub,VelvetKnot,Apparel,Payment / Double Charge,14,2.0,1549.0,28.57,3.0
-WH-HYD,Hyderabad Shamshabad Hub,IndigoNest,Apparel,Order Cancellation Issue,4,0.0,426.0,25.0,3.75
-WH-DEL,Delhi NCR Hub,PeakWalk,Footwear,Coupon / Promo Issue,11,0.0,1323.0,18.18,3.55
-WH-HYD,Hyderabad Shamshabad Hub,AetherWear,Apparel,Return Pickup Failed,7,0.0,820.0,42.86,2.71
 WH-BOM,Mumbai Bhiwandi Hub,StrideLab,Footwear,Payment / Double Charge,7,6.0,1006.0,57.14,3.0
 WH-DEL,Delhi NCR Hub,CloudStep,Footwear,Return Pickup Failed,30,1.0,3226.0,30.0,3.07
 WH-HYD,Hyderabad Shamshabad Hub,BrassAndCo,Accessories,Late Delivery,34,2.0,4111.0,41.18,3.18
@@ -931,6 +301,127 @@ WH-CCU,Kolkata Uluberia Hub,DewDrop,Beauty,Return Pickup Failed,11,1.0,1522.0,45
 WH-CCU,Kolkata Uluberia Hub,TickTheory,Accessories,Wallet / Loyalty Query,6,0.0,732.0,50.0,3.5
 WH-HYD,Hyderabad Shamshabad Hub,DewDrop,Beauty,Missing Item,5,1.0,776.0,60.0,2.0
 WH-HYD,Hyderabad Shamshabad Hub,AetherWear,Apparel,Wallet / Loyalty Query,2,0.0,90.0,0.0,4.5
+WH-DEL,Delhi NCR Hub,KoraStudio,Apparel,Counterfeit / Dispute,5,4.0,673.0,40.0,3.6
+WH-BLR,Bengaluru Hoskote Hub,TickTheory,Accessories,Size / Fit Issue,34,2.0,3535.0,32.35,3.18
+WH-BLR,Bengaluru Hoskote Hub,CarryEdge,Accessories,Return Pickup Failed,21,1.0,2992.0,42.86,2.81
+WH-BOM,Mumbai Bhiwandi Hub,PeakWalk,Footwear,Wrong Item Delivered,42,5.0,5535.0,42.86,2.9
+WH-DEL,Delhi NCR Hub,TickTheory,Accessories,Payment / Double Charge,23,5.0,2739.0,34.78,2.96
+WH-BLR,Bengaluru Hoskote Hub,ThreadLoom,Apparel,Damaged / Quality Defect,23,6.0,3577.0,60.87,2.78
+WH-BOM,Mumbai Bhiwandi Hub,CarryEdge,Accessories,Coupon / Promo Issue,16,2.0,1947.0,43.75,3.5
+WH-DEL,Delhi NCR Hub,AetherWear,Apparel,Order Cancellation Issue,12,0.0,1571.0,50.0,2.58
+WH-BOM,Mumbai Bhiwandi Hub,KoraStudio,Apparel,Counterfeit / Dispute,3,3.0,210.0,0.0,4.0
+WH-BLR,Bengaluru Hoskote Hub,BrassAndCo,Accessories,Counterfeit / Dispute,3,2.0,425.0,0.0,3.67
+WH-BLR,Bengaluru Hoskote Hub,KoraStudio,Apparel,Refund Delay,19,0.0,2266.0,42.11,3.26
+WH-DEL,Delhi NCR Hub,AuraGlow,Beauty,Late Delivery,48,3.0,5760.0,43.75,3.0
+WH-BOM,Mumbai Bhiwandi Hub,DewDrop,Beauty,Late Delivery,39,6.0,5553.0,56.41,2.79
+WH-DEL,Delhi NCR Hub,AetherWear,Apparel,Counterfeit / Dispute,9,6.0,1158.0,44.44,3.11
+WH-BOM,Mumbai Bhiwandi Hub,DewDrop,Beauty,Size / Fit Issue,32,4.0,3774.0,40.63,3.28
+WH-HYD,Hyderabad Shamshabad Hub,VelvetKnot,Apparel,Coupon / Promo Issue,8,0.0,845.0,37.5,3.5
+WH-DEL,Delhi NCR Hub,CloudStep,Footwear,Order Cancellation Issue,12,0.0,1694.0,50.0,3.08
+WH-DEL,Delhi NCR Hub,ThreadLoom,Apparel,Coupon / Promo Issue,19,0.0,2335.0,31.58,3.53
+WH-BLR,Bengaluru Hoskote Hub,VelvetKnot,Apparel,Order Cancellation Issue,12,0.0,1300.0,41.67,3.5
+WH-BOM,Mumbai Bhiwandi Hub,PureBotanica,Beauty,Coupon / Promo Issue,8,1.0,1050.0,50.0,3.88
+WH-BLR,Bengaluru Hoskote Hub,AetherWear,Apparel,Damaged / Quality Defect,16,4.0,2273.0,68.75,2.56
+WH-HYD,Hyderabad Shamshabad Hub,UrbanSutra,Apparel,Size / Fit Issue,24,0.0,2793.0,25.0,2.96
+WH-BOM,Mumbai Bhiwandi Hub,KoraStudio,Apparel,Order Cancellation Issue,8,0.0,1122.0,50.0,3.25
+WH-BLR,Bengaluru Hoskote Hub,CarryEdge,Accessories,Refund Delay,34,0.0,4055.0,41.18,3.32
+WH-BLR,Bengaluru Hoskote Hub,BrassAndCo,Accessories,Order Cancellation Issue,18,0.0,1974.0,38.89,3.28
+WH-DEL,Delhi NCR Hub,AuraGlow,Beauty,Size / Fit Issue,27,1.0,2954.0,29.63,3.52
+WH-DEL,Delhi NCR Hub,AuraGlow,Beauty,Missing Item,10,1.0,836.0,10.0,3.7
+WH-DEL,Delhi NCR Hub,UrbanSutra,Apparel,Coupon / Promo Issue,12,1.0,1498.0,33.33,3.25
+WH-CCU,Kolkata Uluberia Hub,PureBotanica,Beauty,Wrong Item Delivered,9,1.0,915.0,33.33,3.33
+WH-CCU,Kolkata Uluberia Hub,KoraStudio,Apparel,Refund Delay,8,0.0,1097.0,50.0,2.88
+WH-BLR,Bengaluru Hoskote Hub,LuxeTint,Beauty,Damaged / Quality Defect,26,10.0,3838.0,50.0,2.73
+WH-DEL,Delhi NCR Hub,CloudStep,Footwear,Counterfeit / Dispute,9,9.0,1326.0,55.56,3.0
+WH-BLR,Bengaluru Hoskote Hub,AuraGlow,Beauty,Damaged / Quality Defect,19,4.0,2004.0,31.58,3.05
+WH-HYD,Hyderabad Shamshabad Hub,BlinkBits,Accessories,Damaged / Quality Defect,20,4.0,2352.0,35.0,3.05
+WH-CCU,Kolkata Uluberia Hub,VelvetKnot,Apparel,Late Delivery,30,2.0,4276.0,46.67,2.83
+WH-CCU,Kolkata Uluberia Hub,KoraStudio,Apparel,Return Pickup Failed,10,3.0,1301.0,60.0,2.8
+WH-CCU,Kolkata Uluberia Hub,BrassAndCo,Accessories,Damaged / Quality Defect,12,4.0,1416.0,50.0,2.92
+WH-HYD,Hyderabad Shamshabad Hub,UrbanSutra,Apparel,Late Delivery,23,1.0,2908.0,39.13,3.04
+WH-BOM,Mumbai Bhiwandi Hub,DewDrop,Beauty,Missing Item,14,2.0,1673.0,50.0,2.86
+WH-BLR,Bengaluru Hoskote Hub,VelvetKnot,Apparel,Counterfeit / Dispute,7,6.0,714.0,14.29,3.86
+WH-DEL,Delhi NCR Hub,BlinkBits,Accessories,Wrong Item Delivered,21,3.0,2830.0,38.1,2.71
+WH-HYD,Hyderabad Shamshabad Hub,IndigoNest,Apparel,Wallet / Loyalty Query,7,1.0,724.0,42.86,3.43
+WH-DEL,Delhi NCR Hub,KoraStudio,Apparel,Order Cancellation Issue,12,0.0,1299.0,41.67,3.0
+WH-CCU,Kolkata Uluberia Hub,ThreadLoom,Apparel,Damaged / Quality Defect,24,9.0,2394.0,29.17,3.29
+WH-CCU,Kolkata Uluberia Hub,IndigoNest,Apparel,Coupon / Promo Issue,8,0.0,851.0,37.5,3.63
+WH-CCU,Kolkata Uluberia Hub,VelvetKnot,Apparel,Size / Fit Issue,28,0.0,3245.0,28.57,3.25
+WH-BLR,Bengaluru Hoskote Hub,TickTheory,Accessories,Late Delivery,42,1.0,5426.0,47.62,2.98
+WH-CCU,Kolkata Uluberia Hub,AetherWear,Apparel,Order Cancellation Issue,10,0.0,1243.0,30.0,3.1
+WH-DEL,Delhi NCR Hub,BlinkBits,Accessories,Wallet / Loyalty Query,20,1.0,1896.0,30.0,3.55
+WH-BLR,Bengaluru Hoskote Hub,KoraStudio,Apparel,Return Pickup Failed,13,0.0,1469.0,30.77,3.31
+WH-BLR,Bengaluru Hoskote Hub,TickTheory,Accessories,Missing Item,10,2.0,1240.0,30.0,3.0
+WH-BOM,Mumbai Bhiwandi Hub,PeakWalk,Footwear,Wallet / Loyalty Query,12,1.0,1526.0,41.67,3.08
+WH-BOM,Mumbai Bhiwandi Hub,AuraGlow,Beauty,Payment / Double Charge,17,5.0,1975.0,23.53,2.65
+WH-CCU,Kolkata Uluberia Hub,AetherWear,Apparel,Counterfeit / Dispute,6,5.0,717.0,50.0,2.83
+WH-HYD,Hyderabad Shamshabad Hub,IndigoNest,Apparel,Wrong Item Delivered,6,0.0,930.0,33.33,3.33
+WH-CCU,Kolkata Uluberia Hub,DewDrop,Beauty,Counterfeit / Dispute,8,8.0,770.0,25.0,3.25
+WH-CCU,Kolkata Uluberia Hub,PeakWalk,Footwear,Payment / Double Charge,14,4.0,1505.0,42.86,3.14
+WH-CCU,Kolkata Uluberia Hub,LuxeTint,Beauty,Damaged / Quality Defect,17,7.0,1925.0,23.53,3.18
+WH-CCU,Kolkata Uluberia Hub,VelvetKnot,Apparel,Missing Item,1,0.0,65.0,0.0,4.0
+WH-HYD,Hyderabad Shamshabad Hub,UrbanSutra,Apparel,Missing Item,3,0.0,250.0,33.33,3.33
+WH-CCU,Kolkata Uluberia Hub,DewDrop,Beauty,Order Cancellation Issue,6,0.0,780.0,50.0,3.33
+WH-CCU,Kolkata Uluberia Hub,PureBotanica,Beauty,Wallet / Loyalty Query,2,0.0,113.0,0.0,3.0
+WH-DEL,Delhi NCR Hub,SoleCraft,Footwear,Counterfeit / Dispute,8,7.0,881.0,25.0,2.88
+WH-BLR,Bengaluru Hoskote Hub,IndigoNest,Apparel,Wallet / Loyalty Query,11,0.0,1110.0,27.27,3.64
+WH-BOM,Mumbai Bhiwandi Hub,AetherWear,Apparel,Late Delivery,39,3.0,4442.0,35.9,3.18
+WH-BOM,Mumbai Bhiwandi Hub,CarryEdge,Accessories,Return Pickup Failed,29,1.0,3774.0,41.38,3.14
+WH-DEL,Delhi NCR Hub,CarryEdge,Accessories,Wallet / Loyalty Query,15,0.0,1639.0,13.33,3.4
+WH-DEL,Delhi NCR Hub,TickTheory,Accessories,Damaged / Quality Defect,25,5.0,3192.0,40.0,3.0
+WH-BOM,Mumbai Bhiwandi Hub,PureBotanica,Beauty,Return Pickup Failed,23,2.0,3172.0,52.17,3.09
+WH-BOM,Mumbai Bhiwandi Hub,UrbanSutra,Apparel,Size / Fit Issue,22,1.0,3019.0,50.0,3.0
+WH-BOM,Mumbai Bhiwandi Hub,BrassAndCo,Accessories,Wrong Item Delivered,39,10.0,4834.0,28.21,3.03
+WH-DEL,Delhi NCR Hub,ThreadLoom,Apparel,Refund Delay,34,3.0,4048.0,32.35,3.29
+WH-BOM,Mumbai Bhiwandi Hub,BrassAndCo,Accessories,Wallet / Loyalty Query,16,1.0,2418.0,37.5,3.63
+WH-BOM,Mumbai Bhiwandi Hub,CarryEdge,Accessories,Refund Delay,35,2.0,4454.0,40.0,3.09
+WH-CCU,Kolkata Uluberia Hub,BrassAndCo,Accessories,Payment / Double Charge,14,6.0,1715.0,35.71,3.0
+WH-BLR,Bengaluru Hoskote Hub,PeakWalk,Footwear,Late Delivery,48,3.0,5843.0,37.5,3.04
+WH-BLR,Bengaluru Hoskote Hub,AuraGlow,Beauty,Payment / Double Charge,21,4.0,2102.0,38.1,3.0
+WH-CCU,Kolkata Uluberia Hub,SoleCraft,Footwear,Size / Fit Issue,27,1.0,2609.0,29.63,3.41
+WH-BOM,Mumbai Bhiwandi Hub,AuraGlow,Beauty,Damaged / Quality Defect,28,5.0,3519.0,35.71,3.04
+WH-DEL,Delhi NCR Hub,CarryEdge,Accessories,Wrong Item Delivered,19,2.0,2348.0,26.32,2.89
+WH-BOM,Mumbai Bhiwandi Hub,PureBotanica,Beauty,Refund Delay,19,0.0,2586.0,52.63,2.79
+WH-BLR,Bengaluru Hoskote Hub,PeakWalk,Footwear,Size / Fit Issue,47,1.0,6015.0,38.3,3.21
+WH-BLR,Bengaluru Hoskote Hub,CloudStep,Footwear,Wallet / Loyalty Query,21,0.0,2452.0,42.86,3.33
+WH-CCU,Kolkata Uluberia Hub,CloudStep,Footwear,Wrong Item Delivered,17,3.0,2235.0,35.29,2.94
+WH-BOM,Mumbai Bhiwandi Hub,AetherWear,Apparel,Size / Fit Issue,27,1.0,3397.0,33.33,3.07
+WH-DEL,Delhi NCR Hub,ThreadLoom,Apparel,Return Pickup Failed,31,1.0,3504.0,38.71,3.32
+WH-DEL,Delhi NCR Hub,UrbanSutra,Apparel,Refund Delay,32,0.0,4390.0,40.63,2.97
+WH-BLR,Bengaluru Hoskote Hub,ThreadLoom,Apparel,Payment / Double Charge,20,4.0,2108.0,25.0,3.05
+WH-BLR,Bengaluru Hoskote Hub,KoraStudio,Apparel,Coupon / Promo Issue,12,0.0,1934.0,66.67,2.92
+WH-CCU,Kolkata Uluberia Hub,KoraStudio,Apparel,Coupon / Promo Issue,8,0.0,909.0,25.0,3.75
+WH-BOM,Mumbai Bhiwandi Hub,UrbanSutra,Apparel,Late Delivery,39,2.0,5038.0,41.03,3.13
+WH-CCU,Kolkata Uluberia Hub,SoleCraft,Footwear,Late Delivery,31,1.0,4283.0,38.71,3.13
+WH-BLR,Bengaluru Hoskote Hub,CloudStep,Footwear,Wrong Item Delivered,16,2.0,1975.0,31.25,2.94
+WH-BOM,Mumbai Bhiwandi Hub,AetherWear,Apparel,Missing Item,19,6.0,1641.0,21.05,3.42
+WH-BLR,Bengaluru Hoskote Hub,UrbanSutra,Apparel,Wallet / Loyalty Query,10,0.0,1338.0,30.0,3.7
+WH-DEL,Delhi NCR Hub,StrideLab,Footwear,Order Cancellation Issue,12,0.0,1248.0,25.0,3.42
+WH-HYD,Hyderabad Shamshabad Hub,PureBotanica,Beauty,Missing Item,5,0.0,746.0,40.0,3.0
+WH-CCU,Kolkata Uluberia Hub,PeakWalk,Footwear,Damaged / Quality Defect,11,2.0,1424.0,36.36,2.82
+WH-HYD,Hyderabad Shamshabad Hub,PureBotanica,Beauty,Late Delivery,15,0.0,2134.0,53.33,2.6
+WH-BLR,Bengaluru Hoskote Hub,PeakWalk,Footwear,Missing Item,16,4.0,1790.0,37.5,2.88
+WH-HYD,Hyderabad Shamshabad Hub,VelvetKnot,Apparel,Return Pickup Failed,12,0.0,1339.0,25.0,3.5
+WH-CCU,Kolkata Uluberia Hub,IndigoNest,Apparel,Refund Delay,15,0.0,2442.0,53.33,3.0
+WH-BLR,Bengaluru Hoskote Hub,LuxeTint,Beauty,Payment / Double Charge,15,4.0,2024.0,46.67,2.93
+WH-HYD,Hyderabad Shamshabad Hub,BlinkBits,Accessories,Payment / Double Charge,17,4.0,2318.0,41.18,2.65
+WH-CCU,Kolkata Uluberia Hub,IndigoNest,Apparel,Return Pickup Failed,13,0.0,1831.0,61.54,2.31
+WH-CCU,Kolkata Uluberia Hub,LuxeTint,Beauty,Payment / Double Charge,18,9.0,2228.0,38.89,2.89
+WH-CCU,Kolkata Uluberia Hub,ThreadLoom,Apparel,Payment / Double Charge,14,2.0,2178.0,57.14,2.64
+WH-BLR,Bengaluru Hoskote Hub,CarryEdge,Accessories,Coupon / Promo Issue,12,1.0,1377.0,41.67,3.67
+WH-BLR,Bengaluru Hoskote Hub,IndigoNest,Apparel,Wrong Item Delivered,12,5.0,1514.0,50.0,2.75
+WH-BLR,Bengaluru Hoskote Hub,UrbanSutra,Apparel,Wrong Item Delivered,13,3.0,1331.0,30.77,3.08
+WH-CCU,Kolkata Uluberia Hub,CloudStep,Footwear,Wallet / Loyalty Query,13,0.0,1707.0,38.46,3.23
+WH-CCU,Kolkata Uluberia Hub,SoleCraft,Footwear,Missing Item,5,0.0,714.0,60.0,2.6
+WH-HYD,Hyderabad Shamshabad Hub,VelvetKnot,Apparel,Refund Delay,14,0.0,1527.0,42.86,2.64
+WH-HYD,Hyderabad Shamshabad Hub,CloudStep,Footwear,Wrong Item Delivered,20,3.0,2250.0,30.0,3.15
+WH-BLR,Bengaluru Hoskote Hub,AetherWear,Apparel,Payment / Double Charge,9,0.0,974.0,22.22,3.22
+WH-DEL,Delhi NCR Hub,SoleCraft,Footwear,Order Cancellation Issue,10,0.0,1087.0,30.0,3.5
+WH-HYD,Hyderabad Shamshabad Hub,PureBotanica,Beauty,Size / Fit Issue,15,0.0,1693.0,40.0,3.4
+WH-DEL,Delhi NCR Hub,StrideLab,Footwear,Counterfeit / Dispute,5,5.0,635.0,40.0,3.0
+WH-BOM,Mumbai Bhiwandi Hub,UrbanSutra,Apparel,Missing Item,11,2.0,1419.0,18.18,3.27
+WH-DEL,Delhi NCR Hub,UrbanSutra,Apparel,Return Pickup Failed,22,0.0,2116.0,36.36,3.45
+WH-HYD,Hyderabad Shamshabad Hub,CloudStep,Footwear,Wallet / Loyalty Query,8,0.0,862.0,50.0,3.63
 WH-CCU,Kolkata Uluberia Hub,CarryEdge,Accessories,Refund Delay,21,3.0,2497.0,42.86,2.86
 WH-DEL,Delhi NCR Hub,DewDrop,Beauty,Refund Delay,25,1.0,3287.0,36.0,2.96
 WH-BLR,Bengaluru Hoskote Hub,LuxeTint,Beauty,Late Delivery,50,5.0,6522.0,54.0,2.96
@@ -1004,6 +495,125 @@ WH-CCU,Kolkata Uluberia Hub,CloudStep,Footwear,Counterfeit / Dispute,4,3.0,582.0
 WH-CCU,Kolkata Uluberia Hub,CarryEdge,Accessories,Return Pickup Failed,14,2.0,1822.0,42.86,2.86
 WH-BLR,Bengaluru Hoskote Hub,CloudStep,Footwear,Counterfeit / Dispute,4,4.0,560.0,25.0,3.5
 WH-CCU,Kolkata Uluberia Hub,CloudStep,Footwear,Order Cancellation Issue,6,1.0,750.0,50.0,3.0
+WH-BOM,Mumbai Bhiwandi Hub,PeakWalk,Footwear,Size / Fit Issue,46,2.0,4872.0,28.26,3.35
+WH-BOM,Mumbai Bhiwandi Hub,StrideLab,Footwear,Refund Delay,14,1.0,1701.0,35.71,3.07
+WH-BOM,Mumbai Bhiwandi Hub,AuraGlow,Beauty,Order Cancellation Issue,19,2.0,2427.0,47.37,3.05
+WH-BLR,Bengaluru Hoskote Hub,StrideLab,Footwear,Return Pickup Failed,16,0.0,1713.0,31.25,3.25
+WH-CCU,Kolkata Uluberia Hub,VelvetKnot,Apparel,Wrong Item Delivered,7,4.0,1063.0,57.14,2.57
+WH-BOM,Mumbai Bhiwandi Hub,PeakWalk,Footwear,Late Delivery,62,5.0,8236.0,48.39,3.06
+WH-BLR,Bengaluru Hoskote Hub,BlinkBits,Accessories,Refund Delay,28,1.0,3554.0,42.86,3.18
+WH-BOM,Mumbai Bhiwandi Hub,DewDrop,Beauty,Wallet / Loyalty Query,14,1.0,1332.0,21.43,4.07
+WH-BOM,Mumbai Bhiwandi Hub,CloudStep,Footwear,Refund Delay,29,3.0,2754.0,20.69,3.41
+WH-BLR,Bengaluru Hoskote Hub,SoleCraft,Footwear,Refund Delay,39,1.0,5182.0,53.85,2.95
+WH-DEL,Delhi NCR Hub,IndigoNest,Apparel,Refund Delay,26,0.0,2721.0,30.77,3.19
+WH-BOM,Mumbai Bhiwandi Hub,AuraGlow,Beauty,Counterfeit / Dispute,15,11.0,1889.0,40.0,2.93
+WH-DEL,Delhi NCR Hub,KoraStudio,Apparel,Payment / Double Charge,9,2.0,1201.0,44.44,2.78
+WH-BLR,Bengaluru Hoskote Hub,TickTheory,Accessories,Wrong Item Delivered,14,2.0,1947.0,42.86,2.64
+WH-DEL,Delhi NCR Hub,CloudStep,Footwear,Payment / Double Charge,18,6.0,2254.0,27.78,3.5
+WH-DEL,Delhi NCR Hub,TickTheory,Accessories,Counterfeit / Dispute,16,14.0,1820.0,31.25,2.75
+WH-HYD,Hyderabad Shamshabad Hub,PeakWalk,Footwear,Refund Delay,24,0.0,2796.0,29.17,3.0
+WH-CCU,Kolkata Uluberia Hub,PeakWalk,Footwear,Order Cancellation Issue,17,0.0,1806.0,29.41,3.06
+WH-DEL,Delhi NCR Hub,SoleCraft,Footwear,Damaged / Quality Defect,18,3.0,2537.0,44.44,2.78
+WH-BOM,Mumbai Bhiwandi Hub,CloudStep,Footwear,Return Pickup Failed,30,1.0,3634.0,50.0,3.1
+WH-CCU,Kolkata Uluberia Hub,StrideLab,Footwear,Coupon / Promo Issue,6,0.0,548.0,16.67,3.17
+WH-DEL,Delhi NCR Hub,BlinkBits,Accessories,Missing Item,15,3.0,1562.0,26.67,3.2
+WH-BOM,Mumbai Bhiwandi Hub,SoleCraft,Footwear,Return Pickup Failed,26,1.0,3583.0,50.0,3.04
+WH-HYD,Hyderabad Shamshabad Hub,IndigoNest,Apparel,Size / Fit Issue,22,0.0,2673.0,50.0,3.14
+WH-DEL,Delhi NCR Hub,BlinkBits,Accessories,Late Delivery,49,4.0,6354.0,42.86,3.31
+WH-CCU,Kolkata Uluberia Hub,PureBotanica,Beauty,Late Delivery,22,1.0,2564.0,36.36,3.14
+WH-HYD,Hyderabad Shamshabad Hub,TickTheory,Accessories,Return Pickup Failed,12,0.0,1221.0,8.33,3.17
+WH-DEL,Delhi NCR Hub,StrideLab,Footwear,Damaged / Quality Defect,13,3.0,1268.0,15.38,3.54
+WH-HYD,Hyderabad Shamshabad Hub,IndigoNest,Apparel,Missing Item,8,2.0,990.0,37.5,2.63
+WH-DEL,Delhi NCR Hub,IndigoNest,Apparel,Return Pickup Failed,25,0.0,2832.0,40.0,3.24
+WH-BOM,Mumbai Bhiwandi Hub,StrideLab,Footwear,Return Pickup Failed,22,0.0,2605.0,45.45,3.09
+WH-HYD,Hyderabad Shamshabad Hub,PeakWalk,Footwear,Return Pickup Failed,24,2.0,3433.0,54.17,2.79
+WH-HYD,Hyderabad Shamshabad Hub,IndigoNest,Apparel,Late Delivery,31,2.0,3665.0,45.16,2.9
+WH-DEL,Delhi NCR Hub,TickTheory,Accessories,Order Cancellation Issue,14,0.0,1791.0,42.86,3.29
+WH-BOM,Mumbai Bhiwandi Hub,PeakWalk,Footwear,Missing Item,28,8.0,3364.0,28.57,3.25
+WH-DEL,Delhi NCR Hub,AuraGlow,Beauty,Wrong Item Delivered,17,2.0,2259.0,29.41,2.94
+WH-CCU,Kolkata Uluberia Hub,VelvetKnot,Apparel,Wallet / Loyalty Query,15,1.0,1712.0,46.67,2.8
+WH-DEL,Delhi NCR Hub,BlinkBits,Accessories,Size / Fit Issue,29,3.0,3461.0,41.38,3.21
+WH-BLR,Bengaluru Hoskote Hub,StrideLab,Footwear,Refund Delay,16,1.0,2361.0,37.5,3.0
+WH-BLR,Bengaluru Hoskote Hub,BlinkBits,Accessories,Return Pickup Failed,22,1.0,2557.0,45.45,3.09
+WH-HYD,Hyderabad Shamshabad Hub,TickTheory,Accessories,Refund Delay,19,1.0,2136.0,21.05,3.05
+WH-HYD,Hyderabad Shamshabad Hub,CarryEdge,Accessories,Refund Delay,20,0.0,2398.0,35.0,3.0
+WH-BOM,Mumbai Bhiwandi Hub,SoleCraft,Footwear,Refund Delay,28,3.0,3663.0,32.14,3.25
+WH-HYD,Hyderabad Shamshabad Hub,UrbanSutra,Apparel,Wrong Item Delivered,10,2.0,1116.0,20.0,4.0
+WH-BOM,Mumbai Bhiwandi Hub,DewDrop,Beauty,Wrong Item Delivered,31,9.0,3943.0,32.26,3.0
+WH-BOM,Mumbai Bhiwandi Hub,KoraStudio,Apparel,Payment / Double Charge,14,2.0,1806.0,42.86,2.36
+WH-CCU,Kolkata Uluberia Hub,DewDrop,Beauty,Payment / Double Charge,9,0.0,1089.0,55.56,2.67
+WH-BLR,Bengaluru Hoskote Hub,BrassAndCo,Accessories,Payment / Double Charge,23,5.0,3005.0,39.13,2.91
+WH-CCU,Kolkata Uluberia Hub,PureBotanica,Beauty,Missing Item,2,1.0,407.0,100.0,2.0
+WH-BLR,Bengaluru Hoskote Hub,SoleCraft,Footwear,Return Pickup Failed,24,1.0,2697.0,25.0,3.17
+WH-CCU,Kolkata Uluberia Hub,PeakWalk,Footwear,Counterfeit / Dispute,6,5.0,599.0,16.67,3.5
+WH-HYD,Hyderabad Shamshabad Hub,KoraStudio,Apparel,Coupon / Promo Issue,8,0.0,645.0,12.5,4.0
+WH-DEL,Delhi NCR Hub,AuraGlow,Beauty,Wallet / Loyalty Query,18,0.0,2136.0,33.33,3.5
+WH-CCU,Kolkata Uluberia Hub,AetherWear,Apparel,Payment / Double Charge,6,1.0,738.0,33.33,2.67
+WH-HYD,Hyderabad Shamshabad Hub,UrbanSutra,Apparel,Wallet / Loyalty Query,8,0.0,886.0,12.5,4.0
+WH-CCU,Kolkata Uluberia Hub,PureBotanica,Beauty,Size / Fit Issue,18,0.0,1907.0,27.78,3.67
+WH-BLR,Bengaluru Hoskote Hub,TickTheory,Accessories,Wallet / Loyalty Query,18,0.0,1759.0,22.22,3.78
+WH-CCU,Kolkata Uluberia Hub,BlinkBits,Accessories,Coupon / Promo Issue,10,0.0,1292.0,40.0,3.6
+WH-DEL,Delhi NCR Hub,AetherWear,Apparel,Payment / Double Charge,11,5.0,1584.0,54.55,2.64
+WH-BLR,Bengaluru Hoskote Hub,VelvetKnot,Apparel,Payment / Double Charge,14,6.0,1957.0,64.29,2.64
+WH-HYD,Hyderabad Shamshabad Hub,CarryEdge,Accessories,Return Pickup Failed,16,0.0,2173.0,50.0,2.56
+WH-DEL,Delhi NCR Hub,PeakWalk,Footwear,Size / Fit Issue,49,2.0,6129.0,44.9,2.94
+WH-BOM,Mumbai Bhiwandi Hub,AuraGlow,Beauty,Coupon / Promo Issue,18,0.0,2435.0,50.0,2.83
+WH-BLR,Bengaluru Hoskote Hub,PureBotanica,Beauty,Missing Item,10,3.0,1106.0,30.0,3.1
+WH-HYD,Hyderabad Shamshabad Hub,LuxeTint,Beauty,Size / Fit Issue,23,1.0,3058.0,56.52,3.0
+WH-DEL,Delhi NCR Hub,VelvetKnot,Apparel,Late Delivery,43,3.0,4909.0,34.88,3.12
+WH-CCU,Kolkata Uluberia Hub,ThreadLoom,Apparel,Return Pickup Failed,26,3.0,3213.0,30.77,3.27
+WH-DEL,Delhi NCR Hub,VelvetKnot,Apparel,Missing Item,18,3.0,2254.0,27.78,3.0
+WH-HYD,Hyderabad Shamshabad Hub,LuxeTint,Beauty,Late Delivery,32,2.0,4014.0,50.0,2.84
+WH-HYD,Hyderabad Shamshabad Hub,SoleCraft,Footwear,Wrong Item Delivered,10,2.0,1253.0,30.0,2.9
+WH-BOM,Mumbai Bhiwandi Hub,ThreadLoom,Apparel,Wallet / Loyalty Query,13,1.0,1173.0,15.38,3.92
+WH-CCU,Kolkata Uluberia Hub,IndigoNest,Apparel,Payment / Double Charge,9,1.0,1334.0,55.56,2.78
+WH-BLR,Bengaluru Hoskote Hub,AuraGlow,Beauty,Refund Delay,23,0.0,2861.0,47.83,3.09
+WH-CCU,Kolkata Uluberia Hub,KoraStudio,Apparel,Damaged / Quality Defect,5,0.0,445.0,20.0,2.6
+WH-BLR,Bengaluru Hoskote Hub,LuxeTint,Beauty,Return Pickup Failed,30,0.0,3762.0,43.33,2.9
+WH-BOM,Mumbai Bhiwandi Hub,ThreadLoom,Apparel,Wrong Item Delivered,43,10.0,5406.0,41.86,2.84
+WH-BLR,Bengaluru Hoskote Hub,CarryEdge,Accessories,Damaged / Quality Defect,21,3.0,2154.0,33.33,2.76
+WH-BLR,Bengaluru Hoskote Hub,LuxeTint,Beauty,Refund Delay,38,2.0,4752.0,36.84,3.08
+WH-HYD,Hyderabad Shamshabad Hub,SoleCraft,Footwear,Wallet / Loyalty Query,11,1.0,1359.0,36.36,3.64
+WH-CCU,Kolkata Uluberia Hub,CarryEdge,Accessories,Size / Fit Issue,14,2.0,1719.0,35.71,3.5
+WH-BLR,Bengaluru Hoskote Hub,AetherWear,Apparel,Refund Delay,11,0.0,1785.0,63.64,3.09
+WH-BLR,Bengaluru Hoskote Hub,PureBotanica,Beauty,Size / Fit Issue,19,0.0,2209.0,42.11,3.0
+WH-DEL,Delhi NCR Hub,TickTheory,Accessories,Coupon / Promo Issue,20,2.0,2375.0,40.0,3.65
+WH-BLR,Bengaluru Hoskote Hub,ThreadLoom,Apparel,Refund Delay,40,0.0,5245.0,37.5,2.98
+WH-CCU,Kolkata Uluberia Hub,ThreadLoom,Apparel,Refund Delay,23,0.0,3030.0,34.78,2.87
+WH-CCU,Kolkata Uluberia Hub,PeakWalk,Footwear,Coupon / Promo Issue,10,1.0,802.0,20.0,4.0
+WH-BLR,Bengaluru Hoskote Hub,ThreadLoom,Apparel,Return Pickup Failed,37,1.0,4497.0,40.54,3.3
+WH-CCU,Kolkata Uluberia Hub,BlinkBits,Accessories,Order Cancellation Issue,8,0.0,923.0,37.5,3.63
+WH-DEL,Delhi NCR Hub,VelvetKnot,Apparel,Size / Fit Issue,49,5.0,5498.0,32.65,3.2
+WH-HYD,Hyderabad Shamshabad Hub,BlinkBits,Accessories,Return Pickup Failed,22,3.0,2501.0,36.36,3.32
+WH-BOM,Mumbai Bhiwandi Hub,TickTheory,Accessories,Wallet / Loyalty Query,16,3.0,1558.0,31.25,3.38
+WH-DEL,Delhi NCR Hub,DewDrop,Beauty,Late Delivery,43,2.0,5815.0,44.19,2.95
+WH-CCU,Kolkata Uluberia Hub,CarryEdge,Accessories,Late Delivery,20,0.0,2054.0,40.0,3.65
+WH-DEL,Delhi NCR Hub,ThreadLoom,Apparel,Payment / Double Charge,18,4.0,2090.0,44.44,2.94
+WH-DEL,Delhi NCR Hub,PeakWalk,Footwear,Late Delivery,58,2.0,7633.0,51.72,2.83
+WH-HYD,Hyderabad Shamshabad Hub,KoraStudio,Apparel,Order Cancellation Issue,9,0.0,746.0,11.11,3.33
+WH-CCU,Kolkata Uluberia Hub,BrassAndCo,Accessories,Return Pickup Failed,19,2.0,2016.0,26.32,3.16
+WH-BLR,Bengaluru Hoskote Hub,PureBotanica,Beauty,Late Delivery,28,1.0,2852.0,25.0,3.39
+WH-HYD,Hyderabad Shamshabad Hub,LuxeTint,Beauty,Missing Item,12,3.0,1758.0,50.0,2.67
+WH-CCU,Kolkata Uluberia Hub,LuxeTint,Beauty,Return Pickup Failed,13,1.0,2091.0,61.54,2.85
+WH-CCU,Kolkata Uluberia Hub,LuxeTint,Beauty,Refund Delay,16,1.0,1798.0,31.25,3.25
+WH-HYD,Hyderabad Shamshabad Hub,VelvetKnot,Apparel,Payment / Double Charge,11,0.0,1517.0,63.64,2.82
+WH-BLR,Bengaluru Hoskote Hub,AuraGlow,Beauty,Return Pickup Failed,23,2.0,3208.0,56.52,2.87
+WH-DEL,Delhi NCR Hub,DewDrop,Beauty,Size / Fit Issue,24,0.0,3248.0,45.83,3.04
+WH-DEL,Delhi NCR Hub,PeakWalk,Footwear,Missing Item,15,3.0,1615.0,26.67,3.47
+WH-BOM,Mumbai Bhiwandi Hub,PureBotanica,Beauty,Payment / Double Charge,19,4.0,1857.0,21.05,3.05
+WH-BOM,Mumbai Bhiwandi Hub,CarryEdge,Accessories,Payment / Double Charge,17,4.0,1838.0,35.29,3.12
+WH-HYD,Hyderabad Shamshabad Hub,BlinkBits,Accessories,Refund Delay,15,0.0,2080.0,40.0,3.27
+WH-DEL,Delhi NCR Hub,DewDrop,Beauty,Missing Item,10,2.0,1296.0,40.0,3.0
+WH-BLR,Bengaluru Hoskote Hub,AetherWear,Apparel,Return Pickup Failed,12,0.0,1407.0,25.0,3.17
+WH-CCU,Kolkata Uluberia Hub,CarryEdge,Accessories,Missing Item,9,3.0,1162.0,33.33,2.89
+WH-BOM,Mumbai Bhiwandi Hub,TickTheory,Accessories,Wrong Item Delivered,24,8.0,2732.0,29.17,3.29
+WH-BLR,Bengaluru Hoskote Hub,KoraStudio,Apparel,Damaged / Quality Defect,12,3.0,1422.0,16.67,3.0
+WH-CCU,Kolkata Uluberia Hub,BlinkBits,Accessories,Counterfeit / Dispute,8,7.0,1073.0,50.0,2.88
+WH-DEL,Delhi NCR Hub,UrbanSutra,Apparel,Payment / Double Charge,11,2.0,1412.0,45.45,2.82
+WH-CCU,Kolkata Uluberia Hub,StrideLab,Footwear,Order Cancellation Issue,2,0.0,163.0,0.0,4.0
+WH-CCU,Kolkata Uluberia Hub,BrassAndCo,Accessories,Refund Delay,13,1.0,1339.0,15.38,3.62
+WH-CCU,Kolkata Uluberia Hub,StrideLab,Footwear,Counterfeit / Dispute,3,1.0,472.0,66.67,2.67
+WH-HYD,Hyderabad Shamshabad Hub,KoraStudio,Apparel,Counterfeit / Dispute,3,3.0,450.0,33.33,3.0
 WH-BLR,Bengaluru Hoskote Hub,BlinkBits,Accessories,Wallet / Loyalty Query,13,0.0,1471.0,46.15,3.31
 WH-DEL,Delhi NCR Hub,AuraGlow,Beauty,Refund Delay,34,1.0,4632.0,38.24,2.94
 WH-DEL,Delhi NCR Hub,LuxeTint,Beauty,Order Cancellation Issue,24,3.0,2927.0,37.5,3.21
@@ -1079,3 +689,393 @@ WH-BLR,Bengaluru Hoskote Hub,DewDrop,Beauty,Order Cancellation Issue,7,0.0,669.0
 WH-HYD,Hyderabad Shamshabad Hub,ThreadLoom,Apparel,Counterfeit / Dispute,4,3.0,867.0,75.0,1.75
 WH-CCU,Kolkata Uluberia Hub,KoraStudio,Apparel,Missing Item,3,0.0,523.0,66.67,2.33
 WH-HYD,Hyderabad Shamshabad Hub,StrideLab,Footwear,Counterfeit / Dispute,1,1.0,103.0,0.0,3.0
+WH-BLR,Bengaluru Hoskote Hub,LuxeTint,Beauty,Order Cancellation Issue,29,0.0,3440.0,34.48,3.28
+WH-BOM,Mumbai Bhiwandi Hub,StrideLab,Footwear,Coupon / Promo Issue,11,2.0,1484.0,54.55,3.18
+WH-BLR,Bengaluru Hoskote Hub,IndigoNest,Apparel,Late Delivery,38,3.0,4360.0,31.58,3.58
+WH-HYD,Hyderabad Shamshabad Hub,CloudStep,Footwear,Late Delivery,36,1.0,4243.0,36.11,2.89
+WH-DEL,Delhi NCR Hub,CarryEdge,Accessories,Missing Item,15,2.0,1296.0,20.0,3.13
+WH-CCU,Kolkata Uluberia Hub,CloudStep,Footwear,Missing Item,11,1.0,1445.0,45.45,2.82
+WH-BLR,Bengaluru Hoskote Hub,CloudStep,Footwear,Missing Item,15,3.0,2046.0,40.0,2.87
+WH-CCU,Kolkata Uluberia Hub,LuxeTint,Beauty,Counterfeit / Dispute,3,3.0,500.0,33.33,1.67
+WH-HYD,Hyderabad Shamshabad Hub,PureBotanica,Beauty,Wrong Item Delivered,8,2.0,1117.0,50.0,2.5
+WH-HYD,Hyderabad Shamshabad Hub,PureBotanica,Beauty,Wallet / Loyalty Query,6,1.0,405.0,16.67,3.83
+WH-BLR,Bengaluru Hoskote Hub,CloudStep,Footwear,Late Delivery,55,3.0,7391.0,50.91,2.67
+WH-BOM,Mumbai Bhiwandi Hub,BrassAndCo,Accessories,Late Delivery,58,5.0,7979.0,53.45,2.78
+WH-CCU,Kolkata Uluberia Hub,SoleCraft,Footwear,Wallet / Loyalty Query,8,0.0,987.0,50.0,3.38
+WH-BOM,Mumbai Bhiwandi Hub,CloudStep,Footwear,Coupon / Promo Issue,12,0.0,1388.0,58.33,2.67
+WH-CCU,Kolkata Uluberia Hub,BlinkBits,Accessories,Return Pickup Failed,16,1.0,1836.0,37.5,3.25
+WH-DEL,Delhi NCR Hub,CarryEdge,Accessories,Size / Fit Issue,42,2.0,5347.0,35.71,3.14
+WH-BLR,Bengaluru Hoskote Hub,UrbanSutra,Apparel,Late Delivery,32,5.0,3879.0,43.75,2.94
+WH-BOM,Mumbai Bhiwandi Hub,SoleCraft,Footwear,Coupon / Promo Issue,11,0.0,1653.0,54.55,3.55
+WH-BLR,Bengaluru Hoskote Hub,AetherWear,Apparel,Order Cancellation Issue,20,0.0,2388.0,40.0,3.2
+WH-HYD,Hyderabad Shamshabad Hub,BlinkBits,Accessories,Order Cancellation Issue,12,0.0,1470.0,41.67,3.33
+WH-BLR,Bengaluru Hoskote Hub,UrbanSutra,Apparel,Size / Fit Issue,18,2.0,2184.0,27.78,3.33
+WH-BLR,Bengaluru Hoskote Hub,PeakWalk,Footwear,Wrong Item Delivered,17,3.0,2328.0,47.06,3.06
+WH-DEL,Delhi NCR Hub,AetherWear,Apparel,Damaged / Quality Defect,18,3.0,2077.0,27.78,3.39
+WH-DEL,Delhi NCR Hub,SoleCraft,Footwear,Payment / Double Charge,16,4.0,1888.0,25.0,3.06
+WH-CCU,Kolkata Uluberia Hub,CloudStep,Footwear,Late Delivery,21,1.0,3100.0,38.1,2.95
+WH-BLR,Bengaluru Hoskote Hub,AuraGlow,Beauty,Order Cancellation Issue,10,0.0,1265.0,30.0,3.5
+WH-BLR,Bengaluru Hoskote Hub,CloudStep,Footwear,Size / Fit Issue,31,3.0,3851.0,45.16,3.42
+WH-BLR,Bengaluru Hoskote Hub,LuxeTint,Beauty,Counterfeit / Dispute,7,6.0,797.0,42.86,3.43
+WH-HYD,Hyderabad Shamshabad Hub,PeakWalk,Footwear,Coupon / Promo Issue,12,1.0,1520.0,41.67,3.25
+WH-CCU,Kolkata Uluberia Hub,ThreadLoom,Apparel,Counterfeit / Dispute,6,6.0,689.0,33.33,3.0
+WH-HYD,Hyderabad Shamshabad Hub,KoraStudio,Apparel,Refund Delay,9,0.0,1199.0,44.44,3.44
+WH-CCU,Kolkata Uluberia Hub,SoleCraft,Footwear,Wrong Item Delivered,13,2.0,1657.0,38.46,3.23
+WH-BOM,Mumbai Bhiwandi Hub,KoraStudio,Apparel,Damaged / Quality Defect,15,3.0,1928.0,40.0,2.67
+WH-BOM,Mumbai Bhiwandi Hub,BrassAndCo,Accessories,Missing Item,25,3.0,2295.0,16.0,3.48
+WH-BLR,Bengaluru Hoskote Hub,ThreadLoom,Apparel,Counterfeit / Dispute,12,9.0,1674.0,58.33,2.58
+WH-HYD,Hyderabad Shamshabad Hub,BlinkBits,Accessories,Counterfeit / Dispute,8,7.0,905.0,12.5,3.38
+WH-BOM,Mumbai Bhiwandi Hub,UrbanSutra,Apparel,Wallet / Loyalty Query,10,0.0,913.0,20.0,3.2
+WH-HYD,Hyderabad Shamshabad Hub,TickTheory,Accessories,Coupon / Promo Issue,11,0.0,1104.0,27.27,4.0
+WH-DEL,Delhi NCR Hub,StrideLab,Footwear,Payment / Double Charge,9,3.0,1146.0,44.44,2.89
+WH-HYD,Hyderabad Shamshabad Hub,CloudStep,Footwear,Size / Fit Issue,22,1.0,3043.0,50.0,2.91
+WH-CCU,Kolkata Uluberia Hub,BlinkBits,Accessories,Refund Delay,27,0.0,3744.0,51.85,3.0
+WH-BLR,Bengaluru Hoskote Hub,IndigoNest,Apparel,Size / Fit Issue,39,2.0,4373.0,30.77,3.26
+WH-BLR,Bengaluru Hoskote Hub,BrassAndCo,Accessories,Damaged / Quality Defect,16,3.0,2118.0,43.75,2.81
+WH-BLR,Bengaluru Hoskote Hub,VelvetKnot,Apparel,Damaged / Quality Defect,24,9.0,2441.0,25.0,3.08
+WH-BLR,Bengaluru Hoskote Hub,SoleCraft,Footwear,Coupon / Promo Issue,11,1.0,1514.0,36.36,3.45
+WH-BOM,Mumbai Bhiwandi Hub,UrbanSutra,Apparel,Wrong Item Delivered,25,5.0,3174.0,28.0,3.0
+WH-DEL,Delhi NCR Hub,KoraStudio,Apparel,Damaged / Quality Defect,16,1.0,1888.0,31.25,3.31
+WH-BLR,Bengaluru Hoskote Hub,AetherWear,Apparel,Counterfeit / Dispute,10,10.0,1620.0,60.0,2.6
+WH-BOM,Mumbai Bhiwandi Hub,BrassAndCo,Accessories,Size / Fit Issue,27,1.0,3301.0,40.74,3.19
+WH-DEL,Delhi NCR Hub,CloudStep,Footwear,Damaged / Quality Defect,35,9.0,4147.0,34.29,3.11
+WH-HYD,Hyderabad Shamshabad Hub,KoraStudio,Apparel,Return Pickup Failed,8,0.0,1115.0,75.0,3.63
+WH-BLR,Bengaluru Hoskote Hub,IndigoNest,Apparel,Missing Item,12,3.0,1527.0,41.67,2.75
+WH-DEL,Delhi NCR Hub,CarryEdge,Accessories,Late Delivery,46,2.0,5561.0,39.13,3.15
+WH-BLR,Bengaluru Hoskote Hub,BlinkBits,Accessories,Coupon / Promo Issue,14,1.0,1344.0,14.29,3.71
+WH-BLR,Bengaluru Hoskote Hub,StrideLab,Footwear,Coupon / Promo Issue,7,0.0,780.0,42.86,3.86
+WH-HYD,Hyderabad Shamshabad Hub,CloudStep,Footwear,Missing Item,9,2.0,1466.0,44.44,2.78
+WH-BLR,Bengaluru Hoskote Hub,PeakWalk,Footwear,Wallet / Loyalty Query,15,0.0,1996.0,53.33,2.87
+WH-BLR,Bengaluru Hoskote Hub,ThreadLoom,Apparel,Order Cancellation Issue,16,0.0,2378.0,56.25,2.75
+WH-BOM,Mumbai Bhiwandi Hub,AetherWear,Apparel,Wallet / Loyalty Query,6,0.0,729.0,50.0,3.67
+WH-CCU,Kolkata Uluberia Hub,AetherWear,Apparel,Damaged / Quality Defect,8,2.0,814.0,25.0,3.5
+WH-BOM,Mumbai Bhiwandi Hub,AetherWear,Apparel,Wrong Item Delivered,19,3.0,2445.0,42.11,3.11
+WH-DEL,Delhi NCR Hub,IndigoNest,Apparel,Coupon / Promo Issue,15,0.0,1830.0,40.0,3.33
+WH-BLR,Bengaluru Hoskote Hub,UrbanSutra,Apparel,Missing Item,9,3.0,1187.0,55.56,3.33
+WH-CCU,Kolkata Uluberia Hub,BrassAndCo,Accessories,Order Cancellation Issue,7,0.0,928.0,28.57,3.43
+WH-BLR,Bengaluru Hoskote Hub,AuraGlow,Beauty,Counterfeit / Dispute,8,7.0,957.0,25.0,3.13
+WH-CCU,Kolkata Uluberia Hub,StrideLab,Footwear,Return Pickup Failed,11,1.0,1712.0,54.55,3.45
+WH-CCU,Kolkata Uluberia Hub,LuxeTint,Beauty,Order Cancellation Issue,10,1.0,780.0,10.0,3.6
+WH-CCU,Kolkata Uluberia Hub,CloudStep,Footwear,Size / Fit Issue,17,1.0,2570.0,47.06,2.94
+WH-CCU,Kolkata Uluberia Hub,DewDrop,Beauty,Damaged / Quality Defect,5,1.0,393.0,0.0,3.6
+WH-HYD,Hyderabad Shamshabad Hub,CarryEdge,Accessories,Coupon / Promo Issue,2,1.0,107.0,0.0,4.0
+WH-CCU,Kolkata Uluberia Hub,StrideLab,Footwear,Refund Delay,5,0.0,609.0,20.0,2.8
+WH-CCU,Kolkata Uluberia Hub,BrassAndCo,Accessories,Counterfeit / Dispute,8,7.0,1059.0,50.0,2.75
+WH-CCU,Kolkata Uluberia Hub,ThreadLoom,Apparel,Order Cancellation Issue,5,1.0,574.0,40.0,3.0
+WH-CCU,Kolkata Uluberia Hub,PureBotanica,Beauty,Coupon / Promo Issue,8,1.0,943.0,37.5,2.88
+WH-HYD,Hyderabad Shamshabad Hub,LuxeTint,Beauty,Order Cancellation Issue,11,1.0,1304.0,36.36,3.27
+WH-HYD,Hyderabad Shamshabad Hub,BrassAndCo,Accessories,Damaged / Quality Defect,19,6.0,1829.0,26.32,3.37
+WH-BOM,Mumbai Bhiwandi Hub,CarryEdge,Accessories,Wrong Item Delivered,32,5.0,3687.0,25.0,3.31
+WH-BLR,Bengaluru Hoskote Hub,IndigoNest,Apparel,Return Pickup Failed,18,1.0,2348.0,50.0,3.17
+WH-HYD,Hyderabad Shamshabad Hub,CloudStep,Footwear,Refund Delay,28,0.0,3698.0,42.86,3.18
+WH-CCU,Kolkata Uluberia Hub,BlinkBits,Accessories,Late Delivery,34,1.0,4330.0,50.0,2.97
+WH-HYD,Hyderabad Shamshabad Hub,VelvetKnot,Apparel,Wallet / Loyalty Query,7,0.0,994.0,57.14,3.14
+WH-BOM,Mumbai Bhiwandi Hub,BlinkBits,Accessories,Damaged / Quality Defect,31,6.0,3881.0,29.03,3.0
+WH-BOM,Mumbai Bhiwandi Hub,PeakWalk,Footwear,Coupon / Promo Issue,15,1.0,1139.0,13.33,4.0
+WH-BLR,Bengaluru Hoskote Hub,PureBotanica,Beauty,Order Cancellation Issue,13,1.0,1500.0,38.46,3.15
+WH-BOM,Mumbai Bhiwandi Hub,BrassAndCo,Accessories,Return Pickup Failed,27,1.0,3832.0,48.15,2.96
+WH-DEL,Delhi NCR Hub,PeakWalk,Footwear,Order Cancellation Issue,26,0.0,3513.0,38.46,3.23
+WH-BLR,Bengaluru Hoskote Hub,CloudStep,Footwear,Return Pickup Failed,32,2.0,3947.0,43.75,2.78
+WH-HYD,Hyderabad Shamshabad Hub,SoleCraft,Footwear,Payment / Double Charge,17,6.0,1926.0,35.29,2.71
+WH-HYD,Hyderabad Shamshabad Hub,CloudStep,Footwear,Return Pickup Failed,23,1.0,2816.0,34.78,3.3
+WH-BLR,Bengaluru Hoskote Hub,DewDrop,Beauty,Damaged / Quality Defect,22,3.0,2807.0,40.91,3.05
+WH-HYD,Hyderabad Shamshabad Hub,DewDrop,Beauty,Damaged / Quality Defect,16,5.0,2045.0,31.25,3.0
+WH-DEL,Delhi NCR Hub,BlinkBits,Accessories,Coupon / Promo Issue,24,1.0,2597.0,33.33,3.67
+WH-HYD,Hyderabad Shamshabad Hub,ThreadLoom,Apparel,Damaged / Quality Defect,16,2.0,1566.0,31.25,3.19
+WH-BOM,Mumbai Bhiwandi Hub,ThreadLoom,Apparel,Payment / Double Charge,16,4.0,1789.0,31.25,3.31
+WH-CCU,Kolkata Uluberia Hub,CloudStep,Footwear,Return Pickup Failed,23,0.0,2970.0,52.17,3.26
+WH-DEL,Delhi NCR Hub,UrbanSutra,Apparel,Wrong Item Delivered,17,4.0,1789.0,11.76,3.47
+WH-DEL,Delhi NCR Hub,CarryEdge,Accessories,Refund Delay,34,1.0,4310.0,32.35,3.32
+WH-DEL,Delhi NCR Hub,PeakWalk,Footwear,Counterfeit / Dispute,12,10.0,1833.0,50.0,2.83
+WH-DEL,Delhi NCR Hub,VelvetKnot,Apparel,Order Cancellation Issue,13,2.0,1453.0,15.38,3.15
+WH-CCU,Kolkata Uluberia Hub,CloudStep,Footwear,Refund Delay,18,0.0,2270.0,44.44,3.17
+WH-DEL,Delhi NCR Hub,UrbanSutra,Apparel,Wallet / Loyalty Query,9,0.0,1507.0,66.67,3.22
+WH-DEL,Delhi NCR Hub,DewDrop,Beauty,Counterfeit / Dispute,5,4.0,811.0,60.0,2.6
+WH-BOM,Mumbai Bhiwandi Hub,PureBotanica,Beauty,Wallet / Loyalty Query,10,0.0,1015.0,20.0,4.1
+WH-CCU,Kolkata Uluberia Hub,StrideLab,Footwear,Late Delivery,12,1.0,1526.0,50.0,2.75
+WH-DEL,Delhi NCR Hub,ThreadLoom,Apparel,Wrong Item Delivered,27,5.0,2495.0,11.11,3.41
+WH-BLR,Bengaluru Hoskote Hub,CloudStep,Footwear,Refund Delay,21,0.0,2719.0,47.62,3.05
+WH-BLR,Bengaluru Hoskote Hub,UrbanSutra,Apparel,Return Pickup Failed,25,0.0,3551.0,48.0,2.92
+WH-DEL,Delhi NCR Hub,CarryEdge,Accessories,Return Pickup Failed,23,2.0,2659.0,47.83,3.26
+WH-CCU,Kolkata Uluberia Hub,BlinkBits,Accessories,Missing Item,7,0.0,855.0,28.57,3.0
+WH-DEL,Delhi NCR Hub,DewDrop,Beauty,Order Cancellation Issue,19,0.0,2507.0,36.84,2.79
+WH-BOM,Mumbai Bhiwandi Hub,BrassAndCo,Accessories,Refund Delay,24,3.0,3247.0,50.0,3.17
+WH-DEL,Delhi NCR Hub,VelvetKnot,Apparel,Counterfeit / Dispute,9,7.0,1058.0,33.33,3.0
+WH-DEL,Delhi NCR Hub,LuxeTint,Beauty,Damaged / Quality Defect,22,5.0,2431.0,22.73,3.14
+WH-CCU,Kolkata Uluberia Hub,BlinkBits,Accessories,Size / Fit Issue,33,1.0,4009.0,39.39,2.82
+WH-HYD,Hyderabad Shamshabad Hub,KoraStudio,Apparel,Size / Fit Issue,15,1.0,1385.0,26.67,3.6
+WH-BLR,Bengaluru Hoskote Hub,IndigoNest,Apparel,Refund Delay,25,1.0,2957.0,36.0,3.36
+WH-HYD,Hyderabad Shamshabad Hub,KoraStudio,Apparel,Late Delivery,20,1.0,2194.0,45.0,3.2
+WH-BOM,Mumbai Bhiwandi Hub,PureBotanica,Beauty,Wrong Item Delivered,20,1.0,2446.0,35.0,3.1
+WH-BOM,Mumbai Bhiwandi Hub,CarryEdge,Accessories,Wallet / Loyalty Query,8,0.0,880.0,37.5,3.63
+WH-BLR,Bengaluru Hoskote Hub,UrbanSutra,Apparel,Refund Delay,19,1.0,2595.0,47.37,2.95
+WH-BOM,Mumbai Bhiwandi Hub,TickTheory,Accessories,Payment / Double Charge,19,6.0,2058.0,31.58,3.21
+WH-CCU,Kolkata Uluberia Hub,CarryEdge,Accessories,Order Cancellation Issue,16,0.0,1682.0,31.25,2.94
+WH-CCU,Kolkata Uluberia Hub,StrideLab,Footwear,Missing Item,5,1.0,471.0,0.0,3.4
+WH-CCU,Kolkata Uluberia Hub,IndigoNest,Apparel,Wrong Item Delivered,14,1.0,1842.0,42.86,3.07
+WH-DEL,Delhi NCR Hub,ThreadLoom,Apparel,Wallet / Loyalty Query,12,1.0,1008.0,16.67,4.08
+WH-HYD,Hyderabad Shamshabad Hub,VelvetKnot,Apparel,Wrong Item Delivered,8,3.0,930.0,37.5,3.0
+WH-CCU,Kolkata Uluberia Hub,StrideLab,Footwear,Size / Fit Issue,14,0.0,1403.0,28.57,3.5
+WH-CCU,Kolkata Uluberia Hub,IndigoNest,Apparel,Wallet / Loyalty Query,14,1.0,1837.0,42.86,2.93
+WH-BLR,Bengaluru Hoskote Hub,PureBotanica,Beauty,Counterfeit / Dispute,6,5.0,925.0,50.0,2.5
+WH-HYD,Hyderabad Shamshabad Hub,KoraStudio,Apparel,Missing Item,4,0.0,321.0,25.0,3.0
+WH-HYD,Hyderabad Shamshabad Hub,LuxeTint,Beauty,Counterfeit / Dispute,5,4.0,967.0,80.0,2.2
+WH-HYD,Hyderabad Shamshabad Hub,StrideLab,Footwear,Damaged / Quality Defect,5,0.0,528.0,40.0,2.8
+WH-CCU,Kolkata Uluberia Hub,CarryEdge,Accessories,Counterfeit / Dispute,9,6.0,748.0,0.0,3.22
+WH-HYD,Hyderabad Shamshabad Hub,AuraGlow,Beauty,Damaged / Quality Defect,8,0.0,1163.0,37.5,3.0
+WH-HYD,Hyderabad Shamshabad Hub,IndigoNest,Apparel,Coupon / Promo Issue,2,0.0,113.0,0.0,4.0
+WH-BOM,Mumbai Bhiwandi Hub,AetherWear,Apparel,Return Pickup Failed,24,0.0,3122.0,54.17,3.04
+WH-CCU,Kolkata Uluberia Hub,SoleCraft,Footwear,Refund Delay,19,1.0,2197.0,26.32,3.16
+WH-BOM,Mumbai Bhiwandi Hub,LuxeTint,Beauty,Damaged / Quality Defect,35,8.0,3740.0,34.29,3.03
+WH-DEL,Delhi NCR Hub,ThreadLoom,Apparel,Size / Fit Issue,40,1.0,5203.0,50.0,3.08
+WH-HYD,Hyderabad Shamshabad Hub,VelvetKnot,Apparel,Late Delivery,23,0.0,2987.0,52.17,3.04
+WH-BOM,Mumbai Bhiwandi Hub,IndigoNest,Apparel,Damaged / Quality Defect,22,5.0,2609.0,36.36,3.27
+WH-BOM,Mumbai Bhiwandi Hub,CarryEdge,Accessories,Size / Fit Issue,30,2.0,2825.0,26.67,3.33
+WH-BOM,Mumbai Bhiwandi Hub,PureBotanica,Beauty,Missing Item,16,4.0,1453.0,18.75,3.5
+WH-DEL,Delhi NCR Hub,ThreadLoom,Apparel,Late Delivery,53,0.0,7305.0,52.83,3.17
+WH-HYD,Hyderabad Shamshabad Hub,PureBotanica,Beauty,Return Pickup Failed,7,0.0,741.0,14.29,3.86
+WH-HYD,Hyderabad Shamshabad Hub,VelvetKnot,Apparel,Size / Fit Issue,22,1.0,2781.0,36.36,3.18
+WH-HYD,Hyderabad Shamshabad Hub,VelvetKnot,Apparel,Missing Item,11,0.0,1261.0,27.27,3.45
+WH-HYD,Hyderabad Shamshabad Hub,SoleCraft,Footwear,Order Cancellation Issue,9,1.0,829.0,0.0,3.56
+WH-BLR,Bengaluru Hoskote Hub,TickTheory,Accessories,Coupon / Promo Issue,12,0.0,1349.0,41.67,3.17
+WH-BOM,Mumbai Bhiwandi Hub,PureBotanica,Beauty,Late Delivery,37,1.0,4701.0,35.14,3.16
+WH-CCU,Kolkata Uluberia Hub,IndigoNest,Apparel,Size / Fit Issue,24,2.0,2850.0,33.33,2.96
+WH-CCU,Kolkata Uluberia Hub,StrideLab,Footwear,Wallet / Loyalty Query,3,1.0,250.0,33.33,4.0
+WH-DEL,Delhi NCR Hub,UrbanSutra,Apparel,Late Delivery,45,3.0,5589.0,42.22,3.16
+WH-BOM,Mumbai Bhiwandi Hub,CarryEdge,Accessories,Late Delivery,46,5.0,4971.0,34.78,3.22
+WH-BOM,Mumbai Bhiwandi Hub,UrbanSutra,Apparel,Return Pickup Failed,16,1.0,1875.0,31.25,3.63
+WH-DEL,Delhi NCR Hub,UrbanSutra,Apparel,Size / Fit Issue,28,1.0,3269.0,39.29,3.21
+WH-CCU,Kolkata Uluberia Hub,BlinkBits,Accessories,Wallet / Loyalty Query,8,0.0,877.0,25.0,3.38
+WH-HYD,Hyderabad Shamshabad Hub,SoleCraft,Footwear,Counterfeit / Dispute,9,7.0,1149.0,44.44,2.67
+WH-DEL,Delhi NCR Hub,ThreadLoom,Apparel,Missing Item,18,4.0,2430.0,50.0,2.67
+WH-BOM,Mumbai Bhiwandi Hub,UrbanSutra,Apparel,Refund Delay,26,0.0,3252.0,42.31,3.04
+WH-BOM,Mumbai Bhiwandi Hub,ThreadLoom,Apparel,Order Cancellation Issue,23,1.0,2733.0,39.13,3.22
+WH-BOM,Mumbai Bhiwandi Hub,ThreadLoom,Apparel,Counterfeit / Dispute,13,11.0,1733.0,38.46,3.0
+WH-HYD,Hyderabad Shamshabad Hub,PureBotanica,Beauty,Refund Delay,7,1.0,895.0,42.86,3.29
+WH-CCU,Kolkata Uluberia Hub,StrideLab,Footwear,Wrong Item Delivered,5,1.0,600.0,0.0,3.2
+WH-DEL,Delhi NCR Hub,BrassAndCo,Accessories,Damaged / Quality Defect,25,5.0,2805.0,28.0,3.28
+WH-BLR,Bengaluru Hoskote Hub,PeakWalk,Footwear,Refund Delay,38,3.0,4790.0,36.84,2.89
+WH-DEL,Delhi NCR Hub,VelvetKnot,Apparel,Payment / Double Charge,14,4.0,1714.0,42.86,2.93
+WH-CCU,Kolkata Uluberia Hub,IndigoNest,Apparel,Late Delivery,24,1.0,3004.0,54.17,3.0
+WH-BLR,Bengaluru Hoskote Hub,PeakWalk,Footwear,Return Pickup Failed,26,2.0,2644.0,26.92,3.31
+WH-CCU,Kolkata Uluberia Hub,VelvetKnot,Apparel,Coupon / Promo Issue,10,1.0,1159.0,50.0,3.7
+WH-DEL,Delhi NCR Hub,PeakWalk,Footwear,Payment / Double Charge,14,3.0,1742.0,42.86,2.79
+WH-BOM,Mumbai Bhiwandi Hub,AetherWear,Apparel,Refund Delay,21,0.0,2555.0,42.86,2.67
+WH-HYD,Hyderabad Shamshabad Hub,LuxeTint,Beauty,Payment / Double Charge,8,1.0,1074.0,25.0,2.75
+WH-BOM,Mumbai Bhiwandi Hub,VelvetKnot,Apparel,Damaged / Quality Defect,30,4.0,3946.0,43.33,3.07
+WH-BOM,Mumbai Bhiwandi Hub,PureBotanica,Beauty,Size / Fit Issue,19,0.0,1883.0,21.05,3.42
+WH-BOM,Mumbai Bhiwandi Hub,TickTheory,Accessories,Order Cancellation Issue,19,0.0,2188.0,36.84,3.26
+WH-DEL,Delhi NCR Hub,AuraGlow,Beauty,Coupon / Promo Issue,17,1.0,2214.0,41.18,3.41
+WH-CCU,Kolkata Uluberia Hub,UrbanSutra,Apparel,Damaged / Quality Defect,10,1.0,794.0,10.0,2.9
+WH-BOM,Mumbai Bhiwandi Hub,CarryEdge,Accessories,Missing Item,18,3.0,2104.0,38.89,3.28
+WH-HYD,Hyderabad Shamshabad Hub,KoraStudio,Apparel,Wallet / Loyalty Query,7,0.0,1066.0,14.29,3.86
+WH-CCU,Kolkata Uluberia Hub,CarryEdge,Accessories,Payment / Double Charge,9,4.0,1183.0,55.56,2.44
+WH-BOM,Mumbai Bhiwandi Hub,TickTheory,Accessories,Counterfeit / Dispute,9,9.0,1124.0,44.44,2.78
+WH-CCU,Kolkata Uluberia Hub,AuraGlow,Beauty,Damaged / Quality Defect,9,3.0,869.0,22.22,3.56
+WH-DEL,Delhi NCR Hub,DewDrop,Beauty,Payment / Double Charge,14,3.0,1732.0,35.71,3.0
+WH-CCU,Kolkata Uluberia Hub,SoleCraft,Footwear,Return Pickup Failed,17,0.0,1875.0,23.53,3.47
+WH-DEL,Delhi NCR Hub,UrbanSutra,Apparel,Missing Item,7,1.0,1047.0,42.86,2.29
+WH-HYD,Hyderabad Shamshabad Hub,AetherWear,Apparel,Damaged / Quality Defect,9,1.0,916.0,33.33,3.22
+WH-BOM,Mumbai Bhiwandi Hub,DewDrop,Beauty,Coupon / Promo Issue,11,0.0,1150.0,36.36,3.64
+WH-DEL,Delhi NCR Hub,PureBotanica,Beauty,Damaged / Quality Defect,9,1.0,1125.0,33.33,2.78
+WH-BLR,Bengaluru Hoskote Hub,PureBotanica,Beauty,Payment / Double Charge,10,2.0,1397.0,30.0,2.9
+WH-CCU,Kolkata Uluberia Hub,TickTheory,Accessories,Damaged / Quality Defect,5,2.0,788.0,40.0,2.8
+WH-HYD,Hyderabad Shamshabad Hub,KoraStudio,Apparel,Wrong Item Delivered,5,2.0,691.0,40.0,3.4
+WH-CCU,Kolkata Uluberia Hub,IndigoNest,Apparel,Missing Item,7,1.0,875.0,57.14,2.43
+WH-CCU,Kolkata Uluberia Hub,BlinkBits,Accessories,Wrong Item Delivered,7,1.0,939.0,14.29,3.43
+WH-HYD,Hyderabad Shamshabad Hub,UrbanSutra,Apparel,Coupon / Promo Issue,1,0.0,143.0,100.0,2.0
+WH-BOM,Mumbai Bhiwandi Hub,AuraGlow,Beauty,Late Delivery,42,0.0,5908.0,59.52,2.76
+WH-DEL,Delhi NCR Hub,CloudStep,Footwear,Wallet / Loyalty Query,15,1.0,1574.0,20.0,3.93
+WH-BOM,Mumbai Bhiwandi Hub,VelvetKnot,Apparel,Return Pickup Failed,22,0.0,2882.0,54.55,2.68
+WH-DEL,Delhi NCR Hub,TickTheory,Accessories,Missing Item,19,2.0,2304.0,36.84,3.0
+WH-DEL,Delhi NCR Hub,DewDrop,Beauty,Coupon / Promo Issue,16,0.0,2223.0,50.0,3.13
+WH-BOM,Mumbai Bhiwandi Hub,UrbanSutra,Apparel,Damaged / Quality Defect,16,4.0,1601.0,25.0,3.06
+WH-BOM,Mumbai Bhiwandi Hub,VelvetKnot,Apparel,Refund Delay,32,2.0,4587.0,43.75,2.97
+WH-DEL,Delhi NCR Hub,BlinkBits,Accessories,Order Cancellation Issue,14,2.0,1650.0,21.43,3.64
+WH-BLR,Bengaluru Hoskote Hub,PeakWalk,Footwear,Damaged / Quality Defect,28,7.0,3371.0,35.71,2.93
+WH-BLR,Bengaluru Hoskote Hub,VelvetKnot,Apparel,Wallet / Loyalty Query,10,1.0,1124.0,40.0,3.5
+WH-BLR,Bengaluru Hoskote Hub,TickTheory,Accessories,Payment / Double Charge,15,4.0,2041.0,40.0,2.93
+WH-BOM,Mumbai Bhiwandi Hub,PeakWalk,Footwear,Order Cancellation Issue,21,0.0,2693.0,47.62,3.1
+WH-HYD,Hyderabad Shamshabad Hub,PureBotanica,Beauty,Damaged / Quality Defect,12,1.0,1236.0,16.67,3.33
+WH-BOM,Mumbai Bhiwandi Hub,LuxeTint,Beauty,Return Pickup Failed,27,2.0,3370.0,44.44,3.07
+WH-DEL,Delhi NCR Hub,VelvetKnot,Apparel,Coupon / Promo Issue,17,3.0,1609.0,23.53,3.82
+WH-DEL,Delhi NCR Hub,PureBotanica,Beauty,Refund Delay,25,2.0,3327.0,48.0,2.84
+WH-CCU,Kolkata Uluberia Hub,DewDrop,Beauty,Wrong Item Delivered,12,4.0,1389.0,33.33,3.08
+WH-CCU,Kolkata Uluberia Hub,PeakWalk,Footwear,Late Delivery,39,1.0,5690.0,51.28,2.77
+WH-DEL,Delhi NCR Hub,TickTheory,Accessories,Late Delivery,38,4.0,4370.0,34.21,3.32
+WH-CCU,Kolkata Uluberia Hub,AuraGlow,Beauty,Refund Delay,21,1.0,2589.0,33.33,2.9
+WH-BLR,Bengaluru Hoskote Hub,BrassAndCo,Accessories,Wallet / Loyalty Query,21,0.0,2626.0,52.38,3.52
+WH-BOM,Mumbai Bhiwandi Hub,DewDrop,Beauty,Payment / Double Charge,13,3.0,1413.0,23.08,3.08
+WH-BOM,Mumbai Bhiwandi Hub,IndigoNest,Apparel,Refund Delay,26,0.0,2972.0,26.92,3.12
+WH-DEL,Delhi NCR Hub,AetherWear,Apparel,Wallet / Loyalty Query,12,0.0,1382.0,33.33,3.67
+WH-CCU,Kolkata Uluberia Hub,PeakWalk,Footwear,Size / Fit Issue,35,1.0,3923.0,34.29,2.91
+WH-CCU,Kolkata Uluberia Hub,CarryEdge,Accessories,Coupon / Promo Issue,13,1.0,1388.0,38.46,3.54
+WH-HYD,Hyderabad Shamshabad Hub,LuxeTint,Beauty,Coupon / Promo Issue,9,0.0,781.0,11.11,3.67
+WH-BLR,Bengaluru Hoskote Hub,VelvetKnot,Apparel,Wrong Item Delivered,13,2.0,1492.0,30.77,2.69
+WH-BOM,Mumbai Bhiwandi Hub,LuxeTint,Beauty,Refund Delay,33,1.0,4451.0,39.39,2.88
+WH-DEL,Delhi NCR Hub,BrassAndCo,Accessories,Return Pickup Failed,19,0.0,2578.0,47.37,3.05
+WH-HYD,Hyderabad Shamshabad Hub,UrbanSutra,Apparel,Payment / Double Charge,11,3.0,1549.0,54.55,2.73
+WH-DEL,Delhi NCR Hub,BrassAndCo,Accessories,Refund Delay,30,1.0,4284.0,46.67,2.83
+WH-DEL,Delhi NCR Hub,AetherWear,Apparel,Wrong Item Delivered,14,4.0,1915.0,64.29,2.64
+WH-CCU,Kolkata Uluberia Hub,UrbanSutra,Apparel,Return Pickup Failed,22,1.0,2652.0,36.36,3.23
+WH-DEL,Delhi NCR Hub,TickTheory,Accessories,Size / Fit Issue,34,1.0,4273.0,47.06,3.03
+WH-CCU,Kolkata Uluberia Hub,PureBotanica,Beauty,Order Cancellation Issue,11,2.0,1285.0,36.36,3.27
+WH-BOM,Mumbai Bhiwandi Hub,AuraGlow,Beauty,Missing Item,22,4.0,2673.0,36.36,3.0
+WH-CCU,Kolkata Uluberia Hub,PeakWalk,Footwear,Missing Item,7,3.0,632.0,28.57,3.43
+WH-BOM,Mumbai Bhiwandi Hub,AetherWear,Apparel,Damaged / Quality Defect,12,5.0,1670.0,41.67,2.75
+WH-CCU,Kolkata Uluberia Hub,TickTheory,Accessories,Refund Delay,25,1.0,2813.0,28.0,3.2
+WH-CCU,Kolkata Uluberia Hub,TickTheory,Accessories,Return Pickup Failed,16,0.0,2679.0,75.0,2.56
+WH-DEL,Delhi NCR Hub,PureBotanica,Beauty,Return Pickup Failed,22,2.0,3395.0,50.0,2.73
+WH-DEL,Delhi NCR Hub,KoraStudio,Apparel,Wallet / Loyalty Query,10,0.0,1309.0,40.0,3.6
+WH-BOM,Mumbai Bhiwandi Hub,IndigoNest,Apparel,Return Pickup Failed,24,1.0,3104.0,54.17,3.08
+WH-DEL,Delhi NCR Hub,BlinkBits,Accessories,Counterfeit / Dispute,10,9.0,1226.0,10.0,3.4
+WH-BOM,Mumbai Bhiwandi Hub,PeakWalk,Footwear,Counterfeit / Dispute,15,14.0,1769.0,26.67,3.4
+WH-CCU,Kolkata Uluberia Hub,PureBotanica,Beauty,Counterfeit / Dispute,2,1.0,480.0,100.0,1.5
+WH-BOM,Mumbai Bhiwandi Hub,KoraStudio,Apparel,Wrong Item Delivered,16,2.0,2102.0,56.25,2.25
+WH-CCU,Kolkata Uluberia Hub,AuraGlow,Beauty,Return Pickup Failed,12,0.0,1582.0,50.0,2.92
+WH-DEL,Delhi NCR Hub,CloudStep,Footwear,Wrong Item Delivered,13,5.0,1492.0,46.15,3.23
+WH-CCU,Kolkata Uluberia Hub,AetherWear,Apparel,Wrong Item Delivered,11,5.0,1044.0,36.36,3.45
+WH-HYD,Hyderabad Shamshabad Hub,AetherWear,Apparel,Refund Delay,13,0.0,1503.0,38.46,3.08
+WH-CCU,Kolkata Uluberia Hub,AetherWear,Apparel,Wallet / Loyalty Query,15,1.0,1366.0,20.0,3.67
+WH-BLR,Bengaluru Hoskote Hub,BrassAndCo,Accessories,Wrong Item Delivered,14,4.0,1570.0,35.71,2.93
+WH-BOM,Mumbai Bhiwandi Hub,KoraStudio,Apparel,Wallet / Loyalty Query,9,1.0,967.0,22.22,3.44
+WH-CCU,Kolkata Uluberia Hub,SoleCraft,Footwear,Damaged / Quality Defect,13,3.0,1685.0,30.77,2.62
+WH-BLR,Bengaluru Hoskote Hub,PureBotanica,Beauty,Coupon / Promo Issue,10,0.0,1108.0,30.0,3.9
+WH-DEL,Delhi NCR Hub,AuraGlow,Beauty,Payment / Double Charge,15,4.0,1806.0,33.33,3.2
+WH-DEL,Delhi NCR Hub,KoraStudio,Apparel,Wrong Item Delivered,8,1.0,816.0,25.0,3.13
+WH-CCU,Kolkata Uluberia Hub,DewDrop,Beauty,Wallet / Loyalty Query,5,0.0,424.0,40.0,4.0
+WH-BOM,Mumbai Bhiwandi Hub,AuraGlow,Beauty,Size / Fit Issue,30,1.0,2865.0,23.33,3.5
+WH-CCU,Kolkata Uluberia Hub,UrbanSutra,Apparel,Refund Delay,20,1.0,2137.0,25.0,3.05
+WH-HYD,Hyderabad Shamshabad Hub,IndigoNest,Apparel,Counterfeit / Dispute,6,5.0,1012.0,66.67,2.5
+WH-CCU,Kolkata Uluberia Hub,VelvetKnot,Apparel,Payment / Double Charge,14,2.0,1549.0,28.57,3.0
+WH-HYD,Hyderabad Shamshabad Hub,IndigoNest,Apparel,Order Cancellation Issue,4,0.0,426.0,25.0,3.75
+WH-DEL,Delhi NCR Hub,PeakWalk,Footwear,Coupon / Promo Issue,11,0.0,1323.0,18.18,3.55
+WH-HYD,Hyderabad Shamshabad Hub,AetherWear,Apparel,Return Pickup Failed,7,0.0,820.0,42.86,2.71
+WH-HYD,Hyderabad Shamshabad Hub,TickTheory,Accessories,Damaged / Quality Defect,15,5.0,1974.0,40.0,2.6
+WH-DEL,Delhi NCR Hub,UrbanSutra,Apparel,Order Cancellation Issue,11,1.0,1297.0,45.45,3.18
+WH-HYD,Hyderabad Shamshabad Hub,VelvetKnot,Apparel,Order Cancellation Issue,12,0.0,1689.0,41.67,2.83
+WH-BLR,Bengaluru Hoskote Hub,VelvetKnot,Apparel,Coupon / Promo Issue,16,1.0,1803.0,37.5,3.13
+WH-BOM,Mumbai Bhiwandi Hub,ThreadLoom,Apparel,Late Delivery,47,2.0,6802.0,53.19,2.85
+WH-DEL,Delhi NCR Hub,SoleCraft,Footwear,Return Pickup Failed,33,1.0,4004.0,45.45,3.0
+WH-BLR,Bengaluru Hoskote Hub,BrassAndCo,Accessories,Coupon / Promo Issue,19,0.0,1821.0,31.58,3.68
+WH-BOM,Mumbai Bhiwandi Hub,CarryEdge,Accessories,Counterfeit / Dispute,12,10.0,1494.0,25.0,3.0
+WH-BOM,Mumbai Bhiwandi Hub,TickTheory,Accessories,Late Delivery,51,6.0,6451.0,49.02,2.96
+WH-BOM,Mumbai Bhiwandi Hub,SoleCraft,Footwear,Damaged / Quality Defect,28,3.0,3717.0,39.29,3.11
+WH-DEL,Delhi NCR Hub,PeakWalk,Footwear,Wrong Item Delivered,21,1.0,2270.0,28.57,3.24
+WH-DEL,Delhi NCR Hub,SoleCraft,Footwear,Refund Delay,50,4.0,7021.0,42.0,2.98
+WH-HYD,Hyderabad Shamshabad Hub,LuxeTint,Beauty,Wallet / Loyalty Query,11,1.0,1239.0,45.45,3.82
+WH-DEL,Delhi NCR Hub,UrbanSutra,Apparel,Counterfeit / Dispute,13,12.0,1800.0,46.15,3.0
+WH-HYD,Hyderabad Shamshabad Hub,SoleCraft,Footwear,Size / Fit Issue,28,1.0,3697.0,42.86,3.36
+WH-BOM,Mumbai Bhiwandi Hub,PureBotanica,Beauty,Order Cancellation Issue,15,0.0,2002.0,40.0,2.47
+WH-BOM,Mumbai Bhiwandi Hub,PureBotanica,Beauty,Counterfeit / Dispute,8,5.0,1153.0,50.0,2.63
+WH-DEL,Delhi NCR Hub,IndigoNest,Apparel,Damaged / Quality Defect,30,7.0,3572.0,33.33,3.13
+WH-BLR,Bengaluru Hoskote Hub,SoleCraft,Footwear,Damaged / Quality Defect,19,6.0,2740.0,42.11,2.79
+WH-BOM,Mumbai Bhiwandi Hub,KoraStudio,Apparel,Coupon / Promo Issue,6,0.0,506.0,16.67,3.83
+WH-BLR,Bengaluru Hoskote Hub,PureBotanica,Beauty,Wallet / Loyalty Query,13,1.0,1333.0,23.08,3.38
+WH-BOM,Mumbai Bhiwandi Hub,CloudStep,Footwear,Damaged / Quality Defect,26,6.0,3247.0,50.0,2.81
+WH-BOM,Mumbai Bhiwandi Hub,TickTheory,Accessories,Missing Item,20,6.0,1943.0,20.0,3.25
+WH-DEL,Delhi NCR Hub,CloudStep,Footwear,Coupon / Promo Issue,18,0.0,1982.0,33.33,3.83
+WH-DEL,Delhi NCR Hub,DewDrop,Beauty,Wrong Item Delivered,17,5.0,1744.0,29.41,2.94
+WH-DEL,Delhi NCR Hub,StrideLab,Footwear,Return Pickup Failed,17,1.0,2128.0,29.41,3.12
+WH-BLR,Bengaluru Hoskote Hub,BlinkBits,Accessories,Damaged / Quality Defect,28,9.0,3159.0,32.14,3.29
+WH-BOM,Mumbai Bhiwandi Hub,TickTheory,Accessories,Size / Fit Issue,35,3.0,4053.0,34.29,3.14
+WH-HYD,Hyderabad Shamshabad Hub,SoleCraft,Footwear,Late Delivery,28,0.0,3599.0,42.86,3.0
+WH-DEL,Delhi NCR Hub,StrideLab,Footwear,Refund Delay,17,1.0,2241.0,47.06,2.76
+WH-CCU,Kolkata Uluberia Hub,StrideLab,Footwear,Payment / Double Charge,7,3.0,870.0,28.57,2.86
+WH-BOM,Mumbai Bhiwandi Hub,ThreadLoom,Apparel,Size / Fit Issue,38,1.0,4282.0,34.21,3.08
+WH-HYD,Hyderabad Shamshabad Hub,PeakWalk,Footwear,Damaged / Quality Defect,19,3.0,2029.0,26.32,3.05
+WH-DEL,Delhi NCR Hub,AetherWear,Apparel,Coupon / Promo Issue,17,0.0,2432.0,52.94,3.12
+WH-DEL,Delhi NCR Hub,ThreadLoom,Apparel,Order Cancellation Issue,24,3.0,3587.0,54.17,2.92
+WH-DEL,Delhi NCR Hub,ThreadLoom,Apparel,Counterfeit / Dispute,13,10.0,1531.0,23.08,3.08
+WH-CCU,Kolkata Uluberia Hub,IndigoNest,Apparel,Order Cancellation Issue,14,0.0,1424.0,35.71,3.14
+WH-HYD,Hyderabad Shamshabad Hub,CarryEdge,Accessories,Damaged / Quality Defect,22,4.0,2321.0,27.27,3.41
+WH-HYD,Hyderabad Shamshabad Hub,SoleCraft,Footwear,Missing Item,7,0.0,996.0,71.43,2.29
+WH-DEL,Delhi NCR Hub,VelvetKnot,Apparel,Wrong Item Delivered,17,1.0,1682.0,29.41,2.88
+WH-HYD,Hyderabad Shamshabad Hub,LuxeTint,Beauty,Wrong Item Delivered,13,5.0,1957.0,53.85,2.92
+WH-DEL,Delhi NCR Hub,DewDrop,Beauty,Wallet / Loyalty Query,13,3.0,1156.0,23.08,3.69
+WH-BLR,Bengaluru Hoskote Hub,StrideLab,Footwear,Damaged / Quality Defect,12,1.0,1299.0,41.67,3.0
+WH-BOM,Mumbai Bhiwandi Hub,CarryEdge,Accessories,Order Cancellation Issue,14,0.0,1395.0,7.14,3.71
+WH-DEL,Delhi NCR Hub,PeakWalk,Footwear,Wallet / Loyalty Query,20,1.0,2981.0,65.0,3.05
+WH-CCU,Kolkata Uluberia Hub,BlinkBits,Accessories,Payment / Double Charge,10,6.0,1003.0,10.0,2.9
+WH-DEL,Delhi NCR Hub,VelvetKnot,Apparel,Wallet / Loyalty Query,10,0.0,1368.0,60.0,2.8
+WH-CCU,Kolkata Uluberia Hub,CarryEdge,Accessories,Wallet / Loyalty Query,12,0.0,1267.0,33.33,3.25
+WH-DEL,Delhi NCR Hub,KoraStudio,Apparel,Coupon / Promo Issue,9,0.0,965.0,44.44,3.67
+WH-BLR,Bengaluru Hoskote Hub,PureBotanica,Beauty,Wrong Item Delivered,16,2.0,2286.0,56.25,2.63
+WH-CCU,Kolkata Uluberia Hub,AetherWear,Apparel,Coupon / Promo Issue,2,1.0,145.0,0.0,4.0
+WH-BOM,Mumbai Bhiwandi Hub,StrideLab,Footwear,Damaged / Quality Defect,11,4.0,1044.0,18.18,3.27
+WH-CCU,Kolkata Uluberia Hub,DewDrop,Beauty,Coupon / Promo Issue,5,0.0,455.0,20.0,4.4
+WH-CCU,Kolkata Uluberia Hub,CarryEdge,Accessories,Wrong Item Delivered,8,1.0,617.0,0.0,3.88
+WH-HYD,Hyderabad Shamshabad Hub,KoraStudio,Apparel,Payment / Double Charge,3,0.0,438.0,66.67,2.67
+WH-BOM,Mumbai Bhiwandi Hub,ThreadLoom,Apparel,Missing Item,23,7.0,2521.0,30.43,3.17
+WH-CCU,Kolkata Uluberia Hub,IndigoNest,Apparel,Counterfeit / Dispute,2,2.0,310.0,0.0,3.0
+WH-HYD,Hyderabad Shamshabad Hub,VelvetKnot,Apparel,Counterfeit / Dispute,3,3.0,265.0,0.0,3.67
+WH-HYD,Hyderabad Shamshabad Hub,DewDrop,Beauty,Return Pickup Failed,23,0.0,2603.0,39.13,3.43
+WH-HYD,Hyderabad Shamshabad Hub,AuraGlow,Beauty,Refund Delay,12,0.0,1498.0,50.0,2.92
+WH-BLR,Bengaluru Hoskote Hub,BrassAndCo,Accessories,Late Delivery,59,1.0,7851.0,45.76,3.15
+WH-DEL,Delhi NCR Hub,KoraStudio,Apparel,Size / Fit Issue,21,1.0,2683.0,42.86,2.81
+WH-CCU,Kolkata Uluberia Hub,AetherWear,Apparel,Size / Fit Issue,8,0.0,1124.0,50.0,3.13
+WH-BOM,Mumbai Bhiwandi Hub,ThreadLoom,Apparel,Coupon / Promo Issue,15,0.0,1921.0,46.67,3.53
+WH-HYD,Hyderabad Shamshabad Hub,AuraGlow,Beauty,Return Pickup Failed,14,2.0,1471.0,28.57,3.5
+WH-DEL,Delhi NCR Hub,KoraStudio,Apparel,Late Delivery,41,0.0,5017.0,36.59,3.17
+WH-HYD,Hyderabad Shamshabad Hub,UrbanSutra,Apparel,Counterfeit / Dispute,5,4.0,583.0,20.0,3.6
+WH-CCU,Kolkata Uluberia Hub,CloudStep,Footwear,Damaged / Quality Defect,14,2.0,2365.0,71.43,2.57
+WH-CCU,Kolkata Uluberia Hub,AetherWear,Apparel,Late Delivery,20,1.0,2469.0,40.0,3.1
+WH-BOM,Mumbai Bhiwandi Hub,AuraGlow,Beauty,Wrong Item Delivered,29,4.0,3580.0,44.83,3.03
+WH-BOM,Mumbai Bhiwandi Hub,KoraStudio,Apparel,Size / Fit Issue,16,2.0,1606.0,18.75,3.56
+WH-DEL,Delhi NCR Hub,LuxeTint,Beauty,Refund Delay,37,3.0,4867.0,43.24,2.97
+WH-BLR,Bengaluru Hoskote Hub,VelvetKnot,Apparel,Size / Fit Issue,38,1.0,4277.0,26.32,3.5
+WH-DEL,Delhi NCR Hub,CarryEdge,Accessories,Damaged / Quality Defect,23,5.0,2344.0,30.43,3.35
+WH-BOM,Mumbai Bhiwandi Hub,BrassAndCo,Accessories,Damaged / Quality Defect,25,7.0,2796.0,28.0,3.08
+WH-BLR,Bengaluru Hoskote Hub,VelvetKnot,Apparel,Late Delivery,32,1.0,4417.0,59.38,2.69
+WH-BOM,Mumbai Bhiwandi Hub,BlinkBits,Accessories,Return Pickup Failed,30,1.0,3653.0,43.33,3.27
+WH-DEL,Delhi NCR Hub,CloudStep,Footwear,Size / Fit Issue,34,1.0,4066.0,44.12,2.97
+WH-DEL,Delhi NCR Hub,AuraGlow,Beauty,Order Cancellation Issue,17,0.0,1588.0,35.29,3.35
+WH-BLR,Bengaluru Hoskote Hub,CloudStep,Footwear,Damaged / Quality Defect,24,1.0,3440.0,45.83,2.71
+WH-CCU,Kolkata Uluberia Hub,DewDrop,Beauty,Size / Fit Issue,24,1.0,2714.0,16.67,3.29
+WH-BLR,Bengaluru Hoskote Hub,BrassAndCo,Accessories,Size / Fit Issue,44,2.0,5343.0,31.82,3.07
+WH-HYD,Hyderabad Shamshabad Hub,ThreadLoom,Apparel,Refund Delay,23,1.0,2772.0,21.74,3.35
+WH-BOM,Mumbai Bhiwandi Hub,KoraStudio,Apparel,Missing Item,14,0.0,1846.0,42.86,2.93
+WH-BOM,Mumbai Bhiwandi Hub,BlinkBits,Accessories,Refund Delay,37,4.0,4645.0,45.95,3.0
+WH-HYD,Hyderabad Shamshabad Hub,CloudStep,Footwear,Damaged / Quality Defect,16,5.0,1670.0,12.5,3.38
+WH-BLR,Bengaluru Hoskote Hub,DewDrop,Beauty,Refund Delay,34,2.0,4960.0,47.06,2.71
+WH-HYD,Hyderabad Shamshabad Hub,DewDrop,Beauty,Refund Delay,17,0.0,1985.0,35.29,3.24
+WH-HYD,Hyderabad Shamshabad Hub,BrassAndCo,Accessories,Refund Delay,24,0.0,3088.0,50.0,2.75
+WH-HYD,Hyderabad Shamshabad Hub,BrassAndCo,Accessories,Return Pickup Failed,16,2.0,2080.0,50.0,3.0
+WH-DEL,Delhi NCR Hub,CloudStep,Footwear,Missing Item,16,3.0,2047.0,43.75,2.88
+WH-BOM,Mumbai Bhiwandi Hub,PeakWalk,Footwear,Payment / Double Charge,17,2.0,2137.0,47.06,2.94
+WH-BOM,Mumbai Bhiwandi Hub,DewDrop,Beauty,Counterfeit / Dispute,10,8.0,1232.0,30.0,2.7
+WH-DEL,Delhi NCR Hub,BlinkBits,Accessories,Payment / Double Charge,20,2.0,2309.0,35.0,3.3
+WH-DEL,Delhi NCR Hub,LuxeTint,Beauty,Return Pickup Failed,35,1.0,4063.0,37.14,3.23
+WH-BOM,Mumbai Bhiwandi Hub,AuraGlow,Beauty,Wallet / Loyalty Query,16,3.0,2222.0,50.0,3.06
+WH-DEL,Delhi NCR Hub,AetherWear,Apparel,Size / Fit Issue,16,1.0,1987.0,43.75,3.0
+WH-DEL,Delhi NCR Hub,TickTheory,Accessories,Wrong Item Delivered,20,4.0,2625.0,35.0,2.75
+WH-CCU,Kolkata Uluberia Hub,DewDrop,Beauty,Late Delivery,11,1.0,1443.0,36.36,3.45
+WH-BLR,Bengaluru Hoskote Hub,DewDrop,Beauty,Return Pickup Failed,18,1.0,2367.0,44.44,2.78
+WH-CCU,Kolkata Uluberia Hub,PeakWalk,Footwear,Wrong Item Delivered,18,7.0,1970.0,33.33,3.06
+WH-BOM,Mumbai Bhiwandi Hub,TickTheory,Accessories,Coupon / Promo Issue,15,0.0,1849.0,40.0,3.53
+WH-CCU,Kolkata Uluberia Hub,VelvetKnot,Apparel,Order Cancellation Issue,10,0.0,851.0,20.0,3.2
+WH-DEL,Delhi NCR Hub,CloudStep,Footwear,Late Delivery,38,1.0,4728.0,47.37,3.0
+WH-CCU,Kolkata Uluberia Hub,AetherWear,Apparel,Missing Item,6,0.0,769.0,33.33,2.83
+WH-BLR,Bengaluru Hoskote Hub,UrbanSutra,Apparel,Damaged / Quality Defect,22,6.0,2527.0,27.27,3.05
+WH-HYD,Hyderabad Shamshabad Hub,SoleCraft,Footwear,Coupon / Promo Issue,9,0.0,882.0,33.33,3.44
+WH-HYD,Hyderabad Shamshabad Hub,StrideLab,Footwear,Return Pickup Failed,18,1.0,1770.0,16.67,3.39
+WH-DEL,Delhi NCR Hub,AuraGlow,Beauty,Counterfeit / Dispute,10,10.0,1120.0,10.0,3.5
+WH-DEL,Delhi NCR Hub,TickTheory,Accessories,Wallet / Loyalty Query,11,1.0,1211.0,36.36,3.09
+WH-HYD,Hyderabad Shamshabad Hub,StrideLab,Footwear,Refund Delay,10,1.0,831.0,30.0,3.3
+WH-HYD,Hyderabad Shamshabad Hub,UrbanSutra,Apparel,Order Cancellation Issue,10,0.0,1096.0,40.0,3.6
+WH-CCU,Kolkata Uluberia Hub,PeakWalk,Footwear,Wallet / Loyalty Query,12,1.0,1585.0,41.67,3.5
+WH-DEL,Delhi NCR Hub,AetherWear,Apparel,Late Delivery,34,3.0,4007.0,41.18,3.18
+WH-BLR,Bengaluru Hoskote Hub,IndigoNest,Apparel,Damaged / Quality Defect,18,5.0,1970.0,22.22,3.22
+WH-BOM,Mumbai Bhiwandi Hub,KoraStudio,Apparel,Late Delivery,30,1.0,3855.0,50.0,3.03
+WH-HYD,Hyderabad Shamshabad Hub,IndigoNest,Apparel,Payment / Double Charge,8,2.0,902.0,37.5,2.88
+WH-DEL,Delhi NCR Hub,KoraStudio,Apparel,Missing Item,7,3.0,974.0,57.14,2.43
+WH-CCU,Kolkata Uluberia Hub,PureBotanica,Beauty,Payment / Double Charge,6,3.0,861.0,66.67,2.67
+WH-HYD,Hyderabad Shamshabad Hub,ThreadLoom,Apparel,Return Pickup Failed,22,1.0,2586.0,45.45,3.05
+WH-BLR,Bengaluru Hoskote Hub,BrassAndCo,Accessories,Missing Item,12,2.0,1668.0,50.0,2.75
+WH-BOM,Mumbai Bhiwandi Hub,DewDrop,Beauty,Order Cancellation Issue,9,2.0,1364.0,55.56,3.56
+WH-BLR,Bengaluru Hoskote Hub,TickTheory,Accessories,Order Cancellation Issue,13,2.0,1430.0,38.46,3.46
+WH-BLR,Bengaluru Hoskote Hub,TickTheory,Accessories,Counterfeit / Dispute,6,5.0,855.0,33.33,3.0
+WH-BLR,Bengaluru Hoskote Hub,VelvetKnot,Apparel,Missing Item,8,1.0,1026.0,25.0,3.25
+WH-CCU,Kolkata Uluberia Hub,DewDrop,Beauty,Missing Item,3,1.0,393.0,0.0,3.0
+WH-DEL,Delhi NCR Hub,AetherWear,Apparel,Missing Item,5,1.0,762.0,20.0,3.2
+WH-CCU,Kolkata Uluberia Hub,VelvetKnot,Apparel,Counterfeit / Dispute,2,1.0,460.0,50.0,2.5

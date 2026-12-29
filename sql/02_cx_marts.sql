@@ -65,6 +65,9 @@ daily_tickets AS (
         AVG(sla_breached) AS sla_breach_rate,
         AVG(repeat_contact_7d) AS repeat_contact_rate,
         AVG(reopened_flag) AS reopen_rate,
+        SUM(csat_score) AS csat_sum, COUNT(csat_score) AS csat_count,
+        SUM(resolution_hrs) AS resolution_sum, COUNT(resolution_hrs) AS resolution_count,
+        SUM(sla_breached) AS breaches, SUM(repeat_contact_7d) AS repeats,
         AVG(csat_score) AS avg_csat,
         AVG(CASE WHEN sentiment_label = 'Negative' THEN 1.0 ELSE 0.0 END) AS negative_sentiment_rate
     FROM vw_tickets_enriched
@@ -82,6 +85,12 @@ SELECT
     ROUND(COALESCE(t.dispute_amount_inr, 0), 0) AS dispute_amount_inr,
     ROUND(COALESCE(t.refund_issued_inr, 0), 0) AS refund_issued_inr,
     ROUND(COALESCE(t.support_cost_inr, 0), 0) AS support_cost_inr,
+    COALESCE(t.csat_sum, 0) AS csat_sum,
+    COALESCE(t.csat_count, 0) AS csat_count,
+    COALESCE(t.resolution_sum, 0) AS resolution_sum,
+    COALESCE(t.resolution_count, 0) AS resolution_count,
+    COALESCE(t.breaches, 0) AS breaches,
+    COALESCE(t.repeats, 0) AS repeats,
     ROUND(t.avg_frt_hrs, 2) AS avg_frt_hrs,
     ROUND(t.avg_resolution_hrs, 2) AS avg_resolution_hrs,
     ROUND(100.0 * t.sla_breach_rate, 2) AS sla_breach_pct,
@@ -172,6 +181,7 @@ SELECT
     city_tier,
     payment_mode,
     COUNT(*) AS tickets,
+    SUM(repeat_contact_7d) AS repeats,
     COUNT(DISTINCT customer_id) AS unique_customers,
     SUM(is_dispute) AS disputes,
     ROUND(100.0 * AVG(is_dispute), 2) AS dispute_rate_pct,
@@ -277,3 +287,16 @@ SELECT
 FROM combined c
 JOIN action_tracker a ON c.action_id = a.action_id
 ORDER BY a.action_id;
+
+-- Orders with at least one ticket within seven days of placement.
+-- Keep only orders with a complete observation window.
+CREATE OR REPLACE VIEW vw_order_contact_7d AS
+WITH eligible AS (
+    SELECT order_id, order_date, warehouse_id FROM fact_orders
+    WHERE order_date <= (SELECT MAX(full_date) FROM dim_date) - INTERVAL 7 DAY
+)
+SELECT e.order_date, e.warehouse_id, COUNT(DISTINCT e.order_id) AS eligible_orders,
+       COUNT(DISTINCT t.order_id) AS contacted_orders
+FROM eligible e LEFT JOIN fact_tickets t ON e.order_id = t.order_id
+    AND t.ticket_date BETWEEN e.order_date AND e.order_date + INTERVAL 7 DAY
+GROUP BY e.order_date, e.warehouse_id;
