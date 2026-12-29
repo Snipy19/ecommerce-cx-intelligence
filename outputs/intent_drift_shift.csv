@@ -1,0 +1,13 @@
+pred_intent,reference_pct,current_pct,delta_pp
+Counterfeit / Dispute,2.98,3.2,0.22
+Coupon / Promo Issue,5.46,5.32,-0.14
+Damaged / Quality Defect,8.75,7.59,-1.16
+Late Delivery,15.54,23.8,8.26
+Missing Item,4.47,4.15,-0.32
+Order Cancellation Issue,5.81,5.69,-0.12
+Payment / Double Charge,9.38,4.5,-4.88
+Refund Delay,18.17,10.67,-7.5
+Return Pickup Failed,7.57,12.92,5.35
+Size / Fit Issue,11.58,12.08,0.5
+Wallet / Loyalty Query,4.91,4.63,-0.28
+Wrong Item Delivered,5.38,5.47,0.09

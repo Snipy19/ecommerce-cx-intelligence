@@ -1,0 +1,48 @@
+{
+  "reference_window": "2026-09-26 to 2026-10-20",
+  "current_window": "2026-10-21 to 2026-11-27",
+  "reference_rows": 2548,
+  "current_rows": 5379,
+  "mean_conf_ref": 0.9473,
+  "mean_conf_cur": 0.9513,
+  "oov_token_rate": 0.0,
+  "overall_status": "Moderate Drift",
+  "checks": [
+    {
+      "feature": "pred_intent",
+      "type": "categorical",
+      "psi": 0.1417,
+      "status": "Moderate Drift"
+    },
+    {
+      "feature": "channel",
+      "type": "categorical",
+      "psi": 0.0023,
+      "status": "Stable"
+    },
+    {
+      "feature": "city_tier",
+      "type": "categorical",
+      "psi": 0.0175,
+      "status": "Stable"
+    },
+    {
+      "feature": "payment_mode",
+      "type": "categorical",
+      "psi": 0.0064,
+      "status": "Stable"
+    },
+    {
+      "feature": "warehouse_id",
+      "type": "categorical",
+      "psi": 0.0036,
+      "status": "Stable"
+    },
+    {
+      "feature": "pred_confidence",
+      "type": "numeric",
+      "psi": 0.0014,
+      "status": "Stable"
+    }
+  ]
+}
