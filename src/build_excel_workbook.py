@@ -141,9 +141,9 @@ def build_workbook() -> str:
     ws_cost.cell(total_row, 3, f"=SUM(C5:C{end_cost_row})").number_format = "#,##0"
     ws_cost.cell(total_row, 4, f"=SUM(D5:D{end_cost_row})").number_format = "₹#,##0"
     ws_cost.cell(total_row, 5, f"=SUM(E5:E{end_cost_row})").number_format = "₹#,##0"
-    ws_cost.cell(total_row, 6, f"=AVERAGE(F5:F{end_cost_row})").number_format = "0.0"
-    ws_cost.cell(total_row, 7, f"=AVERAGE(G5:G{end_cost_row})").number_format = "0.0"
-    ws_cost.cell(total_row, 8, f"=AVERAGE(H5:H{end_cost_row})").number_format = "0.00"
+    ws_cost.cell(total_row, 6, f"=IFERROR(SUMPRODUCT(B5:B{end_cost_row},F5:F{end_cost_row})/SUM(B5:B{end_cost_row}),0)").number_format = "0.0"
+    ws_cost.cell(total_row, 7, f"=IFERROR(SUMPRODUCT(B5:B{end_cost_row},G5:G{end_cost_row})/SUM(B5:B{end_cost_row}),0)").number_format = "0.0"
+    ws_cost.cell(total_row, 8, f"=IFERROR(SUMPRODUCT(B5:B{end_cost_row},H5:H{end_cost_row})/SUM(B5:B{end_cost_row}),0)").number_format = "0.00"
     ws_cost.cell(total_row, 9, f"=SUM(I5:I{end_cost_row})").number_format = "0.0%"
     for c in range(1, 10):
         cell = ws_cost.cell(total_row, c)
