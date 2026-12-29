@@ -1,9 +1,7 @@
 """Executive 5-Page Voice-of-Customer & Support Triage Intelligence Dashboard.
 
-Design principles:
-- Crisp light executive palette (high contrast across all OS themes)
-- Zero emojis, zero deprecation warnings (Streamlit 1.69 `width='stretch'`)
-- Hiring-manager / VP of CX visual hierarchy, consistent typography & Plotly styling
+High-contrast corporate design (Obsidian Slate sidebar + Alabaster workspace +
+Royal Indigo / Deep Teal accents). Zero emojis, zero deprecation warnings.
 """
 from __future__ import annotations
 
@@ -21,224 +19,373 @@ SRC_DIR = BASE_DIR / "src"
 if str(SRC_DIR) not in sys.path:
     sys.path.insert(0, str(SRC_DIR))
 
-from config import EVIDENCE_DIR, OUTPUTS_DIR, PROCESSED_DIR, RAW_DIR
+from config import EVIDENCE_DIR, OUTPUTS_DIR, PROCESSED_DIR
 from rag_copilot import GroundedRAGCopilot
 
-# --- Design Tokens ---
-NAVY = "#0F172A"
+# --- Enterprise Palette (Stripe / Linear / Executive BI) ---
+OBSIDIAN = "#0B1220"
+OBSIDIAN_CARD = "#131C2E"
+OBSIDIAN_BORDER = "#223047"
+INK = "#0F172A"
 SLATE = "#475569"
 MUTED = "#64748B"
 BORDER = "#E2E8F0"
-SURFACE = "#F8FAFC"
+CANVAS = "#F6F8FB"
+INDIGO = "#3730A3"
+COBALT = "#2563EB"
 TEAL = "#0F766E"
-TEAL_LIGHT = "#CCFBF1"
-BLUE = "#1D4ED8"
-CRIMSON = "#B91C1C"
-CRIMSON_BG = "#FEE2E2"
+CRIMSON = "#9F1239"
+CRIMSON_BG = "#FFE4E6"
 AMBER = "#B45309"
 AMBER_BG = "#FEF3C7"
-GREEN = "#15803D"
-GREEN_BG = "#DCFCE7"
+EMERALD = "#047857"
+EMERALD_BG = "#D1FAE5"
 
-PALETTE_MULTI = [TEAL, NAVY, BLUE, "#475569", "#0284C7", "#6366F1"]
+SERIES_COLORS = [INDIGO, TEAL, COBALT, "#64748B", "#0284C7", "#4F46E5"]
+
+NAV_ITEMS = [
+    ("exec", "01  Executive Overview", "Overview"),
+    ("copilot", "02  AI Triage & Copilot", "NLP + RAG"),
+    ("spikes", "03  Incident Spikes & RCA", "Detection"),
+    ("sla", "04  SLA, Disputes & Comms", "Operations"),
+    ("ml", "05  Model, Drift & DiD Impact", "Governance"),
+]
 
 st.set_page_config(
-    page_title="VoC & Support Triage Intelligence",
+    page_title="CX Intelligence | VoC & Support Triage",
     layout="wide",
     initial_sidebar_state="expanded",
 )
 
-# Force crisp, readable light executive styling independent of browser/OS theme
+if "active_page" not in st.session_state:
+    st.session_state["active_page"] = "exec"
+
 st.markdown(
     f"""
     <style>
-        /* App background & primary typography */
+        /* Main Workspace Canvas */
         .stApp, [data-testid="stAppViewContainer"], [data-testid="stMain"] {{
-            background-color: #FFFFFF;
-            color: {NAVY};
+            background-color: {CANVAS};
+            color: {INK};
+            font-family: "Inter", "Segoe UI", -apple-system, BlinkMacSystemFont, sans-serif;
         }}
         [data-testid="stHeader"] {{
             background-color: #FFFFFF;
             border-bottom: 1px solid {BORDER};
         }}
-        section[data-testid="stSidebar"] {{
-            background-color: {SURFACE};
-            border-right: 1px solid {BORDER};
-        }}
-        section[data-testid="stSidebar"] * {{
-            color: {NAVY};
-        }}
         .block-container {{
-            padding-top: 1.5rem;
+            padding-top: 1.4rem;
             padding-bottom: 2.5rem;
-            max-width: 1400px;
+            max-width: 1440px;
         }}
         h1, h2, h3, h4, p, li, label, span {{
-            color: {NAVY};
+            color: {INK};
         }}
-        /* Executive top page header */
-        .exec-header {{
-            border-left: 4px solid {TEAL};
-            background: {SURFACE};
-            border-top: 1px solid {BORDER};
-            border-right: 1px solid {BORDER};
-            border-bottom: 1px solid {BORDER};
-            border-radius: 6px;
-            padding: 16px 22px;
-            margin-bottom: 1.25rem;
+
+        /* Deep Obsidian Enterprise Sidebar */
+        section[data-testid="stSidebar"] {{
+            background-color: {OBSIDIAN};
+            border-right: 1px solid {OBSIDIAN_BORDER};
+            min-width: 280px !important;
+            max-width: 280px !important;
         }}
-        .exec-eyebrow {{
-            font-size: 0.72rem;
+        section[data-testid="stSidebar"] > div:first-child {{
+            background-color: {OBSIDIAN};
+            padding-top: 1.25rem;
+            padding-left: 0.9rem;
+            padding-right: 0.9rem;
+        }}
+        section[data-testid="stSidebar"] p,
+        section[data-testid="stSidebar"] span,
+        section[data-testid="stSidebar"] label {{
+            color: #E2E8F0 !important;
+        }}
+        .sb-brand-row {{
+            display: flex;
+            align-items: center;
+            gap: 11px;
+            padding: 4px 6px 14px 6px;
+            border-bottom: 1px solid {OBSIDIAN_BORDER};
+            margin-bottom: 16px;
+        }}
+        .sb-logo {{
+            width: 34px;
+            height: 34px;
+            border-radius: 7px;
+            background: linear-gradient(135deg, {COBALT}, {INDIGO});
+            color: #FFFFFF;
+            font-weight: 800;
+            font-size: 0.82rem;
+            letter-spacing: 0.04em;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            box-shadow: 0 2px 6px rgba(37, 99, 235, 0.35);
+        }}
+        .sb-brand-name {{
+            font-size: 0.96rem;
             font-weight: 700;
-            letter-spacing: 0.08em;
-            text-transform: uppercase;
-            color: {TEAL};
-            margin: 0 0 4px 0;
-        }}
-        .exec-title {{
-            font-size: 1.65rem;
-            font-weight: 700;
-            color: {NAVY};
-            margin: 0 0 4px 0;
+            color: #F8FAFC;
             line-height: 1.2;
         }}
+        .sb-brand-sub {{
+            font-size: 0.72rem;
+            color: #94A3B8;
+            letter-spacing: 0.02em;
+            margin-top: 1px;
+        }}
+        .sb-section-lbl {{
+            font-size: 0.66rem;
+            font-weight: 700;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            color: #64748B;
+            padding: 0 8px;
+            margin: 8px 0 8px 0;
+        }}
+        /* Sidebar navigation buttons */
+        section[data-testid="stSidebar"] .stButton > button {{
+            width: 100%;
+            text-align: left !important;
+            justify-content: flex-start !important;
+            border-radius: 6px !important;
+            padding: 9px 12px !important;
+            margin-bottom: 4px !important;
+            font-size: 0.84rem !important;
+            font-weight: 500 !important;
+            border: 1px solid transparent !important;
+            background-color: transparent !important;
+            color: #CBD5E1 !important;
+            box-shadow: none !important;
+            transition: all 0.15s ease;
+        }}
+        section[data-testid="stSidebar"] .stButton > button p {{
+            color: #CBD5E1 !important;
+            font-size: 0.84rem !important;
+            font-weight: 500 !important;
+        }}
+        section[data-testid="stSidebar"] .stButton > button:hover {{
+            background-color: {OBSIDIAN_CARD} !important;
+            border-color: {OBSIDIAN_BORDER} !important;
+            color: #FFFFFF !important;
+        }}
+        section[data-testid="stSidebar"] .stButton > button:hover p {{
+            color: #FFFFFF !important;
+        }}
+        section[data-testid="stSidebar"] .stButton > button[kind="primary"] {{
+            background-color: rgba(37, 99, 235, 0.18) !important;
+            border: 1px solid rgba(96, 165, 250, 0.35) !important;
+            border-left: 3px solid #3B82F6 !important;
+            color: #FFFFFF !important;
+            font-weight: 600 !important;
+        }}
+        section[data-testid="stSidebar"] .stButton > button[kind="primary"] p {{
+            color: #FFFFFF !important;
+            font-weight: 600 !important;
+        }}
+        /* Compact dark glass telemetry card */
+        .sb-panel {{
+            background: {OBSIDIAN_CARD};
+            border: 1px solid {OBSIDIAN_BORDER};
+            border-radius: 8px;
+            padding: 13px 14px;
+            margin-top: 14px;
+        }}
+        .sb-panel-title {{
+            font-size: 0.68rem;
+            font-weight: 700;
+            letter-spacing: 0.09em;
+            text-transform: uppercase;
+            color: #94A3B8;
+            margin-bottom: 10px;
+        }}
+        .sb-grid {{
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+            margin-bottom: 11px;
+        }}
+        .sb-stat-val {{
+            font-size: 1.02rem;
+            font-weight: 700;
+            color: #F8FAFC;
+            line-height: 1.2;
+        }}
+        .sb-stat-lbl {{
+            font-size: 0.67rem;
+            color: #94A3B8;
+            margin-top: 2px;
+        }}
+        .sb-status {{
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 4px 9px;
+            border-radius: 4px;
+            font-size: 0.7rem;
+            font-weight: 700;
+            letter-spacing: 0.04em;
+            text-transform: uppercase;
+        }}
+        .sb-status-ok {{ background: rgba(16, 185, 129, 0.16); color: #6EE7B7; border: 1px solid rgba(16, 185, 129, 0.35); }}
+        .sb-status-warn {{ background: rgba(245, 158, 11, 0.16); color: #FCD34D; border: 1px solid rgba(245, 158, 11, 0.35); }}
+        .sb-status-crit {{ background: rgba(244, 63, 94, 0.16); color: #FDA4AF; border: 1px solid rgba(244, 63, 94, 0.35); }}
+        .sb-note {{
+            font-size: 0.74rem;
+            color: #94A3B8;
+            line-height: 1.48;
+            margin-top: 12px;
+            padding: 10px 12px;
+            border-top: 1px solid {OBSIDIAN_BORDER};
+        }}
+        .sb-note strong {{ color: #CBD5E1; }}
+        .sb-note code {{
+            background: #1E293B;
+            color: #93C5FD;
+            padding: 1px 5px;
+            border-radius: 3px;
+            font-size: 0.71rem;
+        }}
+
+        /* Main Page Executive Header */
+        .exec-header {{
+            background: #FFFFFF;
+            border: 1px solid {BORDER};
+            border-left: 4px solid {INDIGO};
+            border-radius: 8px;
+            padding: 18px 22px;
+            margin-bottom: 1.25rem;
+            box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+        }}
+        .exec-eyebrow {{
+            font-size: 0.7rem;
+            font-weight: 700;
+            letter-spacing: 0.09em;
+            text-transform: uppercase;
+            color: {INDIGO};
+            margin-bottom: 4px;
+        }}
+        .exec-title {{
+            font-size: 1.55rem;
+            font-weight: 700;
+            color: {INK};
+            letter-spacing: -0.02em;
+            margin: 0 0 4px 0;
+        }}
         .exec-subtitle {{
-            font-size: 0.92rem;
+            font-size: 0.9rem;
             color: {SLATE};
             margin: 0;
         }}
-        /* Crisp high-contrast KPI cards */
+
+        /* Elevated KPI Cards */
         .kpi-card {{
             background: #FFFFFF;
             border: 1px solid {BORDER};
-            border-top: 3px solid {NAVY};
-            border-radius: 6px;
+            border-top: 3px solid {INDIGO};
+            border-radius: 8px;
             padding: 14px 16px;
             height: 100%;
+            box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
         }}
         .kpi-card.teal {{ border-top-color: {TEAL}; }}
         .kpi-card.crimson {{ border-top-color: {CRIMSON}; }}
-        .kpi-card.blue {{ border-top-color: {BLUE}; }}
+        .kpi-card.cobalt {{ border-top-color: {COBALT}; }}
         .kpi-card.amber {{ border-top-color: {AMBER}; }}
+        .kpi-card.slate {{ border-top-color: {INK}; }}
         .kpi-label {{
-            font-size: 0.72rem;
+            font-size: 0.7rem;
             font-weight: 700;
             text-transform: uppercase;
-            letter-spacing: 0.05em;
+            letter-spacing: 0.06em;
             color: {MUTED};
-            margin-bottom: 6px;
+            margin-bottom: 7px;
         }}
         .kpi-value {{
-            font-size: 1.55rem;
+            font-size: 1.5rem;
             font-weight: 700;
-            color: {NAVY};
+            color: {INK};
+            letter-spacing: -0.02em;
             line-height: 1.15;
         }}
         .kpi-sub {{
-            font-size: 0.78rem;
+            font-size: 0.76rem;
             color: {SLATE};
-            margin-top: 5px;
+            margin-top: 6px;
         }}
-        /* Native st.metric safety override */
-        div[data-testid="stMetric"] {{
-            background-color: #FFFFFF;
-            border: 1px solid {BORDER};
-            border-top: 3px solid {TEAL};
-            border-radius: 6px;
-            padding: 12px 14px;
+
+        /* Section headers */
+        .section-heading {{
+            font-size: 0.98rem;
+            font-weight: 700;
+            color: {INK};
+            border-bottom: 1px solid {BORDER};
+            padding-bottom: 7px;
+            margin: 20px 0 12px 0;
+            letter-spacing: -0.01em;
         }}
-        div[data-testid="stMetricLabel"], div[data-testid="stMetricLabel"] p {{
-            color: {MUTED} !important;
-            font-size: 0.76rem !important;
-            font-weight: 600 !important;
-            text-transform: uppercase;
-            letter-spacing: 0.04em;
-        }}
-        div[data-testid="stMetricValue"] {{
-            color: {NAVY} !important;
-            font-weight: 700 !important;
-        }}
-        div[data-testid="stMetricDelta"] {{
-            color: {SLATE} !important;
-        }}
+
         /* Status pills */
         .pill {{
             display: inline-block;
-            padding: 2px 10px;
+            padding: 2px 9px;
             border-radius: 4px;
-            font-size: 0.74rem;
+            font-size: 0.71rem;
             font-weight: 700;
             letter-spacing: 0.04em;
             text-transform: uppercase;
         }}
-        .pill-ok {{ background: {GREEN_BG}; color: {GREEN}; }}
+        .pill-ok {{ background: {EMERALD_BG}; color: {EMERALD}; }}
         .pill-warn {{ background: {AMBER_BG}; color: {AMBER}; }}
         .pill-crit {{ background: {CRIMSON_BG}; color: {CRIMSON}; }}
-        .pill-info {{ background: {TEAL_LIGHT}; color: {TEAL}; }}
-        /* Draft reply box */
+        .pill-info {{ background: #E0E7FF; color: {INDIGO}; }}
+
         .reply-box {{
-            background: {SURFACE};
+            background: #FFFFFF;
             border: 1px solid {BORDER};
             border-left: 4px solid {TEAL};
-            border-radius: 6px;
+            border-radius: 8px;
             padding: 16px 18px;
-            color: {NAVY};
-            font-size: 0.94rem;
-            line-height: 1.55;
+            color: {INK};
+            font-size: 0.93rem;
+            line-height: 1.6;
             margin-bottom: 12px;
-        }}
-        .section-heading {{
-            font-size: 1.05rem;
-            font-weight: 700;
-            color: {NAVY};
-            border-bottom: 1px solid {BORDER};
-            padding-bottom: 6px;
-            margin: 18px 0 10px 0;
+            box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
         }}
         .meta-card {{
-            background: {SURFACE};
+            background: #FFFFFF;
             border: 1px solid {BORDER};
-            border-radius: 6px;
-            padding: 12px 14px;
-            margin-top: 10px;
-            font-size: 0.82rem;
+            border-radius: 8px;
+            padding: 13px 15px;
+            margin-top: 8px;
+            font-size: 0.83rem;
             color: {SLATE};
-            line-height: 1.5;
+            line-height: 1.55;
+            box-shadow: 0 1px 2px rgba(15, 23, 42, 0.03);
         }}
-        .meta-card strong {{
-            color: {NAVY};
-        }}
-        .sidebar-brand {{
-            font-size: 1.08rem;
-            font-weight: 700;
-            color: {NAVY};
-            letter-spacing: -0.01em;
-            margin-bottom: 2px;
-        }}
-        .sidebar-sub {{
-            font-size: 0.78rem;
-            color: {MUTED};
-            margin-bottom: 14px;
-        }}
-        /* Primary button high-contrast styling */
-        .stButton > button[kind="primary"] {{
-            background-color: {TEAL} !important;
+        .meta-card strong {{ color: {INK}; }}
+
+        /* Main area primary buttons & inputs */
+        [data-testid="stMain"] .stButton > button[kind="primary"] {{
+            background-color: {INDIGO} !important;
             color: #FFFFFF !important;
-            border: 1px solid {TEAL} !important;
+            border: 1px solid {INDIGO} !important;
             border-radius: 6px !important;
             font-weight: 600 !important;
         }}
-        .stButton > button[kind="primary"] p {{
+        [data-testid="stMain"] .stButton > button[kind="primary"] p {{
             color: #FFFFFF !important;
         }}
-        .stButton > button[kind="primary"]:hover {{
-            background-color: {NAVY} !important;
-            border-color: {NAVY} !important;
+        [data-testid="stMain"] .stButton > button[kind="primary"]:hover {{
+            background-color: {INK} !important;
+            border-color: {INK} !important;
         }}
-        /* Text inputs & selectboxes contrast */
-        textarea, input, div[data-baseweb="select"] > div {{
+        [data-testid="stMain"] textarea,
+        [data-testid="stMain"] input,
+        [data-testid="stMain"] div[data-baseweb="select"] > div {{
             background-color: #FFFFFF !important;
-            color: {NAVY} !important;
+            color: {INK} !important;
             border-color: #CBD5E1 !important;
         }}
     </style>
@@ -260,7 +407,7 @@ def render_header(eyebrow: str, title: str, subtitle: str) -> None:
     )
 
 
-def render_kpi(col, label: str, value: str, sub: str = "", accent: str = "teal") -> None:
+def render_kpi(col, label: str, value: str, sub: str = "", accent: str = "indigo") -> None:
     col.markdown(
         f"""
         <div class="kpi-card {accent}">
@@ -273,18 +420,18 @@ def render_kpi(col, label: str, value: str, sub: str = "", accent: str = "teal")
     )
 
 
-def apply_chart_theme(fig: go.Figure, height: int = 360, bottom: int = 45, top: int = 28) -> go.Figure:
+def apply_chart_theme(fig: go.Figure, height: int = 360, bottom: int = 48, top: int = 32) -> go.Figure:
     fig.update_layout(
         template="plotly_white",
         height=height,
         paper_bgcolor="#FFFFFF",
         plot_bgcolor="#FFFFFF",
-        font=dict(family="Inter, Segoe UI, sans-serif", color=NAVY, size=12),
+        font=dict(family="Inter, Segoe UI, sans-serif", color=INK, size=12),
         margin=dict(l=20, r=20, t=top, b=bottom),
         xaxis=dict(gridcolor="#F1F5F9", linecolor=BORDER, tickfont=dict(color=SLATE)),
         yaxis=dict(gridcolor="#E2E8F0", linecolor=BORDER, tickfont=dict(color=SLATE)),
         legend=dict(orientation="h", yanchor="bottom", y=1.02, xanchor="left", x=0, font=dict(color=SLATE)),
-        hoverlabel=dict(bgcolor=NAVY, font_color="#FFFFFF", font_size=12),
+        hoverlabel=dict(bgcolor=OBSIDIAN, font_color="#FFFFFF", font_size=12),
     )
     return fig
 
@@ -336,51 +483,74 @@ def load_copilot() -> GroundedRAGCopilot:
 
 data = load_data()
 
-# --- Sidebar ---
-st.sidebar.markdown('<div class="sidebar-brand">CX Intelligence Platform</div>', unsafe_allow_html=True)
-st.sidebar.markdown('<div class="sidebar-sub">Voice-of-Customer, Dispute &amp; Support Triage</div>', unsafe_allow_html=True)
+# --- Custom Obsidian Executive Sidebar ---
+with st.sidebar:
+    st.markdown(
+        """
+        <div class="sb-brand-row">
+            <div class="sb-logo">CX</div>
+            <div>
+                <div class="sb-brand-name">VoC Intelligence</div>
+                <div class="sb-brand-sub">Enterprise Support &amp; Dispute Suite</div>
+            </div>
+        </div>
+        <div class="sb-section-lbl">Workspace</div>
+        """,
+        unsafe_allow_html=True,
+    )
 
-page = st.sidebar.radio(
-    "Navigation",
-    [
-        "1. Executive Overview",
-        "2. AI Triage & Policy Copilot",
-        "3. Incident Spikes & RCA",
-        "4. SLA, Disputes & Comms",
-        "5. Model Quality, Drift & Impact",
-    ],
-    label_visibility="collapsed",
-)
+    for key, label, _sub in NAV_ITEMS:
+        is_active = st.session_state["active_page"] == key
+        if st.button(label, key=f"nav_{key}", type="primary" if is_active else "secondary", width="stretch"):
+            st.session_state["active_page"] = key
+            st.rerun()
 
-drift_status = data["drift_rep"]["overall_status"]
-drift_pill = "pill-ok" if drift_status == "Stable" else ("pill-warn" if drift_status == "Moderate Drift" else "pill-crit")
+    drift_status = data["drift_rep"]["overall_status"]
+    sb_drift_cls = "sb-status-ok" if drift_status == "Stable" else ("sb-status-warn" if drift_status == "Moderate Drift" else "sb-status-crit")
+    drift_pill = "pill-ok" if drift_status == "Stable" else ("pill-warn" if drift_status == "Moderate Drift" else "pill-crit")
 
-st.sidebar.markdown(
-    f"""
-    <div class="meta-card">
-        <strong>System Snapshot</strong><br/>
-        Intent Macro-F1: <strong>{data['nlp_eval']['intent_test_metrics']['macro_f1']*100:.1f}%</strong><br/>
-        Incident Recall: <strong>{data['spike_eval']['incident_recall']*100:.0f}%</strong> ({data['spike_eval']['incidents_detected']}/{data['spike_eval']['incidents_total']})<br/>
-        Detection Advantage: <strong>{data['spike_eval']['avg_days_earlier_than_monthly_review']} days faster</strong><br/>
-        Data Quality: <strong>10 / 10 PASS</strong><br/><br/>
-        <span class="pill {drift_pill}">Drift: {drift_status}</span>
-    </div>
-    <div class="meta-card">
-        <strong>Transparency Note</strong><br/>
-        Metrics are generated from a deterministic 180-day synthetic e-commerce dataset (<code>seed=42</code>) with 4 injected operational incidents.
-    </div>
-    """,
-    unsafe_allow_html=True,
-)
+    st.markdown(
+        f"""
+        <div class="sb-panel">
+            <div class="sb-panel-title">System Telemetry</div>
+            <div class="sb-grid">
+                <div>
+                    <div class="sb-stat-val">{data['nlp_eval']['intent_test_metrics']['macro_f1']*100:.1f}%</div>
+                    <div class="sb-stat-lbl">Intent Macro-F1</div>
+                </div>
+                <div>
+                    <div class="sb-stat-val">{data['spike_eval']['incidents_detected']}/{data['spike_eval']['incidents_total']}</div>
+                    <div class="sb-stat-lbl">Incidents Caught</div>
+                </div>
+                <div>
+                    <div class="sb-stat-val">{data['spike_eval']['avg_days_earlier_than_monthly_review']:.0f} days</div>
+                    <div class="sb-stat-lbl">Lead Time Saved</div>
+                </div>
+                <div>
+                    <div class="sb-stat-val">10 / 10</div>
+                    <div class="sb-stat-lbl">SQL DQ Checks</div>
+                </div>
+            </div>
+            <span class="sb-status {sb_drift_cls}">Model Status: {drift_status}</span>
+        </div>
+        <div class="sb-note">
+            <strong>Data Disclosure</strong><br/>
+            Deterministic 180-day synthetic e-commerce dataset (<code>seed=42</code>) with 4 injected operational incidents for reproducible evaluation.
+        </div>
+        """,
+        unsafe_allow_html=True,
+    )
+
+page = st.session_state["active_page"]
 
 # ---------------------------------------------------------------------------
 # PAGE 1: Executive Overview
 # ---------------------------------------------------------------------------
-if page == "1. Executive Overview":
+if page == "exec":
     render_header(
         "Executive Summary",
         "Voice-of-Customer & Post-Purchase CX Pulse",
-        "Daily operational visibility across support contact volume, dispute exposure, SLA compliance, and customer satisfaction.",
+        "Unified operational telemetry across support volume, formal dispute exposure, SLA compliance, and customer satisfaction.",
     )
 
     pulse = data["pulse"]
@@ -391,15 +561,15 @@ if page == "1. Executive Overview":
     tot_t = int(pf["tickets_count"].sum())
     tot_o = int(pf["orders_count"].sum())
     k1, k2, k3, k4, k5 = st.columns(5)
-    render_kpi(k1, "Support Tickets", f"{tot_t:,}", f"{100*tot_t/max(tot_o,1):.1f}% contact rate on {tot_o:,} orders", "teal")
+    render_kpi(k1, "Support Tickets", f"{tot_t:,}", f"{100*tot_t/max(tot_o,1):.1f}% contact rate on {tot_o:,} orders", "indigo")
     render_kpi(k2, "Formal Disputes", f"{int(pf['disputes_count'].sum()):,}", f"INR {pf['dispute_amount_inr'].sum()/1e5:.1f}L order exposure", "crimson")
-    render_kpi(k3, "Est. Support Cost", f"INR {pf['support_cost_inr'].sum()/1e5:.1f}L", "Handling + SLA + repeat penalties", "navy")
+    render_kpi(k3, "Est. Support Cost", f"INR {pf['support_cost_inr'].sum()/1e5:.1f}L", "Handling + SLA + repeat penalties", "slate")
     render_kpi(k4, "Avg SLA Breach Rate", f"{pf['sla_breach_pct'].mean():.1f}%", f"Avg resolution: {pf['avg_resolution_hrs'].mean():.1f} hrs", "amber")
-    render_kpi(k5, "Average CSAT", f"{pf['avg_csat'].mean():.2f} / 5.0", f"{pf['repeat_contact_pct'].mean():.1f}% 7-day repeat contacts", "blue")
+    render_kpi(k5, "Average CSAT", f"{pf['avg_csat'].mean():.2f} / 5.0", f"{pf['repeat_contact_pct'].mean():.1f}% 7-day repeat contacts", "teal")
 
     st.markdown('<div class="section-heading">Daily Ticket Volume vs 28-Day Rolling Baseline</div>', unsafe_allow_html=True)
     fig_trend = go.Figure()
-    fig_trend.add_trace(go.Scatter(x=pf["dt"], y=pf["tickets_count"], name="Daily Tickets", line=dict(color=TEAL, width=2.2)))
+    fig_trend.add_trace(go.Scatter(x=pf["dt"], y=pf["tickets_count"], name="Daily Tickets", line=dict(color=INDIGO, width=2.2), fill="tozeroy", fillcolor="rgba(55, 48, 163, 0.06)"))
     fig_trend.add_trace(go.Scatter(x=pf["dt"], y=pf["rolling_28d_tickets_avg"], name="28-Day Rolling Baseline", line=dict(color=MUTED, width=1.8, dash="dash")))
     apply_chart_theme(fig_trend, height=340)
     fig_trend.update_layout(hovermode="x unified", yaxis_title="Tickets")
@@ -410,7 +580,7 @@ if page == "1. Executive Overview":
         st.markdown('<div class="section-heading">Intent Pareto: Ticket Volume &amp; Cumulative Share</div>', unsafe_allow_html=True)
         par = data["pareto"]
         fig_par = go.Figure()
-        fig_par.add_trace(go.Bar(x=par["intent_category"], y=par["tickets"], name="Tickets", marker_color=NAVY))
+        fig_par.add_trace(go.Bar(x=par["intent_category"], y=par["tickets"], name="Tickets", marker_color=INK))
         fig_par.add_trace(go.Scatter(x=par["intent_category"], y=par["cumulative_share_pct"], name="Cumulative Share %", yaxis="y2", line=dict(color=CRIMSON, width=2.2), marker=dict(size=6)))
         apply_chart_theme(fig_par, height=390, bottom=95)
         fig_par.update_layout(
@@ -424,7 +594,7 @@ if page == "1. Executive Overview":
         st.markdown('<div class="section-heading">SLA Breach Rate &amp; CSAT Trend</div>', unsafe_allow_html=True)
         fig_sla = go.Figure()
         fig_sla.add_trace(go.Scatter(x=pf["dt"], y=pf["sla_breach_pct"], name="SLA Breach %", line=dict(color=CRIMSON, width=2)))
-        fig_sla.add_trace(go.Scatter(x=pf["dt"], y=pf["avg_csat"], name="Avg CSAT (1-5)", yaxis="y2", line=dict(color=BLUE, width=2)))
+        fig_sla.add_trace(go.Scatter(x=pf["dt"], y=pf["avg_csat"], name="Avg CSAT (1-5)", yaxis="y2", line=dict(color=TEAL, width=2)))
         apply_chart_theme(fig_sla, height=390, bottom=55)
         fig_sla.update_layout(
             yaxis=dict(title="SLA Breach %"),
@@ -434,9 +604,9 @@ if page == "1. Executive Overview":
         st.plotly_chart(fig_sla, width="stretch")
 
 # ---------------------------------------------------------------------------
-# PAGE 2: AI Triage & Grounded Policy Copilot
+# PAGE 2: AI Triage & Policy Copilot
 # ---------------------------------------------------------------------------
-elif page == "2. AI Triage & Policy Copilot":
+elif page == "copilot":
     render_header(
         "Applied NLP & Grounded RAG",
         "Automated Ticket Triage & Policy Copilot",
@@ -467,8 +637,8 @@ elif page == "2. AI Triage & Policy Copilot":
         res = copilot.triage_and_draft(msg_in, order_id=oid_in or None, product_name=prod_in or None, order_value_inr=val_in)
 
         m1, m2, m3, m4 = st.columns(4)
-        render_kpi(m1, "Predicted Intent", res.predicted_intent, f"Confidence: {res.intent_confidence*100:.1f}%", "teal")
-        render_kpi(m2, "Sentiment", res.predicted_sentiment, "Text polarity model", "blue" if res.predicted_sentiment == "Positive" else ("amber" if res.predicted_sentiment == "Neutral" else "crimson"))
+        render_kpi(m1, "Predicted Intent", res.predicted_intent, f"Confidence: {res.intent_confidence*100:.1f}%", "indigo")
+        render_kpi(m2, "Sentiment", res.predicted_sentiment, "Text polarity model", "teal" if res.predicted_sentiment == "Positive" else ("amber" if res.predicted_sentiment == "Neutral" else "crimson"))
         render_kpi(m3, "Urgency Level", res.predicted_urgency, "Policy-adjusted priority", "crimson" if res.predicted_urgency == "Critical" else "amber")
         render_kpi(m4, "Escalation Required", "YES" if res.escalation_required else "NO", res.escalation_queue, "crimson" if res.escalation_required else "teal")
 
@@ -492,7 +662,7 @@ elif page == "2. AI Triage & Policy Copilot":
             st.markdown('<div class="section-heading">Verified Policy Citations &amp; SOP Checklist</div>', unsafe_allow_html=True)
             cit_html = "".join(
                 f"<div style='margin-bottom:8px;'><span class='pill pill-info'>{c['policy_id']}</span> "
-                f"<strong style='color:{NAVY};'>{c['title']}</strong><br/>"
+                f"<strong style='color:{INK};'>{c['title']}</strong><br/>"
                 f"<span style='color:{MUTED};font-size:0.78rem;'>Retrieval similarity score: {c['relevance_score']:.2f}</span></div>"
                 for c in res.policy_citations
             )
@@ -505,7 +675,7 @@ elif page == "2. AI Triage & Policy Copilot":
 # ---------------------------------------------------------------------------
 # PAGE 3: Incident Spikes & RCA
 # ---------------------------------------------------------------------------
-elif page == "3. Incident Spikes & RCA":
+elif page == "spikes":
     render_header(
         "Anomaly Detection & Root Cause",
         "Emerging Issue Spikes & Cross-Dimension RCA",
@@ -515,7 +685,7 @@ elif page == "3. Incident Spikes & RCA":
     se = data["spike_eval"]
     k1, k2, k3, k4 = st.columns(4)
     render_kpi(k1, "Incidents Detected", f"{se['incidents_detected']} / {se['incidents_total']}", f"{se['incident_recall']*100:.0f}% ground-truth recall", "teal")
-    render_kpi(k2, "Detection Lead Time", f"{se['avg_days_earlier_than_monthly_review']} days faster", f"Avg lag: {se['avg_detection_lag_days']} days vs monthly review", "blue")
+    render_kpi(k2, "Detection Lead Time", f"{se['avg_days_earlier_than_monthly_review']:.0f} days faster", f"Avg lag: {se['avg_detection_lag_days']} days vs monthly review", "indigo")
     render_kpi(k3, "Alert Precision", f"{se['alert_precision_explained']*100:.1f}%", f"{se['critical_alerts']} critical / {se['warning_alerts']} warning", "amber")
     render_kpi(k4, "Excess Cost at Risk", f"INR {se['total_est_cost_at_risk_inr']/1e5:.2f}L", f"{se['total_alerts']} total alerts fired", "crimson")
 
@@ -544,7 +714,7 @@ elif page == "3. Incident Spikes & RCA":
     sub_rca = rca[rca["intent_category"] == intent_pick].pivot_table(
         index="brand_name", columns="warehouse_name", values="tickets", aggfunc="sum", fill_value=0
     )
-    fig_hm = px.imshow(sub_rca, text_auto=True, aspect="auto", color_continuous_scale=["#F8FAFC", "#99F6E4", "#0F766E", "#0F172A"], labels=dict(color="Tickets", x="Warehouse Hub", y="Brand"))
+    fig_hm = px.imshow(sub_rca, text_auto=True, aspect="auto", color_continuous_scale=["#F8FAFC", "#C7D2FE", INDIGO, INK], labels=dict(color="Tickets", x="Warehouse Hub", y="Brand"))
     apply_chart_theme(fig_hm, height=420, bottom=60)
     st.plotly_chart(fig_hm, width="stretch")
 
@@ -592,13 +762,12 @@ elif page == "3. Incident Spikes & RCA":
         if packs:
             pick_pack = st.selectbox("Select 1-Page Brief", [p.name for p in packs])
             with st.expander("View Evidence Pack"):
-                md_text = (EVIDENCE_DIR / pick_pack).read_text(encoding="utf-8")
-                st.markdown(md_text)
+                st.markdown((EVIDENCE_DIR / pick_pack).read_text(encoding="utf-8"))
 
 # ---------------------------------------------------------------------------
 # PAGE 4: SLA, Disputes & Customer Communication Matrix
 # ---------------------------------------------------------------------------
-elif page == "4. SLA, Disputes & Comms":
+elif page == "sla":
     render_header(
         "Post-Purchase Experience",
         "Dispute Operations, SLA Funnel & Communication Redesign",
@@ -616,7 +785,7 @@ elif page == "4. SLA, Disputes & Comms":
             color="urgency_level",
             barmode="group",
             text_auto=".1f",
-            color_discrete_sequence=PALETTE_MULTI,
+            color_discrete_sequence=SERIES_COLORS,
             labels={"channel": "Channel", "sla_breach_pct": "SLA Breach %", "urgency_level": "Urgency"},
         )
         apply_chart_theme(fig_f, height=360)
@@ -632,7 +801,7 @@ elif page == "4. SLA, Disputes & Comms":
             color="customer_segment",
             barmode="group",
             text_auto=".1f",
-            color_discrete_sequence=[NAVY, TEAL, BLUE],
+            color_discrete_sequence=[INK, INDIGO, TEAL],
             labels={"city_tier": "City Tier", "repeat_contact_pct": "Repeat Contact %", "customer_segment": "Segment"},
         )
         apply_chart_theme(fig_c, height=360)
@@ -671,7 +840,7 @@ elif page == "4. SLA, Disputes & Comms":
 # ---------------------------------------------------------------------------
 # PAGE 5: Model Quality, Drift Monitor & Pre/Post Impact (DiD)
 # ---------------------------------------------------------------------------
-elif page == "5. Model Quality, Drift & Impact":
+elif page == "ml":
     render_header(
         "ML Validation & Causal Impact",
         "Model Performance, PSI Drift & Pre/Post DiD Evaluation",
@@ -680,9 +849,9 @@ elif page == "5. Model Quality, Drift & Impact":
 
     ne = data["nlp_eval"]
     m1, m2, m3, m4 = st.columns(4)
-    render_kpi(m1, "Selected Intent Model", ne["selected_intent_model"], "Chosen on validation Macro-F1", "navy")
-    render_kpi(m2, "Test Intent Macro-F1", f"{ne['intent_test_metrics']['macro_f1']*100:.2f}%", f"Accuracy: {ne['intent_test_metrics']['accuracy']*100:.2f}%", "teal")
-    render_kpi(m3, "Test Macro ROC-AUC", f"{ne['intent_test_metrics']['macro_roc_auc_ovr']*100:.2f}%", "One-vs-Rest multiclass AUC", "blue")
+    render_kpi(m1, "Selected Intent Model", ne["selected_intent_model"], "Chosen on validation Macro-F1", "slate")
+    render_kpi(m2, "Test Intent Macro-F1", f"{ne['intent_test_metrics']['macro_f1']*100:.2f}%", f"Accuracy: {ne['intent_test_metrics']['accuracy']*100:.2f}%", "indigo")
+    render_kpi(m3, "Test Macro ROC-AUC", f"{ne['intent_test_metrics']['macro_roc_auc_ovr']*100:.2f}%", "One-vs-Rest multiclass AUC", "teal")
     render_kpi(m4, "Sentiment / Urgency F1", f"{ne['sentiment_test_metrics']['macro_f1']*100:.1f}% / {ne['urgency_test_metrics']['macro_f1']*100:.1f}%", f"{ne['error_count_test']} test misclassifications", "amber")
 
     col1, col2 = st.columns(2)
@@ -702,7 +871,7 @@ elif page == "5. Model Quality, Drift & Impact":
             orientation="h",
             text_auto=".3f",
             color="f1",
-            color_continuous_scale=["#99F6E4", TEAL, NAVY],
+            color_continuous_scale=["#C7D2FE", INDIGO, INK],
             labels={"f1": "F1 Score", "intent": ""},
         )
         apply_chart_theme(fig_pc, height=380, bottom=35)
@@ -714,7 +883,7 @@ elif page == "5. Model Quality, Drift & Impact":
         fig_cm = px.imshow(
             data["cm"],
             text_auto=True,
-            color_continuous_scale=["#F8FAFC", "#BFDBFE", "#1D4ED8", "#0F172A"],
+            color_continuous_scale=["#F8FAFC", "#BFDBFE", COBALT, INK],
             aspect="auto",
             labels=dict(x="Predicted Intent", y="Actual Intent", color="Count"),
         )
@@ -776,7 +945,7 @@ elif page == "5. Model Quality, Drift & Impact":
 
     fig_did = go.Figure()
     fig_did.add_trace(go.Bar(x=did["action_id"], y=did["treat_pre_pct"], name="Treated Pre %", marker_color="#94A3B8"))
-    fig_did.add_trace(go.Bar(x=did["action_id"], y=did["treat_post_pct"], name="Treated Post %", marker_color=TEAL))
+    fig_did.add_trace(go.Bar(x=did["action_id"], y=did["treat_post_pct"], name="Treated Post %", marker_color=INDIGO))
     apply_chart_theme(fig_did, height=320)
     fig_did.update_layout(barmode="group", yaxis_title="Metric % (Lower is Better)")
     st.plotly_chart(fig_did, width="stretch")
