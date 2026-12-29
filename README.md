@@ -52,9 +52,27 @@ Open **Warehouse Pilot** in the [Excel workbook](deliverables/voc_cx_executive_w
 
 Download the [Power BI project bundle](deliverables/cx_powerbi_project.zip), extract it and open `CX.pbip` in Power BI Desktop. Refresh once to import the embedded, aggregated ticket snapshot. **Executive CX Overview** shows service levels, demand and cost. On **Warehouse Investigation**, select August and Mumbai Bhiwandi Hub. The daily trend and complaint mix respond to both filters. The incident evidence pack uses a narrower August 10–24 window.
 
-![Static preview of executive KPIs, monthly demand and cost by intent](powerbi/executive-preview.png)
+### Excel workbook screenshots
 
-The image is a static rendering of the report data. The project definitions and embedded data have been validated. Desktop rendering remains unverified.
+**Executive Summary** shows ticket and dispute volumes, support cost, SLA, and customer satisfaction.
+
+![Excel Executive Summary worksheet showing headline CX KPIs and weekly support metrics](docs/screenshots/excel-executive-summary.png)
+
+**Warehouse Pilot** shows the break-even and net benefit across three prevention scenarios at a proposed spend of ₹10,000.
+
+![Excel Warehouse Pilot worksheet showing conservative, base, and upside scenarios](docs/screenshots/excel-warehouse-pilot.png)
+
+### Power BI report previews
+
+These static data previews show the two report views on synthetic data. Power BI Desktop rendering remains unverified.
+
+**Executive CX Overview** shows all-warehouse KPIs, monthly demand, and cost by contact reason.
+
+![Power BI Executive CX Overview static data preview with KPIs and charts](powerbi/executive-preview.png)
+
+**Warehouse Investigation** shows the August 2026 view for Mumbai Bhiwandi Hub. The shaded band marks the injected incident.
+
+![Power BI Warehouse Investigation static data preview for Mumbai with an incident window and complaint mix](docs/screenshots/power-bi-warehouse-preview.png)
 
 ## Analyst deliverables
 
