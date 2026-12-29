@@ -2,6 +2,10 @@
 
 The platform runs as a local batch pipeline with two interactive interfaces. The static interface can be hosted independently after export. Streamlit and FastAPI use the Python models. Start with [run_pipeline.py](../src/run_pipeline.py) to reproduce the dependency order.
 
+[![Labeled CX Intelligence architecture overview showing the reporting, detection, and triage lanes](architecture-overview.png)](architecture-overview.png)
+
+Each vertical lane shows a distinct workflow. DuckDB provides both analytics snapshots and enriched ticket records for the detector. The Python models provide predictions to detection and triage, while incident truth supplies the evaluation and evidence packs. The detailed dependency graph below shows how those outputs reach the browser, workbook, and Power BI report.
+
 ```mermaid
 flowchart TD
     G[Seeded marketplace simulator] --> F[Orders, tickets and dimensions]

@@ -1,8 +1,39 @@
 # E-commerce CX Intelligence
 
-**Should a marketplace operations team fund a packing-line change after a surge in wrong-item complaints?** This portfolio follows that decision from ticket text and order records to an incident alert, a cost estimate and a proposed warehouse audit. The case uses a fictional Indian marketplace with 60,000 orders and 19,162 support tickets over 180 days.
+A post-purchase analytics case study for business, CX, and technology consulting roles. [Read the one-page Mumbai warehouse decision memo](docs/decision-memo.md).
 
-**Start with the [one-page Mumbai warehouse decision memo](docs/decision-memo.md).** During the simulated incident, wrong or missing items accounted for 60.68% of Mumbai support tickets versus 11.41% at peer warehouses. That concentration warrants inspecting scan exceptions and outbound weights. The estimated INR 23,049 in excess support cost sets a ceiling for the modeled opportunity from this episode. The cost of the fix and the preventable share determine whether a pilot pays back.
+## Situation
+
+An operations team at a fictional Indian marketplace needs to distinguish a warehouse mis-pick problem from routine complaint volume. During the simulated Mumbai incident, wrong or missing items made up **60.68% of Mumbai support tickets** versus **11.41% at peer warehouses**. The project uses a 180-day simulation with 60,000 orders and 19,162 support tickets. [Mumbai incident evidence](deliverables/evidence_packs/INC-001_evidence_pack.md)
+
+## Task
+
+Decide where to investigate first, estimate the support cost at stake, and define what would justify a pilot. The warehouse lead needs a defensible comparison group, a measurable customer outcome, and a packing-throughput guardrail. [Decision memo](docs/decision-memo.md)
+
+## Action
+
+1. **Build a consistent data foundation.** Join synthetic order, product, warehouse, and ticket data in DuckDB. Run 10 quality checks and calculate service metrics and a seven-day order contact rate using explicit denominators. [SQL marts](sql/02_cx_marts.sql) · [Quality results](outputs/dq_checks.csv)
+2. **Detect and investigate spikes.** Train and evaluate text classifiers on chronological splits. Feed predicted intents into rolling 28-day alert baselines, then compare alert scope and timing with the injected scenarios. [Model evaluation](outputs/nlp_eval_metrics.json) · [Detector](src/spike_detector.py)
+3. **Turn findings into an operational decision.** Produce incident packs, Excel and Power BI views, and a policy-assisted triage tool. Use Excel to test how preventability and pilot spend change the decision, and use an agent review step for draft replies. [Decision memo](docs/decision-memo.md) · [Excel workbook](deliverables/voc_cx_executive_workbook.xlsx) · [Triage logic](src/rag_copilot.py)
+
+### Architecture and data flow
+
+[![Architecture diagram tracing DuckDB reporting, machine learning alerts, and policy-assisted triage to the Mumbai warehouse pilot decision](docs/architecture-overview.png)](docs/architecture-overview.png)
+
+The left lane shows how synthetic records become verified SQL metrics and reporting snapshots. The middle lane shows how ticket text becomes predicted intents, alerts, cost estimates, and incident evidence. Injected incident definitions enter during retrospective evaluation. The right lane shows how classifier output and the policy catalog produce a draft an agent can review. [Full architecture, data contracts, and verification](docs/architecture.md)
+
+## Result
+
+The simulated Mumbai episode produced an estimated **₹23,049 in excess support cost**. At 50% preventability, that gives a modeled break-even spend of **₹11,524.50 per comparable episode**. The recommendation is to audit packing records first and pilot a change only if the evidence implicates a lane. Confirm value by measuring affected contacts per 1,000 fulfilled orders and monitoring packing throughput. [Decision memo](docs/decision-memo.md)
+
+### Results a reviewer can verify
+
+| Finding from this simulation | Interpretation | Evidence |
+|---|---|---|
+| **32.04%** seven-day order contact rate | 18,516 of 57,791 orders with complete follow-up generated at least one ticket within seven days of placement. | [Reproduce the SQL calculation](docs/architecture.md#verify-the-seven-day-contact-rate) |
+| **4 of 4** incidents detected on their first day | 75 of 267 alerts matched the target scope, intent and time window. Detecting every injected incident still left substantial review work. | [Per-incident matches and alert counts](outputs/spike_eval_metrics.json) |
+| **0.9343** intent macro-F1 | The Python classifier was evaluated on 5,379 later synthetic tickets. Template families recur across periods. | [Split, model comparison and class metrics](outputs/nlp_eval_metrics.json) |
+| **INR 144,048** estimated excess support cost | Sum of the four matched incident estimates using simulated handling, breach and repeat-contact costs. Realized savings would require a measured intervention. | [Incident estimates](outputs/spike_eval_metrics.json) and [unit-cost assumptions](sql/02_cx_marts.sql) |
 
 ## Hiring review
 
@@ -12,15 +43,6 @@
 | Fashion marketplace or category analyst | Investigate a brand-level increase in size and quality complaints. Determine what evidence would justify revising the size chart or auditing a batch. | [VelvetKnot incident](deliverables/evidence_packs/INC-002_evidence_pack.md) and [brand-by-warehouse analysis](sql/02_cx_marts.sql) |
 | Business technology or analytics consulting | Explain which parts of triage can be automated, how to evaluate missed incidents and how much alert review the client would inherit. | [Alert evaluation](outputs/spike_eval_metrics.json), [policy and escalation logic](src/rag_copilot.py) and [architecture](docs/architecture.md) |
 | BI or data analyst | Reconcile a dashboard KPI to ticket facts and explain the effect of the denominator on a recommendation. | [Executive workbook](deliverables/voc_cx_executive_workbook.xlsx), [SQL definitions](sql/02_cx_marts.sql) and [reconciliation test](tests/test_pipeline.py) |
-
-## Results a reviewer can verify
-
-| Finding from this simulation | Interpretation | Evidence |
-|---|---|---|
-| **32.04%** seven-day order contact rate | 18,516 of 57,791 orders with complete follow-up generated at least one ticket within seven days of placement. | [Reproduce the SQL calculation](docs/architecture.md#verify-the-seven-day-contact-rate) |
-| **4 of 4** incidents detected on their first day | 75 of 267 alerts matched the target scope, intent and time window. Detecting every injected incident still left substantial review work. | [Per-incident matches and alert counts](outputs/spike_eval_metrics.json) |
-| **0.9343** intent macro-F1 | The Python classifier was evaluated on 5,379 later synthetic tickets. Template families recur across periods. | [Split, model comparison and class metrics](outputs/nlp_eval_metrics.json) |
-| **INR 144,048** estimated excess support cost | Sum of the four matched incident estimates using simulated handling, breach and repeat-contact costs. Realized savings would require a measured intervention. | [Incident estimates](outputs/spike_eval_metrics.json) and [unit-cost assumptions](sql/02_cx_marts.sql) |
 
 ## Independent verification
 
