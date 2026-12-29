@@ -1,0 +1,11 @@
+check_name,metric_value,status
+orders_row_count,60000.0,PASS
+tickets_row_count,19385.0,PASS
+tickets_duplicate_ids,0.0,PASS
+orders_duplicate_ids,0.0,PASS
+tickets_null_message_text,0.0,PASS
+tickets_orphan_order_fk,0.0,PASS
+tickets_invalid_csat_range,0.0,PASS
+tickets_negative_resolution_hrs,0.0,PASS
+distinct_intents_count,12.0,PASS
+tickets_orphan_agent_fk,0.0,PASS

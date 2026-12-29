@@ -1,0 +1,15 @@
+{
+  "db_path": "C:\\E-Commerce_Intelligence\\data\\processed\\voc_warehouse.duckdb",
+  "dq_checks_passed": 10,
+  "dq_checks_total": 10,
+  "exports": {
+    "daily_cx_pulse.csv": 180,
+    "intent_pareto.csv": 12,
+    "rca_brand_warehouse.csv": 1080,
+    "channel_sla_funnel.csv": 20,
+    "cohort_city_summary.csv": 18,
+    "agent_tier_perf.csv": 8,
+    "intervention_did.csv": 4,
+    "tickets_enriched_summary.csv": 19385
+  }
+}
