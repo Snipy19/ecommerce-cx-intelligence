@@ -82,7 +82,7 @@ def run_drift_monitor() -> dict:
     cur_int = test_df["pred_intent"].value_counts(normalize=True).mul(100).round(2)
     shift_df = pd.DataFrame({"reference_pct": ref_int, "current_pct": cur_int}).fillna(0.0)
     shift_df["delta_pp"] = (shift_df["current_pct"] - shift_df["reference_pct"]).round(2)
-    shift_df = shift_df.reset_index().rename(columns={"index": "intent"})
+    shift_df = shift_df.reset_index().rename(columns={"pred_intent": "intent", "index": "intent"})
     shift_df.to_csv(OUTPUTS_DIR / "intent_drift_shift.csv", index=False)
 
     max_psi = max(c["psi"] for c in checks)

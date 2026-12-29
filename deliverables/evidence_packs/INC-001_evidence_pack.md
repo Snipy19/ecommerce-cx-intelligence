@@ -9,7 +9,7 @@
 | **Impacted Intents** | `Wrong Item Delivered, Missing Item` |
 | **Incident Window** | `2026-08-10` to `2026-08-24` |
 | **Owner** | Supply Chain Ops — West |
-| **Detected?** | ✅ YES |
+| **Detected?** | YES |
 | **First Alert Date** | `2026-08-10` (lag: **0 days**) |
 | **Days Faster vs Monthly Review** | **21 days** |
 | **Peak Modified Z-Score** | `14.84` |

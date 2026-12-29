@@ -1,4 +1,4 @@
-pred_intent,reference_pct,current_pct,delta_pp
+intent,reference_pct,current_pct,delta_pp
 Counterfeit / Dispute,2.98,3.2,0.22
 Coupon / Promo Issue,5.46,5.32,-0.14
 Damaged / Quality Defect,8.75,7.59,-1.16

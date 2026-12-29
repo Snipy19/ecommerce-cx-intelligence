@@ -204,7 +204,7 @@ def build_powerbi_and_evidence_packs() -> dict:
 | **Impacted Intents** | `{gt.primary_intents.replace('|', ', ')}` |
 | **Incident Window** | `{gt.start_date}` to `{gt.end_date}` |
 | **Owner** | {gt.owner} |
-| **Detected?** | {'✅ YES' if ev.get('detected') else '❌ NO'} |
+| **Detected?** | {'YES' if ev.get('detected') else 'NO'} |
 | **First Alert Date** | `{ev.get('first_alert_date')}` (lag: **{ev.get('detection_lag_days')} days**) |
 | **Days Faster vs Monthly Review** | **{ev.get('days_earlier_than_monthly_review')} days** |
 | **Peak Modified Z-Score** | `{ev.get('peak_modified_z')}` |

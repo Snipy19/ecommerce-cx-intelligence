@@ -9,7 +9,7 @@
 | **Impacted Intents** | `Size / Fit Issue, Damaged / Quality Defect` |
 | **Incident Window** | `2026-09-05` to `2026-09-22` |
 | **Owner** | Category & Brand QA |
-| **Detected?** | ✅ YES |
+| **Detected?** | YES |
 | **First Alert Date** | `2026-09-05` (lag: **0 days**) |
 | **Days Faster vs Monthly Review** | **25 days** |
 | **Peak Modified Z-Score** | `4.72` |

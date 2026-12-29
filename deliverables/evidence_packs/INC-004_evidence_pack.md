@@ -9,7 +9,7 @@
 | **Impacted Intents** | `Late Delivery, Return Pickup Failed` |
 | **Incident Window** | `2026-10-22` to `2026-11-05` |
 | **Owner** | Logistics & 3PL Partnerships |
-| **Detected?** | ✅ YES |
+| **Detected?** | YES |
 | **First Alert Date** | `2026-10-22` (lag: **0 days**) |
 | **Days Faster vs Monthly Review** | **9 days** |
 | **Peak Modified Z-Score** | `14.31` |

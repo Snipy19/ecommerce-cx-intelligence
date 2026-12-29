@@ -9,7 +9,7 @@
 | **Impacted Intents** | `Refund Delay, Payment / Double Charge` |
 | **Incident Window** | `2026-10-02` to `2026-10-09` |
 | **Owner** | Payments & FinOps |
-| **Detected?** | ✅ YES |
+| **Detected?** | YES |
 | **First Alert Date** | `2026-10-02` (lag: **0 days**) |
 | **Days Faster vs Monthly Review** | **29 days** |
 | **Peak Modified Z-Score** | `9.58` |
