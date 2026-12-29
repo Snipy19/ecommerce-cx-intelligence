@@ -20,6 +20,7 @@ if str(SRC_DIR) not in sys.path:
     sys.path.insert(0, str(SRC_DIR))
 
 from config import EVIDENCE_DIR, OUTPUTS_DIR, PROCESSED_DIR
+from dashboard_snapshots import load_service_snapshots
 from rag_copilot import GroundedRAGCopilot
 
 # --- Enterprise Palette (Stripe / Linear / Executive BI) ---
@@ -144,7 +145,7 @@ st.markdown(
             margin: 8px 0 8px 0;
         }}
         /* Sidebar navigation buttons */
-        section[data-testid="stSidebar"] .stButton > button {{
+        section[data-testid="stSidebar"] [class*="st-key-nav_"] button {{
             width: 100%;
             text-align: left !important;
             justify-content: flex-start !important;
@@ -159,29 +160,39 @@ st.markdown(
             box-shadow: none !important;
             transition: all 0.15s ease;
         }}
-        section[data-testid="stSidebar"] .stButton > button p {{
+        section[data-testid="stSidebar"] [class*="st-key-nav_"] button p {{
             color: #CBD5E1 !important;
             font-size: 0.84rem !important;
             font-weight: 500 !important;
         }}
-        section[data-testid="stSidebar"] .stButton > button:hover {{
+        section[data-testid="stSidebar"] [class*="st-key-nav_"] button:hover {{
             background-color: {OBSIDIAN_CARD} !important;
             border-color: {OBSIDIAN_BORDER} !important;
             color: #FFFFFF !important;
         }}
-        section[data-testid="stSidebar"] .stButton > button:hover p {{
+        section[data-testid="stSidebar"] [class*="st-key-nav_"] button:hover p {{
             color: #FFFFFF !important;
         }}
-        section[data-testid="stSidebar"] .stButton > button[kind="primary"] {{
+        section[data-testid="stSidebar"] [class*="st-key-nav_"] button[kind="primary"] {{
             background-color: rgba(37, 99, 235, 0.18) !important;
             border: 1px solid rgba(96, 165, 250, 0.35) !important;
-            border-left: 3px solid #3B82F6 !important;
+            box-shadow: inset 3px 0 #3B82F6 !important;
             color: #FFFFFF !important;
             font-weight: 600 !important;
         }}
-        section[data-testid="stSidebar"] .stButton > button[kind="primary"] p {{
+        section[data-testid="stSidebar"] [class*="st-key-nav_"] button[kind="primary"] p {{
             color: #FFFFFF !important;
             font-weight: 600 !important;
+        }}
+        section[data-testid="stSidebar"] [class*="st-key-nav_"] button p {{
+            width: 100%;
+            text-align: left !important;
+            font-variant-numeric: tabular-nums;
+        }}
+        section[data-testid="stSidebar"] [class*="st-key-nav_"] button > div,
+        section[data-testid="stSidebar"] [class*="st-key-nav_"] button [data-testid="stMarkdownContainer"] {{
+            width: 100%;
+            justify-content: flex-start;
         }}
         /* Compact dark glass telemetry card */
         .sb-panel {{
@@ -436,13 +447,11 @@ def apply_chart_theme(fig: go.Figure, height: int = 360, bottom: int = 48, top: 
 
 
 @st.cache_data
-def load_data() -> dict:
-    pulse = pd.read_csv(PROCESSED_DIR / "daily_cx_pulse.csv")
-    pulse["dt"] = pd.to_datetime(pulse["dt"])
+def load_data(snapshot_versions: tuple[int, ...]) -> dict:
+    pulse, cohort = load_service_snapshots(PROCESSED_DIR)
     pareto = pd.read_csv(PROCESSED_DIR / "intent_pareto.csv")
     rca = pd.read_csv(PROCESSED_DIR / "rca_brand_warehouse.csv")
     funnel = pd.read_csv(PROCESSED_DIR / "channel_sla_funnel.csv")
-    cohort = pd.read_csv(PROCESSED_DIR / "cohort_city_summary.csv")
     agents = pd.read_csv(PROCESSED_DIR / "agent_tier_perf.csv")
     did = pd.read_csv(PROCESSED_DIR / "intervention_did.csv")
     spikes = pd.read_csv(PROCESSED_DIR / "daily_spike_alerts.csv")
@@ -480,7 +489,11 @@ def load_copilot() -> GroundedRAGCopilot:
     return GroundedRAGCopilot()
 
 
-data = load_data()
+# Invalidate the Streamlit cache when the pipeline replaces report inputs.
+snapshot_versions = tuple(path.stat().st_mtime_ns for path in sorted([
+    *PROCESSED_DIR.glob("*.csv"), *OUTPUTS_DIR.glob("*.json"), *OUTPUTS_DIR.glob("*.csv"),
+]))
+data = load_data(snapshot_versions)
 
 # --- Custom Obsidian Executive Sidebar ---
 with st.sidebar:

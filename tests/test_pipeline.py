@@ -210,3 +210,17 @@ def test_powerbi_snapshot_matches_ticket_facts():
             for role in content["visual"]["query"]["queryState"].values():
                 for projection in role["projections"]:
                     assert projection["queryRef"].removeprefix("CX.") in known
+
+def test_legacy_service_snapshots_match_current_exports(tmp_path):
+    from shutil import copyfile
+    from dashboard_snapshots import load_service_snapshots
+
+    pulse, cohort = load_service_snapshots(PROCESSED_DIR)
+    metrics = ["breaches", "repeats", "csat_sum", "csat_count", "resolution_sum", "resolution_count"]
+    pulse.drop(columns=metrics).to_csv(tmp_path / "daily_cx_pulse.csv", index=False)
+    cohort.drop(columns="repeats").to_csv(tmp_path / "cohort_city_summary.csv", index=False)
+    name = "tickets_enriched_summary.csv"
+    copyfile(PROCESSED_DIR / name, tmp_path / name)
+    restored, restored_cohort = load_service_snapshots(tmp_path)
+    pd.testing.assert_frame_equal(restored[metrics], pulse[metrics], check_dtype=False)
+    pd.testing.assert_series_equal(restored_cohort.repeats, cohort.repeats, check_dtype=False)

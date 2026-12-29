@@ -47,6 +47,15 @@ if __name__ == "__main__":
         chart = page.locator(".js-plotly-plot").first
         expect(chart).to_be_visible(timeout=30000)
         sidebar = page.get_by_test_id("stSidebar")
+        labels = sidebar.locator('[class*="st-key-nav_"] button p')
+        expect(labels).to_have_count(5)
+        assert [text.split(" | ")[0] for text in labels.all_text_contents()] == ["01", "02", "03", "04", "05"]
+        starts = labels.evaluate_all("""nodes => nodes.map(node => {
+            const range = document.createRange();
+            range.selectNodeContents(node);
+            return range.getClientRects()[0].left;
+        })""")
+        assert max(starts) - min(starts) < 2, starts
         sidebar.hover()
         check_resize(page, page.get_by_test_id("stSidebarCollapseButton").locator("button"),
                      page.get_by_test_id("stExpandSidebarButton"))
