@@ -25,5 +25,6 @@ desktop.ini
 *.tmp
 ~$*.xlsx
 
-# DuckDB temp files
+# DuckDB database binaries & temp files (rebuild via src/build_warehouse.py)
+*.duckdb
 *.duckdb.wal

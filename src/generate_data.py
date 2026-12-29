@@ -204,12 +204,12 @@ MESSAGE_TEMPLATES = {
     ],
 }
 
-# Subtle noisy / ambiguous cross-talk templates (~6% of tickets) for realistic NLP eval
+# Subtle noisy / ambiguous cross-talk templates for realistic NLP eval (prevents artificial 100% F1)
 AMBIGUOUS_SNIPPETS = {
-    "Late Delivery": "Still no update on {oid}, delivery taking way too long, please check status.",
+    "Late Delivery": "Still no update on {oid}, taking way too long, please check status.",
     "Wrong Item Delivered": "Order {oid} issue — what came in the box isn't what I wanted, check photos.",
     "Refund Delay": "Order {oid} money still not back in my account, need update asap.",
-    "Size / Fit Issue": "Bought {product} {size} but I can't wear it, need exchange help.",
+    "Size / Fit Issue": "Bought {product} {size} from {brand} but I can't wear it, need help.",
     "Damaged / Quality Defect": "Very unhappy with condition of {product} received in {oid}.",
     "Missing Item": "Something is off with parcel {oid}, incomplete order received.",
     "Payment / Double Charge": "Problem with Rs {amt} payment during checkout on {oid}.",
@@ -218,6 +218,42 @@ AMBIGUOUS_SNIPPETS = {
     "Coupon / Promo Issue": "Checkout total looks wrong on {oid}, offer didn't work.",
     "Counterfeit / Dispute": "Not original / unfair rejection on {oid}, escalate this ticket.",
     "Wallet / Loyalty Query": "Quick question about credits and points on my account after {oid}.",
+}
+
+# Cross-intent generic complaints (~8% of tickets) that mirror real noisy support queues
+GENERIC_OVERLAP_MSGS = [
+    "Very frustrated with order {oid} from {brand}, please call me back and fix this today.",
+    "Need urgent help with {oid}! App isn't showing proper status for {product}.",
+    "Not happy with {brand} {product} order {oid}, want refund or replacement asap.",
+    "Raised request twice for {oid} and still no resolution, pathetic experience.",
+    "Please look into {oid} worth Rs {amt}, something went wrong with my order.",
+    "Hi, small issue with my recent order {oid}, can someone check and respond?",
+    "Customer care isn't helping on {oid}, I paid Rs {amt} and need immediate action.",
+    "Confused about the status of {product} order {oid}, kindly update me.",
+]
+
+SENTIMENT_PHRASES = {
+    "Negative": [
+        "Very disappointed and frustrated.",
+        "Worst experience, totally unacceptable!",
+        "Really angry about this hassle.",
+        "Pathetic service, please fix immediately.",
+        "Not happy at all with how this was handled.",
+        "",
+    ],
+    "Neutral": [
+        "Please check and share an update.",
+        "Kindly clarify the next steps.",
+        "Requesting status information when possible.",
+        "Just wanted to confirm the process.",
+        "",
+    ],
+    "Positive": [
+        "Thanks in advance, love shopping with you usually!",
+        "Appreciate the great app experience otherwise, happy to resolve this.",
+        "Awesome service last time—thank you for helping quickly!",
+        "Overall really satisfied with the brand, just need this small check.",
+    ],
 }
 
 POLICY_KB = [
@@ -722,9 +758,15 @@ def generate_all() -> dict[str, int]:
         if tdate >= pd.Timestamp("2026-11-24"):
             status = str(rng.choice(["Resolved", "Open", "Escalated", "Pending Customer"], p=[0.48, 0.26, 0.12, 0.14]))
 
-        # Compose realistic free-text customer message (6% ambiguous short messages)
+        # Compose realistic free-text customer message with natural ambiguity & sentiment cues
         cat = sku_cat_map[row.sku_id]
-        template = AMBIGUOUS_SNIPPETS[intent] if rng.random() < 0.06 else str(rng.choice(MESSAGE_TEMPLATES[intent]))
+        r_msg = rng.random()
+        if r_msg < 0.08:
+            template = str(rng.choice(GENERIC_OVERLAP_MSGS))
+        elif r_msg < 0.17:
+            template = AMBIGUOUS_SNIPPETS[intent]
+        else:
+            template = str(rng.choice(MESSAGE_TEMPLATES[intent]))
         msg = template.format(
             product=cat.lower(),
             brand=bname,
@@ -735,6 +777,11 @@ def generate_all() -> dict[str, int]:
             amt=int(row.order_value_inr),
             disc=int(max(100, round(row.order_value_inr * 0.2))),
         )
+        # Attach realistic sentiment wording ~78% of the time (leaves realistic subtle noise)
+        if rng.random() < 0.78:
+            s_phrase = str(rng.choice(SENTIMENT_PHRASES[sentiment]))
+            if s_phrase:
+                msg = f"{msg} {s_phrase}"
         msg = _add_light_noise(msg, rng)
 
         ticket_rows.append(
