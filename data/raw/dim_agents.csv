@@ -1,0 +1,46 @@
+agent_id,agent_tier,shift,tenure_months
+AGT-001,L1,Morning,32
+AGT-002,L1,Night,23
+AGT-003,L1,Night,4
+AGT-004,L2,Night,22
+AGT-005,L1,Afternoon,19
+AGT-006,L1,Afternoon,32
+AGT-007,L1,Afternoon,34
+AGT-008,L1,Night,4
+AGT-009,L2,Afternoon,39
+AGT-010,L1,Morning,19
+AGT-011,Dispute Desk,Morning,26
+AGT-012,L1,Afternoon,39
+AGT-013,Dispute Desk,Afternoon,26
+AGT-014,L1,Night,3
+AGT-015,Dispute Desk,Morning,11
+AGT-016,Dispute Desk,Afternoon,37
+AGT-017,L1,Afternoon,7
+AGT-018,L1,Afternoon,28
+AGT-019,L1,Afternoon,19
+AGT-020,L1,Afternoon,38
+AGT-021,L1,Afternoon,40
+AGT-022,Dispute Desk,Afternoon,4
+AGT-023,L2,Morning,40
+AGT-024,L2,Afternoon,34
+AGT-025,L2,Morning,40
+AGT-026,L2,Afternoon,23
+AGT-027,L2,Morning,40
+AGT-028,L2,Morning,12
+AGT-029,L1,Afternoon,7
+AGT-030,L1,Afternoon,21
+AGT-031,L1,Night,12
+AGT-032,L2,Afternoon,39
+AGT-033,L1,Afternoon,26
+AGT-034,L1,Night,20
+AGT-035,Dispute Desk,Morning,4
+AGT-036,L1,Morning,8
+AGT-037,L1,Morning,27
+AGT-038,L2,Afternoon,5
+AGT-039,L1,Afternoon,30
+AGT-040,L1,Afternoon,3
+AGT-041,L2,Afternoon,18
+AGT-042,L1,Morning,11
+AGT-043,L1,Afternoon,13
+AGT-044,L1,Morning,24
+AGT-045,L1,Afternoon,18

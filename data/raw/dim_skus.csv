@@ -1,0 +1,321 @@
+sku_id,brand_id,brand_name,business_type,category,product_name,mrp_inr,launch_date
+SKU-0001,BRD-02,KoraStudio,Apparel,Jacket,KoraStudio Jacket,7200,2026-04-13
+SKU-0002,BRD-08,SoleCraft,Footwear,Running Shoes,SoleCraft Running Shoes,1150,2026-06-30
+SKU-0003,BRD-04,AetherWear,Apparel,Kurta Set,AetherWear Kurta Set,1800,2026-09-21
+SKU-0004,BRD-14,LuxeTint,Beauty,Perfume,LuxeTint Perfume,3850,2026-07-26
+SKU-0005,BRD-10,PeakWalk,Footwear,Sneakers,PeakWalk Sneakers,8150,2026-04-17
+SKU-0006,BRD-10,PeakWalk,Footwear,Loafers,PeakWalk Loafers,4750,2026-09-07
+SKU-0007,BRD-15,BrassAndCo,Accessories,Sunglasses,BrassAndCo Sunglasses,1600,2026-08-06
+SKU-0008,BRD-10,PeakWalk,Footwear,Heels,PeakWalk Heels,6150,2026-02-09
+SKU-0009,BRD-02,KoraStudio,Apparel,Jeans,KoraStudio Jeans,8400,2025-12-22
+SKU-0010,BRD-16,CarryEdge,Accessories,Belt,CarryEdge Belt,2850,2026-06-10
+SKU-0011,BRD-03,ThreadLoom,Apparel,Jacket,ThreadLoom Jacket,900,2026-03-19
+SKU-0012,BRD-02,KoraStudio,Apparel,Saree,KoraStudio Saree,6100,2026-08-27
+SKU-0013,BRD-13,DewDrop,Beauty,Perfume,DewDrop Perfume,950,2026-01-30
+SKU-0014,BRD-07,StrideLab,Footwear,Heels,StrideLab Heels,3350,2025-12-16
+SKU-0015,BRD-10,PeakWalk,Footwear,Sneakers,PeakWalk Sneakers,7650,2026-06-25
+SKU-0016,BRD-17,TickTheory,Accessories,Sunglasses,TickTheory Sunglasses,5700,2026-09-19
+SKU-0017,BRD-08,SoleCraft,Footwear,Loafers,SoleCraft Loafers,2350,2026-03-24
+SKU-0018,BRD-02,KoraStudio,Apparel,T-Shirt,KoraStudio T-Shirt,7950,2026-01-28
+SKU-0019,BRD-09,CloudStep,Footwear,Sneakers,CloudStep Sneakers,900,2026-04-24
+SKU-0020,BRD-06,UrbanSutra,Apparel,Dress,UrbanSutra Dress,800,2026-06-21
+SKU-0021,BRD-17,TickTheory,Accessories,Wallet,TickTheory Wallet,4650,2026-08-09
+SKU-0022,BRD-12,PureBotanica,Beauty,Perfume,PureBotanica Perfume,1150,2026-03-06
+SKU-0023,BRD-14,LuxeTint,Beauty,Sunscreen,LuxeTint Sunscreen,3200,2026-08-01
+SKU-0024,BRD-16,CarryEdge,Accessories,Watch,CarryEdge Watch,4250,2026-02-27
+SKU-0025,BRD-05,IndigoNest,Apparel,Jacket,IndigoNest Jacket,1950,2026-01-13
+SKU-0026,BRD-15,BrassAndCo,Accessories,Handbag,BrassAndCo Handbag,2200,2025-12-05
+SKU-0027,BRD-15,BrassAndCo,Accessories,Sunglasses,BrassAndCo Sunglasses,2150,2026-06-20
+SKU-0028,BRD-09,CloudStep,Footwear,Sandals,CloudStep Sandals,600,2026-07-25
+SKU-0029,BRD-11,AuraGlow,Beauty,Moisturizer,AuraGlow Moisturizer,6450,2026-05-22
+SKU-0030,BRD-01,VelvetKnot,Apparel,Kurta Set,VelvetKnot Kurta Set,2750,2026-01-06
+SKU-0031,BRD-08,SoleCraft,Footwear,Sandals,SoleCraft Sandals,2000,2026-04-23
+SKU-0032,BRD-16,CarryEdge,Accessories,Wallet,CarryEdge Wallet,2400,2026-07-20
+SKU-0033,BRD-11,AuraGlow,Beauty,Perfume,AuraGlow Perfume,6750,2026-05-18
+SKU-0034,BRD-02,KoraStudio,Apparel,Jeans,KoraStudio Jeans,7950,2026-03-04
+SKU-0035,BRD-11,AuraGlow,Beauty,Serum,AuraGlow Serum,5600,2026-04-13
+SKU-0036,BRD-18,BlinkBits,Accessories,Watch,BlinkBits Watch,600,2026-04-04
+SKU-0037,BRD-18,BlinkBits,Accessories,Belt,BlinkBits Belt,400,2026-02-11
+SKU-0038,BRD-15,BrassAndCo,Accessories,Handbag,BrassAndCo Handbag,2300,2026-02-25
+SKU-0039,BRD-17,TickTheory,Accessories,Watch,TickTheory Watch,6050,2026-06-19
+SKU-0040,BRD-03,ThreadLoom,Apparel,Jeans,ThreadLoom Jeans,750,2026-07-26
+SKU-0041,BRD-18,BlinkBits,Accessories,Sunglasses,BlinkBits Sunglasses,700,2026-04-03
+SKU-0042,BRD-08,SoleCraft,Footwear,Running Shoes,SoleCraft Running Shoes,1500,2026-01-22
+SKU-0043,BRD-07,StrideLab,Footwear,Sneakers,StrideLab Sneakers,2450,2025-12-30
+SKU-0044,BRD-14,LuxeTint,Beauty,Perfume,LuxeTint Perfume,3800,2026-04-20
+SKU-0045,BRD-13,DewDrop,Beauty,Serum,DewDrop Serum,1050,2026-05-02
+SKU-0046,BRD-17,TickTheory,Accessories,Handbag,TickTheory Handbag,6400,2026-06-29
+SKU-0047,BRD-09,CloudStep,Footwear,Heels,CloudStep Heels,500,2026-03-27
+SKU-0048,BRD-05,IndigoNest,Apparel,Dress,IndigoNest Dress,2000,2026-06-10
+SKU-0049,BRD-11,AuraGlow,Beauty,Lipstick,AuraGlow Lipstick,8800,2025-12-29
+SKU-0050,BRD-07,StrideLab,Footwear,Sneakers,StrideLab Sneakers,3000,2026-09-17
+SKU-0051,BRD-07,StrideLab,Footwear,Running Shoes,StrideLab Running Shoes,3350,2026-06-30
+SKU-0052,BRD-09,CloudStep,Footwear,Loafers,CloudStep Loafers,950,2026-09-19
+SKU-0053,BRD-05,IndigoNest,Apparel,Jacket,IndigoNest Jacket,1400,2026-07-06
+SKU-0054,BRD-15,BrassAndCo,Accessories,Wallet,BrassAndCo Wallet,2100,2026-02-22
+SKU-0055,BRD-02,KoraStudio,Apparel,Kurta Set,KoraStudio Kurta Set,6100,2026-08-30
+SKU-0056,BRD-03,ThreadLoom,Apparel,T-Shirt,ThreadLoom T-Shirt,900,2026-02-01
+SKU-0057,BRD-13,DewDrop,Beauty,Lipstick,DewDrop Lipstick,950,2026-05-25
+SKU-0058,BRD-10,PeakWalk,Footwear,Sneakers,PeakWalk Sneakers,6200,2026-08-16
+SKU-0059,BRD-01,VelvetKnot,Apparel,Jacket,VelvetKnot Jacket,3350,2026-07-06
+SKU-0060,BRD-12,PureBotanica,Beauty,Moisturizer,PureBotanica Moisturizer,1450,2026-06-09
+SKU-0061,BRD-03,ThreadLoom,Apparel,Jeans,ThreadLoom Jeans,450,2026-06-15
+SKU-0062,BRD-12,PureBotanica,Beauty,Serum,PureBotanica Serum,2150,2026-04-06
+SKU-0063,BRD-15,BrassAndCo,Accessories,Handbag,BrassAndCo Handbag,1250,2026-04-30
+SKU-0064,BRD-04,AetherWear,Apparel,Dress,AetherWear Dress,2000,2026-01-15
+SKU-0065,BRD-13,DewDrop,Beauty,Serum,DewDrop Serum,500,2026-05-28
+SKU-0066,BRD-15,BrassAndCo,Accessories,Handbag,BrassAndCo Handbag,1450,2026-09-06
+SKU-0067,BRD-18,BlinkBits,Accessories,Wallet,BlinkBits Wallet,700,2026-03-17
+SKU-0068,BRD-12,PureBotanica,Beauty,Moisturizer,PureBotanica Moisturizer,1450,2025-12-09
+SKU-0069,BRD-03,ThreadLoom,Apparel,Saree,ThreadLoom Saree,700,2026-04-26
+SKU-0070,BRD-09,CloudStep,Footwear,Sandals,CloudStep Sandals,450,2025-12-27
+SKU-0071,BRD-05,IndigoNest,Apparel,T-Shirt,IndigoNest T-Shirt,2000,2026-04-29
+SKU-0072,BRD-08,SoleCraft,Footwear,Running Shoes,SoleCraft Running Shoes,1250,2026-05-23
+SKU-0073,BRD-10,PeakWalk,Footwear,Heels,PeakWalk Heels,8000,2026-02-21
+SKU-0074,BRD-18,BlinkBits,Accessories,Watch,BlinkBits Watch,800,2026-05-08
+SKU-0075,BRD-16,CarryEdge,Accessories,Wallet,CarryEdge Wallet,2850,2025-12-09
+SKU-0076,BRD-07,StrideLab,Footwear,Running Shoes,StrideLab Running Shoes,2200,2026-08-28
+SKU-0077,BRD-10,PeakWalk,Footwear,Sneakers,PeakWalk Sneakers,5350,2026-05-18
+SKU-0078,BRD-06,UrbanSutra,Apparel,Kurta Set,UrbanSutra Kurta Set,850,2026-06-22
+SKU-0079,BRD-03,ThreadLoom,Apparel,Dress,ThreadLoom Dress,550,2026-06-18
+SKU-0080,BRD-14,LuxeTint,Beauty,Perfume,LuxeTint Perfume,4350,2026-07-21
+SKU-0081,BRD-06,UrbanSutra,Apparel,Kurta Set,UrbanSutra Kurta Set,850,2026-09-03
+SKU-0082,BRD-18,BlinkBits,Accessories,Watch,BlinkBits Watch,550,2025-12-14
+SKU-0083,BRD-03,ThreadLoom,Apparel,Jeans,ThreadLoom Jeans,800,2026-03-24
+SKU-0084,BRD-06,UrbanSutra,Apparel,Jacket,UrbanSutra Jacket,700,2026-08-02
+SKU-0085,BRD-18,BlinkBits,Accessories,Watch,BlinkBits Watch,550,2026-09-14
+SKU-0086,BRD-12,PureBotanica,Beauty,Lipstick,PureBotanica Lipstick,1950,2026-05-06
+SKU-0087,BRD-17,TickTheory,Accessories,Watch,TickTheory Watch,8950,2026-09-09
+SKU-0088,BRD-04,AetherWear,Apparel,Kurta Set,AetherWear Kurta Set,1800,2025-12-16
+SKU-0089,BRD-06,UrbanSutra,Apparel,T-Shirt,UrbanSutra T-Shirt,1100,2026-09-26
+SKU-0090,BRD-03,ThreadLoom,Apparel,Saree,ThreadLoom Saree,450,2026-07-15
+SKU-0091,BRD-16,CarryEdge,Accessories,Belt,CarryEdge Belt,2700,2026-08-28
+SKU-0092,BRD-03,ThreadLoom,Apparel,Jeans,ThreadLoom Jeans,750,2026-03-07
+SKU-0093,BRD-01,VelvetKnot,Apparel,Jacket,VelvetKnot Jacket,2950,2026-06-19
+SKU-0094,BRD-08,SoleCraft,Footwear,Loafers,SoleCraft Loafers,2350,2025-12-31
+SKU-0095,BRD-14,LuxeTint,Beauty,Perfume,LuxeTint Perfume,3050,2026-02-19
+SKU-0096,BRD-01,VelvetKnot,Apparel,Saree,VelvetKnot Saree,4400,2026-02-13
+SKU-0097,BRD-01,VelvetKnot,Apparel,Kurta Set,VelvetKnot Kurta Set,2350,2026-08-09
+SKU-0098,BRD-17,TickTheory,Accessories,Handbag,TickTheory Handbag,7700,2026-01-25
+SKU-0099,BRD-07,StrideLab,Footwear,Heels,StrideLab Heels,3850,2026-08-22
+SKU-0100,BRD-01,VelvetKnot,Apparel,Dress,VelvetKnot Dress,2850,2026-03-06
+SKU-0101,BRD-18,BlinkBits,Accessories,Sunglasses,BlinkBits Sunglasses,600,2026-09-20
+SKU-0102,BRD-09,CloudStep,Footwear,Heels,CloudStep Heels,700,2026-01-15
+SKU-0103,BRD-17,TickTheory,Accessories,Handbag,TickTheory Handbag,4700,2026-02-09
+SKU-0104,BRD-06,UrbanSutra,Apparel,Kurta Set,UrbanSutra Kurta Set,400,2026-06-24
+SKU-0105,BRD-18,BlinkBits,Accessories,Handbag,BlinkBits Handbag,600,2026-05-03
+SKU-0106,BRD-17,TickTheory,Accessories,Sunglasses,TickTheory Sunglasses,7800,2026-05-26
+SKU-0107,BRD-08,SoleCraft,Footwear,Sneakers,SoleCraft Sneakers,2300,2026-08-01
+SKU-0108,BRD-01,VelvetKnot,Apparel,Jacket,VelvetKnot Jacket,2400,2026-07-12
+SKU-0109,BRD-15,BrassAndCo,Accessories,Handbag,BrassAndCo Handbag,1650,2026-01-09
+SKU-0110,BRD-11,AuraGlow,Beauty,Sunscreen,AuraGlow Sunscreen,4200,2026-04-01
+SKU-0111,BRD-18,BlinkBits,Accessories,Watch,BlinkBits Watch,500,2026-04-28
+SKU-0112,BRD-10,PeakWalk,Footwear,Sandals,PeakWalk Sandals,5450,2026-09-15
+SKU-0113,BRD-10,PeakWalk,Footwear,Loafers,PeakWalk Loafers,8800,2026-09-06
+SKU-0114,BRD-09,CloudStep,Footwear,Sneakers,CloudStep Sneakers,800,2026-05-18
+SKU-0115,BRD-03,ThreadLoom,Apparel,Jeans,ThreadLoom Jeans,1000,2026-01-03
+SKU-0116,BRD-14,LuxeTint,Beauty,Serum,LuxeTint Serum,3900,2026-04-07
+SKU-0117,BRD-01,VelvetKnot,Apparel,Saree,VelvetKnot Saree,2600,2026-05-30
+SKU-0118,BRD-04,AetherWear,Apparel,Saree,AetherWear Saree,2100,2026-08-01
+SKU-0119,BRD-08,SoleCraft,Footwear,Heels,SoleCraft Heels,1950,2026-07-26
+SKU-0120,BRD-16,CarryEdge,Accessories,Handbag,CarryEdge Handbag,3750,2026-01-04
+SKU-0121,BRD-06,UrbanSutra,Apparel,Jacket,UrbanSutra Jacket,550,2026-07-30
+SKU-0122,BRD-09,CloudStep,Footwear,Loafers,CloudStep Loafers,650,2026-05-11
+SKU-0123,BRD-14,LuxeTint,Beauty,Perfume,LuxeTint Perfume,4350,2026-08-20
+SKU-0124,BRD-14,LuxeTint,Beauty,Perfume,LuxeTint Perfume,2850,2026-04-05
+SKU-0125,BRD-03,ThreadLoom,Apparel,T-Shirt,ThreadLoom T-Shirt,1050,2026-04-09
+SKU-0126,BRD-03,ThreadLoom,Apparel,Jeans,ThreadLoom Jeans,1050,2026-08-20
+SKU-0127,BRD-05,IndigoNest,Apparel,T-Shirt,IndigoNest T-Shirt,1800,2026-02-15
+SKU-0128,BRD-05,IndigoNest,Apparel,Dress,IndigoNest Dress,2500,2026-07-14
+SKU-0129,BRD-16,CarryEdge,Accessories,Belt,CarryEdge Belt,4400,2026-01-03
+SKU-0130,BRD-16,CarryEdge,Accessories,Handbag,CarryEdge Handbag,3300,2026-05-30
+SKU-0131,BRD-07,StrideLab,Footwear,Sneakers,StrideLab Sneakers,2650,2026-08-07
+SKU-0132,BRD-06,UrbanSutra,Apparel,Dress,UrbanSutra Dress,1050,2026-01-15
+SKU-0133,BRD-17,TickTheory,Accessories,Belt,TickTheory Belt,6900,2026-01-21
+SKU-0134,BRD-03,ThreadLoom,Apparel,Dress,ThreadLoom Dress,800,2026-01-18
+SKU-0135,BRD-09,CloudStep,Footwear,Sneakers,CloudStep Sneakers,800,2025-12-09
+SKU-0136,BRD-13,DewDrop,Beauty,Serum,DewDrop Serum,550,2026-01-24
+SKU-0137,BRD-15,BrassAndCo,Accessories,Handbag,BrassAndCo Handbag,1650,2026-05-29
+SKU-0138,BRD-10,PeakWalk,Footwear,Sandals,PeakWalk Sandals,8000,2026-03-31
+SKU-0139,BRD-15,BrassAndCo,Accessories,Watch,BrassAndCo Watch,2500,2026-05-03
+SKU-0140,BRD-14,LuxeTint,Beauty,Sunscreen,LuxeTint Sunscreen,4000,2026-08-15
+SKU-0141,BRD-10,PeakWalk,Footwear,Sneakers,PeakWalk Sneakers,6350,2026-01-26
+SKU-0142,BRD-17,TickTheory,Accessories,Watch,TickTheory Watch,5000,2026-02-15
+SKU-0143,BRD-12,PureBotanica,Beauty,Moisturizer,PureBotanica Moisturizer,2400,2026-04-06
+SKU-0144,BRD-06,UrbanSutra,Apparel,Kurta Set,UrbanSutra Kurta Set,400,2026-03-25
+SKU-0145,BRD-17,TickTheory,Accessories,Wallet,TickTheory Wallet,8450,2026-01-02
+SKU-0146,BRD-02,KoraStudio,Apparel,Saree,KoraStudio Saree,4350,2025-12-18
+SKU-0147,BRD-08,SoleCraft,Footwear,Running Shoes,SoleCraft Running Shoes,2050,2026-01-01
+SKU-0148,BRD-16,CarryEdge,Accessories,Belt,CarryEdge Belt,4050,2026-08-30
+SKU-0149,BRD-05,IndigoNest,Apparel,Saree,IndigoNest Saree,1500,2026-07-31
+SKU-0150,BRD-11,AuraGlow,Beauty,Perfume,AuraGlow Perfume,7050,2026-06-13
+SKU-0151,BRD-12,PureBotanica,Beauty,Perfume,PureBotanica Perfume,2100,2026-01-12
+SKU-0152,BRD-15,BrassAndCo,Accessories,Wallet,BrassAndCo Wallet,1500,2026-05-06
+SKU-0153,BRD-18,BlinkBits,Accessories,Belt,BlinkBits Belt,1000,2026-04-20
+SKU-0154,BRD-15,BrassAndCo,Accessories,Watch,BrassAndCo Watch,2050,2026-06-12
+SKU-0155,BRD-05,IndigoNest,Apparel,Dress,IndigoNest Dress,1100,2026-01-13
+SKU-0156,BRD-08,SoleCraft,Footwear,Heels,SoleCraft Heels,1250,2026-04-07
+SKU-0157,BRD-11,AuraGlow,Beauty,Lipstick,AuraGlow Lipstick,5550,2026-03-23
+SKU-0158,BRD-10,PeakWalk,Footwear,Loafers,PeakWalk Loafers,7650,2026-03-11
+SKU-0159,BRD-08,SoleCraft,Footwear,Loafers,SoleCraft Loafers,1250,2026-06-26
+SKU-0160,BRD-05,IndigoNest,Apparel,Dress,IndigoNest Dress,2200,2026-09-13
+SKU-0161,BRD-13,DewDrop,Beauty,Sunscreen,DewDrop Sunscreen,1000,2026-04-26
+SKU-0162,BRD-14,LuxeTint,Beauty,Lipstick,LuxeTint Lipstick,3250,2026-05-12
+SKU-0163,BRD-18,BlinkBits,Accessories,Belt,BlinkBits Belt,750,2026-06-16
+SKU-0164,BRD-04,AetherWear,Apparel,Jacket,AetherWear Jacket,1850,2026-05-11
+SKU-0165,BRD-14,LuxeTint,Beauty,Perfume,LuxeTint Perfume,2350,2026-02-27
+SKU-0166,BRD-04,AetherWear,Apparel,Jacket,AetherWear Jacket,1050,2026-02-01
+SKU-0167,BRD-11,AuraGlow,Beauty,Perfume,AuraGlow Perfume,6400,2026-08-18
+SKU-0168,BRD-17,TickTheory,Accessories,Handbag,TickTheory Handbag,8750,2026-06-05
+SKU-0169,BRD-12,PureBotanica,Beauty,Serum,PureBotanica Serum,1950,2026-07-08
+SKU-0170,BRD-11,AuraGlow,Beauty,Serum,AuraGlow Serum,6500,2026-09-09
+SKU-0171,BRD-14,LuxeTint,Beauty,Serum,LuxeTint Serum,4400,2026-09-16
+SKU-0172,BRD-04,AetherWear,Apparel,Jacket,AetherWear Jacket,1600,2026-05-30
+SKU-0173,BRD-09,CloudStep,Footwear,Sandals,CloudStep Sandals,1100,2026-07-29
+SKU-0174,BRD-17,TickTheory,Accessories,Belt,TickTheory Belt,4250,2026-02-17
+SKU-0175,BRD-13,DewDrop,Beauty,Moisturizer,DewDrop Moisturizer,450,2025-12-31
+SKU-0176,BRD-10,PeakWalk,Footwear,Sandals,PeakWalk Sandals,4650,2026-01-23
+SKU-0177,BRD-03,ThreadLoom,Apparel,Jeans,ThreadLoom Jeans,400,2026-05-23
+SKU-0178,BRD-09,CloudStep,Footwear,Heels,CloudStep Heels,900,2026-05-08
+SKU-0179,BRD-14,LuxeTint,Beauty,Perfume,LuxeTint Perfume,4300,2026-07-30
+SKU-0180,BRD-10,PeakWalk,Footwear,Heels,PeakWalk Heels,5000,2026-05-31
+SKU-0181,BRD-03,ThreadLoom,Apparel,Saree,ThreadLoom Saree,1000,2026-01-07
+SKU-0182,BRD-15,BrassAndCo,Accessories,Handbag,BrassAndCo Handbag,2100,2025-12-29
+SKU-0183,BRD-09,CloudStep,Footwear,Sandals,CloudStep Sandals,900,2026-04-07
+SKU-0184,BRD-17,TickTheory,Accessories,Sunglasses,TickTheory Sunglasses,4900,2026-06-22
+SKU-0185,BRD-14,LuxeTint,Beauty,Lipstick,LuxeTint Lipstick,3900,2026-08-29
+SKU-0186,BRD-15,BrassAndCo,Accessories,Sunglasses,BrassAndCo Sunglasses,1950,2026-02-22
+SKU-0187,BRD-15,BrassAndCo,Accessories,Watch,BrassAndCo Watch,1800,2026-03-07
+SKU-0188,BRD-06,UrbanSutra,Apparel,Kurta Set,UrbanSutra Kurta Set,1050,2026-01-16
+SKU-0189,BRD-02,KoraStudio,Apparel,Saree,KoraStudio Saree,6700,2026-04-13
+SKU-0190,BRD-14,LuxeTint,Beauty,Lipstick,LuxeTint Lipstick,2500,2026-07-09
+SKU-0191,BRD-04,AetherWear,Apparel,Jeans,AetherWear Jeans,2400,2026-09-09
+SKU-0192,BRD-07,StrideLab,Footwear,Sandals,StrideLab Sandals,3600,2026-04-25
+SKU-0193,BRD-03,ThreadLoom,Apparel,T-Shirt,ThreadLoom T-Shirt,850,2026-09-24
+SKU-0194,BRD-01,VelvetKnot,Apparel,Jacket,VelvetKnot Jacket,4150,2026-09-14
+SKU-0195,BRD-08,SoleCraft,Footwear,Sneakers,SoleCraft Sneakers,1400,2026-08-15
+SKU-0196,BRD-16,CarryEdge,Accessories,Sunglasses,CarryEdge Sunglasses,2500,2026-01-08
+SKU-0197,BRD-09,CloudStep,Footwear,Heels,CloudStep Heels,400,2026-06-26
+SKU-0198,BRD-10,PeakWalk,Footwear,Sneakers,PeakWalk Sneakers,4300,2026-04-18
+SKU-0199,BRD-14,LuxeTint,Beauty,Sunscreen,LuxeTint Sunscreen,3200,2026-03-01
+SKU-0200,BRD-18,BlinkBits,Accessories,Wallet,BlinkBits Wallet,600,2026-04-14
+SKU-0201,BRD-01,VelvetKnot,Apparel,Dress,VelvetKnot Dress,3400,2026-09-04
+SKU-0202,BRD-14,LuxeTint,Beauty,Perfume,LuxeTint Perfume,3450,2026-01-05
+SKU-0203,BRD-08,SoleCraft,Footwear,Running Shoes,SoleCraft Running Shoes,1050,2026-08-23
+SKU-0204,BRD-13,DewDrop,Beauty,Lipstick,DewDrop Lipstick,950,2026-08-11
+SKU-0205,BRD-01,VelvetKnot,Apparel,Kurta Set,VelvetKnot Kurta Set,3750,2026-09-28
+SKU-0206,BRD-01,VelvetKnot,Apparel,Jeans,VelvetKnot Jeans,2500,2026-06-16
+SKU-0207,BRD-12,PureBotanica,Beauty,Serum,PureBotanica Serum,2000,2026-08-29
+SKU-0208,BRD-16,CarryEdge,Accessories,Handbag,CarryEdge Handbag,2750,2026-02-13
+SKU-0209,BRD-09,CloudStep,Footwear,Sneakers,CloudStep Sneakers,1000,2026-07-24
+SKU-0210,BRD-15,BrassAndCo,Accessories,Handbag,BrassAndCo Handbag,1000,2026-09-02
+SKU-0211,BRD-06,UrbanSutra,Apparel,Jeans,UrbanSutra Jeans,1050,2025-12-13
+SKU-0212,BRD-01,VelvetKnot,Apparel,Kurta Set,VelvetKnot Kurta Set,2550,2025-12-18
+SKU-0213,BRD-15,BrassAndCo,Accessories,Sunglasses,BrassAndCo Sunglasses,2450,2026-07-31
+SKU-0214,BRD-18,BlinkBits,Accessories,Watch,BlinkBits Watch,600,2026-08-14
+SKU-0215,BRD-05,IndigoNest,Apparel,Kurta Set,IndigoNest Kurta Set,2000,2026-07-31
+SKU-0216,BRD-18,BlinkBits,Accessories,Belt,BlinkBits Belt,500,2026-07-22
+SKU-0217,BRD-16,CarryEdge,Accessories,Sunglasses,CarryEdge Sunglasses,4100,2026-08-11
+SKU-0218,BRD-09,CloudStep,Footwear,Sneakers,CloudStep Sneakers,700,2026-02-01
+SKU-0219,BRD-03,ThreadLoom,Apparel,Kurta Set,ThreadLoom Kurta Set,900,2026-05-03
+SKU-0220,BRD-10,PeakWalk,Footwear,Sandals,PeakWalk Sandals,6650,2026-06-10
+SKU-0221,BRD-02,KoraStudio,Apparel,Saree,KoraStudio Saree,6150,2026-01-18
+SKU-0222,BRD-15,BrassAndCo,Accessories,Sunglasses,BrassAndCo Sunglasses,1100,2026-01-29
+SKU-0223,BRD-01,VelvetKnot,Apparel,Dress,VelvetKnot Dress,2450,2026-07-03
+SKU-0224,BRD-10,PeakWalk,Footwear,Running Shoes,PeakWalk Running Shoes,7700,2026-06-04
+SKU-0225,BRD-10,PeakWalk,Footwear,Sneakers,PeakWalk Sneakers,4150,2026-06-05
+SKU-0226,BRD-01,VelvetKnot,Apparel,Kurta Set,VelvetKnot Kurta Set,2700,2026-08-25
+SKU-0227,BRD-09,CloudStep,Footwear,Sandals,CloudStep Sandals,700,2026-01-23
+SKU-0228,BRD-07,StrideLab,Footwear,Sneakers,StrideLab Sneakers,3950,2026-01-27
+SKU-0229,BRD-07,StrideLab,Footwear,Running Shoes,StrideLab Running Shoes,3550,2026-04-19
+SKU-0230,BRD-10,PeakWalk,Footwear,Sandals,PeakWalk Sandals,5100,2026-06-11
+SKU-0231,BRD-16,CarryEdge,Accessories,Wallet,CarryEdge Wallet,3250,2026-01-15
+SKU-0232,BRD-05,IndigoNest,Apparel,Saree,IndigoNest Saree,1800,2026-03-03
+SKU-0233,BRD-08,SoleCraft,Footwear,Heels,SoleCraft Heels,1800,2026-06-30
+SKU-0234,BRD-05,IndigoNest,Apparel,Jeans,IndigoNest Jeans,1650,2026-09-11
+SKU-0235,BRD-03,ThreadLoom,Apparel,Kurta Set,ThreadLoom Kurta Set,700,2026-05-04
+SKU-0236,BRD-13,DewDrop,Beauty,Moisturizer,DewDrop Moisturizer,1050,2026-04-24
+SKU-0237,BRD-03,ThreadLoom,Apparel,Kurta Set,ThreadLoom Kurta Set,1100,2026-01-12
+SKU-0238,BRD-18,BlinkBits,Accessories,Watch,BlinkBits Watch,450,2026-03-04
+SKU-0239,BRD-12,PureBotanica,Beauty,Moisturizer,PureBotanica Moisturizer,2200,2026-06-04
+SKU-0240,BRD-08,SoleCraft,Footwear,Sandals,SoleCraft Sandals,2450,2026-04-05
+SKU-0241,BRD-03,ThreadLoom,Apparel,T-Shirt,ThreadLoom T-Shirt,1000,2026-02-06
+SKU-0242,BRD-18,BlinkBits,Accessories,Wallet,BlinkBits Wallet,800,2026-03-08
+SKU-0243,BRD-17,TickTheory,Accessories,Handbag,TickTheory Handbag,5350,2026-04-07
+SKU-0244,BRD-09,CloudStep,Footwear,Heels,CloudStep Heels,500,2026-02-08
+SKU-0245,BRD-02,KoraStudio,Apparel,Jeans,KoraStudio Jeans,5600,2026-05-21
+SKU-0246,BRD-11,AuraGlow,Beauty,Perfume,AuraGlow Perfume,6650,2026-06-15
+SKU-0247,BRD-11,AuraGlow,Beauty,Perfume,AuraGlow Perfume,7000,2026-03-07
+SKU-0248,BRD-05,IndigoNest,Apparel,Jacket,IndigoNest Jacket,1500,2026-05-16
+SKU-0249,BRD-04,AetherWear,Apparel,T-Shirt,AetherWear T-Shirt,1800,2026-06-08
+SKU-0250,BRD-10,PeakWalk,Footwear,Loafers,PeakWalk Loafers,8800,2026-05-05
+SKU-0251,BRD-15,BrassAndCo,Accessories,Sunglasses,BrassAndCo Sunglasses,1850,2026-08-25
+SKU-0252,BRD-03,ThreadLoom,Apparel,Saree,ThreadLoom Saree,1000,2026-05-03
+SKU-0253,BRD-14,LuxeTint,Beauty,Moisturizer,LuxeTint Moisturizer,2800,2026-07-30
+SKU-0254,BRD-05,IndigoNest,Apparel,Dress,IndigoNest Dress,1800,2026-08-11
+SKU-0255,BRD-07,StrideLab,Footwear,Heels,StrideLab Heels,2300,2026-01-06
+SKU-0256,BRD-02,KoraStudio,Apparel,Kurta Set,KoraStudio Kurta Set,8300,2026-08-12
+SKU-0257,BRD-15,BrassAndCo,Accessories,Handbag,BrassAndCo Handbag,1100,2026-02-25
+SKU-0258,BRD-11,AuraGlow,Beauty,Lipstick,AuraGlow Lipstick,6350,2026-01-23
+SKU-0259,BRD-14,LuxeTint,Beauty,Lipstick,LuxeTint Lipstick,2350,2026-07-13
+SKU-0260,BRD-17,TickTheory,Accessories,Handbag,TickTheory Handbag,6050,2026-08-08
+SKU-0261,BRD-13,DewDrop,Beauty,Sunscreen,DewDrop Sunscreen,700,2026-03-24
+SKU-0262,BRD-13,DewDrop,Beauty,Serum,DewDrop Serum,550,2026-06-01
+SKU-0263,BRD-13,DewDrop,Beauty,Serum,DewDrop Serum,750,2026-03-22
+SKU-0264,BRD-10,PeakWalk,Footwear,Running Shoes,PeakWalk Running Shoes,4200,2026-09-27
+SKU-0265,BRD-09,CloudStep,Footwear,Sandals,CloudStep Sandals,700,2026-03-06
+SKU-0266,BRD-14,LuxeTint,Beauty,Perfume,LuxeTint Perfume,2550,2026-07-02
+SKU-0267,BRD-14,LuxeTint,Beauty,Lipstick,LuxeTint Lipstick,4350,2026-06-13
+SKU-0268,BRD-07,StrideLab,Footwear,Sneakers,StrideLab Sneakers,3750,2026-02-03
+SKU-0269,BRD-14,LuxeTint,Beauty,Moisturizer,LuxeTint Moisturizer,3250,2026-01-21
+SKU-0270,BRD-13,DewDrop,Beauty,Serum,DewDrop Serum,700,2026-08-10
+SKU-0271,BRD-17,TickTheory,Accessories,Belt,TickTheory Belt,8800,2026-05-18
+SKU-0272,BRD-04,AetherWear,Apparel,Saree,AetherWear Saree,2200,2026-09-26
+SKU-0273,BRD-12,PureBotanica,Beauty,Serum,PureBotanica Serum,1750,2026-04-16
+SKU-0274,BRD-16,CarryEdge,Accessories,Watch,CarryEdge Watch,2950,2025-12-27
+SKU-0275,BRD-16,CarryEdge,Accessories,Sunglasses,CarryEdge Sunglasses,2300,2026-04-12
+SKU-0276,BRD-09,CloudStep,Footwear,Heels,CloudStep Heels,1050,2026-01-17
+SKU-0277,BRD-06,UrbanSutra,Apparel,Dress,UrbanSutra Dress,550,2026-09-01
+SKU-0278,BRD-17,TickTheory,Accessories,Handbag,TickTheory Handbag,7100,2026-02-10
+SKU-0279,BRD-04,AetherWear,Apparel,Dress,AetherWear Dress,1300,2026-04-29
+SKU-0280,BRD-18,BlinkBits,Accessories,Wallet,BlinkBits Wallet,900,2026-04-29
+SKU-0281,BRD-01,VelvetKnot,Apparel,Kurta Set,VelvetKnot Kurta Set,2800,2026-02-14
+SKU-0282,BRD-16,CarryEdge,Accessories,Belt,CarryEdge Belt,4150,2026-06-12
+SKU-0283,BRD-11,AuraGlow,Beauty,Perfume,AuraGlow Perfume,5900,2026-06-22
+SKU-0284,BRD-15,BrassAndCo,Accessories,Sunglasses,BrassAndCo Sunglasses,1900,2025-12-20
+SKU-0285,BRD-14,LuxeTint,Beauty,Lipstick,LuxeTint Lipstick,3900,2026-05-13
+SKU-0286,BRD-16,CarryEdge,Accessories,Watch,CarryEdge Watch,4350,2026-08-13
+SKU-0287,BRD-06,UrbanSutra,Apparel,T-Shirt,UrbanSutra T-Shirt,750,2026-07-21
+SKU-0288,BRD-13,DewDrop,Beauty,Sunscreen,DewDrop Sunscreen,650,2026-05-03
+SKU-0289,BRD-08,SoleCraft,Footwear,Running Shoes,SoleCraft Running Shoes,1450,2026-05-28
+SKU-0290,BRD-03,ThreadLoom,Apparel,Saree,ThreadLoom Saree,650,2026-03-15
+SKU-0291,BRD-11,AuraGlow,Beauty,Moisturizer,AuraGlow Moisturizer,8200,2026-05-11
+SKU-0292,BRD-10,PeakWalk,Footwear,Sneakers,PeakWalk Sneakers,3900,2026-04-01
+SKU-0293,BRD-18,BlinkBits,Accessories,Belt,BlinkBits Belt,850,2026-06-10
+SKU-0294,BRD-08,SoleCraft,Footwear,Sneakers,SoleCraft Sneakers,1000,2026-03-14
+SKU-0295,BRD-06,UrbanSutra,Apparel,Dress,UrbanSutra Dress,600,2025-12-10
+SKU-0296,BRD-11,AuraGlow,Beauty,Sunscreen,AuraGlow Sunscreen,7400,2026-04-16
+SKU-0297,BRD-08,SoleCraft,Footwear,Loafers,SoleCraft Loafers,1200,2026-05-31
+SKU-0298,BRD-11,AuraGlow,Beauty,Serum,AuraGlow Serum,5950,2026-02-24
+SKU-0299,BRD-04,AetherWear,Apparel,Jacket,AetherWear Jacket,1800,2026-06-11
+SKU-0300,BRD-13,DewDrop,Beauty,Sunscreen,DewDrop Sunscreen,950,2026-06-07
+SKU-0301,BRD-16,CarryEdge,Accessories,Wallet,CarryEdge Wallet,4450,2026-07-19
+SKU-0302,BRD-12,PureBotanica,Beauty,Sunscreen,PureBotanica Sunscreen,1750,2026-07-07
+SKU-0303,BRD-06,UrbanSutra,Apparel,Saree,UrbanSutra Saree,850,2026-07-25
+SKU-0304,BRD-09,CloudStep,Footwear,Running Shoes,CloudStep Running Shoes,450,2026-01-06
+SKU-0305,BRD-10,PeakWalk,Footwear,Sandals,PeakWalk Sandals,8000,2026-04-14
+SKU-0306,BRD-12,PureBotanica,Beauty,Moisturizer,PureBotanica Moisturizer,2450,2026-06-17
+SKU-0307,BRD-08,SoleCraft,Footwear,Running Shoes,SoleCraft Running Shoes,1150,2026-09-24
+SKU-0308,BRD-03,ThreadLoom,Apparel,Dress,ThreadLoom Dress,950,2026-07-11
+SKU-0309,BRD-18,BlinkBits,Accessories,Sunglasses,BlinkBits Sunglasses,850,2026-03-16
+SKU-0310,BRD-01,VelvetKnot,Apparel,Kurta Set,VelvetKnot Kurta Set,2900,2025-12-15
+SKU-0311,BRD-10,PeakWalk,Footwear,Sandals,PeakWalk Sandals,8800,2026-04-28
+SKU-0312,BRD-16,CarryEdge,Accessories,Belt,CarryEdge Belt,4200,2026-04-21
+SKU-0313,BRD-06,UrbanSutra,Apparel,Saree,UrbanSutra Saree,550,2026-04-05
+SKU-0314,BRD-02,KoraStudio,Apparel,Jacket,KoraStudio Jacket,7200,2025-12-28
+SKU-0315,BRD-04,AetherWear,Apparel,Jeans,AetherWear Jeans,1800,2026-07-31
+SKU-0316,BRD-05,IndigoNest,Apparel,Saree,IndigoNest Saree,1650,2026-08-06
+SKU-0317,BRD-05,IndigoNest,Apparel,Kurta Set,IndigoNest Kurta Set,1100,2026-03-24
+SKU-0318,BRD-18,BlinkBits,Accessories,Handbag,BlinkBits Handbag,650,2026-01-04
+SKU-0319,BRD-17,TickTheory,Accessories,Sunglasses,TickTheory Sunglasses,7750,2026-07-04
+SKU-0320,BRD-12,PureBotanica,Beauty,Perfume,PureBotanica Perfume,1000,2026-08-19

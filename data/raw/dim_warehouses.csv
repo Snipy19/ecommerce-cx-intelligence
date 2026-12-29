@@ -1,0 +1,6 @@
+warehouse_id,warehouse_name,region,hub_tier,lat,lon
+WH-DEL,Delhi NCR Hub,North,Metro,28.6139,77.209
+WH-BOM,Mumbai Bhiwandi Hub,West,Metro,19.2968,73.0631
+WH-BLR,Bengaluru Hoskote Hub,South,Metro,13.0706,77.7982
+WH-CCU,Kolkata Uluberia Hub,East,Metro,22.4707,88.1056
+WH-HYD,Hyderabad Shamshabad Hub,South,Metro,17.2403,78.4294

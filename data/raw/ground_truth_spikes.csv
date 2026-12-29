@@ -1,0 +1,5 @@
+incident_id,incident_name,dimension,entity,primary_intents,start_date,end_date,root_cause,owner
+INC-001,WH-BOM Barcode Mis-Pick Outage,warehouse,WH-BOM,Wrong Item Delivered|Missing Item,2026-08-10,2026-08-24,Faulty barcode scanner on Mumbai warehouse packing lane B caused SKU swaps and omitted add-on items across multiple brands.,Supply Chain Ops — West
+INC-002,VelvetKnot Festive Line Size & Stitching Defect,brand,VelvetKnot,Size / Fit Issue|Damaged / Quality Defect,2026-09-05,2026-09-22,Vendor switched fabric mill for Autumn-Festive batch without updating size chart specs or seam QC checks.,Category & Brand QA
+INC-003,Prepaid Refund Gateway Settlement Delay,intent,PLATFORM,Refund Delay|Payment / Double Charge,2026-10-02,2026-10-09,UPI/card settlement webhook retry bug delayed automated refunds and caused duplicate debit authorizations.,Payments & FinOps
+INC-004,Festive Peak Tier-2/3 Courier SLA Collapse,city_tier,Tier-2|Tier-3,Late Delivery|Return Pickup Failed,2026-10-22,2026-11-05,Diwali volume surge overwhelmed regional 3PL line-haul and reverse-pickup capacity in Tier-2 and Tier-3 hubs.,Logistics & 3PL Partnerships

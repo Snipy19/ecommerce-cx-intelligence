@@ -1,0 +1,194 @@
+[
+  {
+    "policy_id": "POL-01",
+    "intent": "Late Delivery",
+    "title": "Late Delivery & Transit Delay SOP",
+    "sla_target": "First response in 4h (Critical) / 12h (High); carrier trace within 24h",
+    "eligibility": "Orders past promised EDD by >24h qualify for priority hub trace; >72h delay qualifies for Rs 100 goodwill credit or free cancellation.",
+    "checklist": [
+      "Check latest carrier hub scan timestamp and confirm if shipment exceeded EDD.",
+      "Trigger priority line-haul trace with 3PL partner if no scan in >24 hours.",
+      "Offer customer free cancellation with instant prepaid refund if EDD breach >72 hours.",
+      "Share revised realistic ETA and issue Rs 100 goodwill wallet credit for Metro/Tier-2 breaches >72h."
+    ],
+    "recommended_channel": "WhatsApp Proactive Alert + App Chat",
+    "tone": "Empathetic, transparent, proactive with concrete ETA",
+    "reply_template": "We're sorry for the delay on your order {order_id} ({product}). Per our Late Delivery SOP (POL-01), we have raised a priority trace with our courier hub and requested an expedited delivery slot. You will receive a live tracking update within 24 hours; if the delay exceeds 72 hours past your promised date, you may cancel for a full instant refund or accept a goodwill credit. We're closely tracking this until delivered."
+  },
+  {
+    "policy_id": "POL-02",
+    "intent": "Wrong Item Delivered",
+    "title": "Wrong Item / Mis-Pick Resolution SOP",
+    "sla_target": "Resolution within 12h; replacement dispatch or refund upon pickup scan",
+    "eligibility": "Customer shares product + outer barcode photo within 7 days of delivery; no restocking fee.",
+    "checklist": [
+      "Request photo of received item and outer shipping/barcode label.",
+      "Verify SKU-barcode match against warehouse packing log (flag warehouse QA if repeated).",
+      "Schedule priority doorstep reverse pickup (no QC wait penalty for verified mis-picks).",
+      "Dispatch free replacement or initiate full refund immediately upon pickup scan."
+    ],
+    "recommended_channel": "App Chat / Call (for high-value orders)",
+    "tone": "Apologetic, accountable, action-first",
+    "reply_template": "We sincerely apologize for sending the wrong item for order {order_id} ({product}). Under our Mis-Pick Resolution Policy (POL-02), please upload a quick photo of the received item and the outer package barcode label. Once verified, we will prioritize a free doorstep pickup and immediately process either a replacement dispatch or a full refund—no waiting on standard QC cycles."
+  },
+  {
+    "policy_id": "POL-03",
+    "intent": "Refund Delay",
+    "title": "Delayed Refund & ARN Escalation SOP",
+    "sla_target": "Finance check in 6h; provide ARN/UTR reference within 12h",
+    "eligibility": "Prepaid refunds >5 business days post-QC or >3 business days post-cancellation qualify for FinOps escalation and ARN/UTR sharing.",
+    "checklist": [
+      "Verify QC-pass or cancellation timestamp and original payment method.",
+      "Check payment gateway settlement log for stuck webhook or failed transfer.",
+      "Share official bank ARN/UTR reference number with customer so they can track with bank.",
+      "Trigger instant wallet fallback credit if customer opts for immediate resolution."
+    ],
+    "recommended_channel": "WhatsApp / Email (with ARN/UTR receipt)",
+    "tone": "Reassuring, precise, transparent with dates and reference IDs",
+    "reply_template": "We understand how frustrating it is to wait for your refund on order {order_id}. Under our Refund Escalation SOP (POL-03), we are checking the settlement status with our payments team right away and will share your bank ARN/UTR tracking reference within 12 hours. If the bank transfer has stalled, we can also trigger an expedited re-attempt or instant wallet credit—just let us know your preference."
+  },
+  {
+    "policy_id": "POL-04",
+    "intent": "Size / Fit Issue",
+    "title": "Size & Fit Exchange SOP",
+    "sla_target": "Exchange booking in 12h; doorstep swap where serviceable",
+    "eligibility": "Unused items with original tags within 14-day return/exchange window.",
+    "checklist": [
+      "Confirm tags are intact and item is within the 14-day exchange window.",
+      "Check stock availability for preferred alternate size and book doorstep exchange.",
+      "If requested size is out of stock, offer instant refund or alternate style suggestion.",
+      "Log SKU fit feedback (runs small/large) to flag catalog size-chart review."
+    ],
+    "recommended_channel": "App Self-Serve Flow / App Chat",
+    "tone": "Helpful, solution-oriented, friction-free",
+    "reply_template": "Sorry the fit on your {product} (order {order_id}) wasn't right! Per our Size & Fit Policy (POL-04), you can book a free doorstep size exchange within 14 days as long as original tags are intact. If your preferred size is currently out of stock, we can process an easy return and full refund right away. We've also logged your fit feedback to improve this brand's size chart."
+  },
+  {
+    "policy_id": "POL-05",
+    "intent": "Damaged / Quality Defect",
+    "title": "Damaged or Defective Merchandise SOP",
+    "sla_target": "Approve return/replacement within 12h; flag batch QA if >=3 SKU reports/week",
+    "eligibility": "Damage/defect reported with clear photo proof within 7 days of delivery.",
+    "checklist": [
+      "Collect 2 clear photos showing the defect/damage and brand tag.",
+      "Approve free return pickup or instant replacement (waive return shipping).",
+      "For low-value beauty leaks (<Rs 600), consider refund-without-return to cut reverse-logistics cost.",
+      "Escalate SKU batch ID to Brand QA team when defect pattern clusters."
+    ],
+    "recommended_channel": "App Chat / Email",
+    "tone": "Empathetic, quality-committed, decisive",
+    "reply_template": "We're really sorry your {product} (order {order_id}) arrived with a quality issue/damage. Under our Defective Merchandise Policy (POL-05), please share 1–2 quick photos of the defect so we can immediately approve a free replacement or full refund. We are also logging this batch ID with our Quality Assurance team to prevent it from happening again."
+  },
+  {
+    "policy_id": "POL-06",
+    "intent": "Missing Item",
+    "title": "Missing Item & Partial Shipment SOP",
+    "sla_target": "Weight-check investigation in 12h; reship or refund in 24h",
+    "eligibility": "Missing item reported within 48 hours of delivery; package weight & pack-station log verified.",
+    "checklist": [
+      "Verify warehouse pack-station weight vs courier hub weight scan.",
+      "Check if order was split into multiple shipments before declaring item missing.",
+      "Collect outer-box photo showing intact/tampered tape condition.",
+      "Initiate immediate reshipment or full refund for confirmed shortages."
+    ],
+    "recommended_channel": "App Chat / Call",
+    "tone": "Calm, structured, trustworthy",
+    "reply_template": "We're sorry part of your order {order_id} ({product}) appears missing. Per our Partial Shipment Policy (POL-06), we are immediately verifying warehouse pack-weight records and confirming whether your order shipped in multiple parcels. Please share a quick photo of the outer package if available—we will complete verification and initiate a refund or replacement within 24 hours."
+  },
+  {
+    "policy_id": "POL-07",
+    "intent": "Payment / Double Charge",
+    "title": "Payment Failure & Duplicate Debit SOP",
+    "sla_target": "Critical triage in 4h; auto-reversal verification within 24h",
+    "eligibility": "Failed orders or duplicate authorizations confirmed via gateway transaction log.",
+    "checklist": [
+      "Obtain last 4 digits of card/UPI ref ID and exact timestamp of duplicate debit.",
+      "Check payment gateway logs to confirm settlement vs pending authorization hold.",
+      "Auto-reversals for failed UPI settle within 24–48h; cards within 3–5 business days.",
+      "Escalate to FinOps with transaction ID if duplicate capture is confirmed."
+    ],
+    "recommended_channel": "Call / Priority App Chat",
+    "tone": "Urgent, calm, financially reassuring",
+    "reply_template": "We understand duplicate or failed payment debits are stressful—this is marked high priority for order {order_id}. Under our Payment Reconciliation SOP (POL-07), pending debits on failed checkouts usually auto-reverse within 24–48 hours (UPI) or 3–5 business days (cards). Please confirm your UPI/bank reference ID so our FinOps team can verify the gateway log and push an immediate reversal if captured."
+  },
+  {
+    "policy_id": "POL-08",
+    "intent": "Return Pickup Failed",
+    "title": "Failed Reverse Pickup Recovery SOP",
+    "sla_target": "Rebook priority pickup in 12h; auto-extend return window by 7 days",
+    "eligibility": "After 2+ failed carrier attempts or false 'customer unavailable' scans, extend return window automatically.",
+    "checklist": [
+      "Confirm customer availability window and exact landmark/phone number.",
+      "Automatically extend return window by 7 days so customer is not penalized.",
+      "Assign backup courier partner if primary 3PL failed twice.",
+      "Send SMS/WhatsApp confirmation with pickup OTP and agent contact window."
+    ],
+    "recommended_channel": "WhatsApp / SMS + App Chat",
+    "tone": "Apologetic, convenient, proactive",
+    "reply_template": "Sorry for the repeated pickup trouble on order {order_id} ({product})! Per our Pickup Recovery SOP (POL-08), we have automatically extended your return window by 7 days so you won't lose eligibility, and scheduled a prioritized pickup slot with confirmed OTP alerts. Please confirm your preferred time slot and landmark so our partner reaches you without fail."
+  },
+  {
+    "policy_id": "POL-09",
+    "intent": "Order Cancellation Issue",
+    "title": "Order Cancellation & Pre-Dispatch Intercept SOP",
+    "sla_target": "Attempt warehouse intercept within 4h before handover",
+    "eligibility": "Orders in Confirmed/Packed status qualify for cancel/intercept; shipped orders may be refused at doorstep for full refund.",
+    "checklist": [
+      "Check live WMS state (`Confirmed`, `Packed`, `Manifested`, `Dispatched`).",
+      "If `Confirmed`/`Packed`, cancel immediately and release prepaid refund.",
+      "If `Dispatched`, advise doorstep refusal and flag return-to-origin (RTO).",
+      "For seller auto-cancellations, send transparent apology + Rs 100 reorder coupon."
+    ],
+    "recommended_channel": "App Chat / Push Notification",
+    "tone": "Prompt, direct, honest about fulfillment stage",
+    "reply_template": "We've checked the fulfillment status for order {order_id} ({product}). Under our Cancellation Policy (POL-09), orders not yet handed to the courier can be cancelled immediately with a full refund. If the parcel is already dispatched, you can simply refuse it at delivery and your full prepaid refund will trigger automatically once it scans back to our hub."
+  },
+  {
+    "policy_id": "POL-10",
+    "intent": "Coupon / Promo Issue",
+    "title": "Promo Code & Discount Adjustment SOP",
+    "sla_target": "Eligibility check & resolution within 24h",
+    "eligibility": "Verify T&C (min cart value, brand inclusion, single-use cap, payment method); grant goodwill credit only if UI/cart mismatch confirmed.",
+    "checklist": [
+      "Inspect coupon T&C against order SKU, cart subtotal, and payment method.",
+      "Check checkout pricing snapshot for banner/cart mismatch bugs.",
+      "If platform UI error confirmed, credit exact discount difference to wallet.",
+      "If T&C excluded item, explain clearly and suggest qualifying alternative."
+    ],
+    "recommended_channel": "App Chat / Email",
+    "tone": "Clear, fair, concise",
+    "reply_template": "Thank you for flagging the coupon issue on order {order_id}. Under our Promo Policy (POL-10), we are verifying the exact cart eligibility and offer terms (minimum value, brand inclusion, and payment method). If the discount was dropped due to a checkout display mismatch, we'll credit the exact difference straight to your wallet."
+  },
+  {
+    "policy_id": "POL-11",
+    "intent": "Counterfeit / Dispute",
+    "title": "Counterfeit Claim & Formal Dispute Escalation SOP",
+    "sla_target": "Immediate L2 Dispute Desk escalation; 4h initial response",
+    "eligibility": "All counterfeit, chargeback, consumer-forum, or wrongful-QC-rejection disputes go to senior L2 Trust & Safety team.",
+    "checklist": [
+      "Route ticket immediately to L2 Dispute Desk / Trust & Safety queue.",
+      "Request serial/batch code photos, unboxing video if available, and invoice.",
+      "Place temporary hold on seller payout pending authenticity verification.",
+      "Provide written resolution commitment (48–72h) and full refund if claim upheld."
+    ],
+    "recommended_channel": "Email + Senior Agent Callback",
+    "tone": "Serious, neutral, respectful, evidence-based",
+    "reply_template": "Thank you for bringing this serious concern regarding order {order_id} ({product}) to our attention. Under our Authenticity & Dispute Escalation SOP (POL-11), I have escalated your case directly to our senior Trust & Safety Dispute Desk. Please reply with photos of the product label/batch code (and unboxing video if available) so we can complete a thorough review within 48 hours and ensure a fair resolution."
+  },
+  {
+    "policy_id": "POL-12",
+    "intent": "Wallet / Loyalty Query",
+    "title": "Wallet, Credits & Loyalty Points SOP",
+    "sla_target": "Standard resolution within 24h",
+    "eligibility": "Loyalty points vest after the return window closes; promotional credits cannot transfer to bank accounts.",
+    "checklist": [
+      "Inspect wallet/points ledger for pending vs expired vs redeemed entries.",
+      "Explain return-window vesting timeline for new order points.",
+      "Clarify promotional wallet expiry rules vs refundable cash-back credits.",
+      "Re-credit expired goodwill balance once if caused by technical glitch."
+    ],
+    "recommended_channel": "App Chat / Self-Serve FAQ",
+    "tone": "Friendly, informative, crystal clear",
+    "reply_template": "Happy to clarify your wallet and loyalty points query! Per our Loyalty Policy (POL-12), reward points credit automatically once an order's return window closes. Please note that promotional store credits have an expiry window and apply directly at checkout, while refunded cash credits can be used immediately or traced back to source. I'm checking your ledger now to confirm the exact balance."
+  }
+]
