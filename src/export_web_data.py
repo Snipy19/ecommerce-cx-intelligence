@@ -9,6 +9,7 @@ from __future__ import annotations
 import json
 from pathlib import Path
 import joblib
+from plotly.offline import get_plotlyjs
 import numpy as np
 import pandas as pd
 
@@ -71,6 +72,7 @@ def _export_logreg_lite(pipe, top_features: int = 1000) -> dict:
 def export_web_data() -> dict:
     WEB_DATA_DIR.mkdir(parents=True, exist_ok=True)
 
+    (WEB_DATA_DIR / "plotly.min.js").write_text(get_plotlyjs(), encoding="utf-8")
     pulse = pd.read_csv(PROCESSED_DIR / "daily_cx_pulse.csv")
     pareto = pd.read_csv(PROCESSED_DIR / "intent_pareto.csv")
     rca = pd.read_csv(PROCESSED_DIR / "rca_brand_warehouse.csv")
@@ -107,7 +109,7 @@ def export_web_data() -> dict:
         }
 
     # Fill NaN cleanly for strict JSON
-    pulse_clean = pulse.where(pd.notnull(pulse), None)
+    pulse_clean = pulse.astype(object).where(pd.notnull(pulse), None)
     payload = {
         "meta": {
             "title": "VoC, Dispute & Support Triage Intelligence",
@@ -118,7 +120,7 @@ def export_web_data() -> dict:
         "pareto": pareto.to_dict(orient="records"),
         "rca_by_intent": rca_by_intent,
         "funnel": funnel.to_dict(orient="records"),
-        "cohort": cohort.groupby(["city_tier", "customer_segment"], as_index=False)["repeat_contact_pct"].mean().round(2).to_dict(orient="records"),
+        "cohort": cohort.groupby(["city_tier", "customer_segment"], as_index=False)[["repeats", "tickets"]].sum().assign(repeat_contact_pct=lambda rows: 100 * rows.repeats / rows.tickets).round(2).to_dict(orient="records"),
         "agents": agents.to_dict(orient="records"),
         "did": did.to_dict(orient="records"),
         "spikes": spikes.to_dict(orient="records"),
@@ -136,7 +138,7 @@ def export_web_data() -> dict:
         "evidence_packs": evidence_packs,
     }
     data_path = WEB_DATA_DIR / "dashboard_data.json"
-    data_path.write_text(json.dumps(payload, separators=(",", ":"), ensure_ascii=False), encoding="utf-8")
+    data_path.write_text(json.dumps(payload, allow_nan=False, separators=(",", ":"), ensure_ascii=False), encoding="utf-8")
 
     # Export compact trained NLP models for live browser inference on Vercel
     intent_pipe = joblib.load(MODELS_DIR / "intent_model.joblib")
