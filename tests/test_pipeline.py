@@ -162,6 +162,17 @@ def test_excel_powerbi_and_evidence_deliverables():
     assert len(list(EVIDENCE_DIR.glob("*.md"))) == 4
 
 
-def test_no_readme_or_architecture_doc_yet():
-    """Honors user instruction: README and architecture docs deferred to later."""
-    assert not (BASE_DIR / "README.md").exists()
+def test_browser_payload_is_strict_json_and_totals_reconcile():
+    def reject(value):
+        raise ValueError(value)
+
+    data = json.loads((BASE_DIR / "web/data/dashboard_data.json").read_text(encoding="utf-8"),
+                      parse_constant=reject)
+    tickets = pd.read_csv(RAW_DIR / "fact_tickets.csv")
+    assert sum(day["breaches"] for day in data["pulse"]) == tickets.sla_breached.sum()
+    assert sum(day["csat_count"] for day in data["pulse"]) == tickets.csat_score.count()
+    results = data["spike_eval"]
+    assert results["total_est_cost_at_risk_inr"] == sum(
+        incident["est_cost_at_risk_inr"] for incident in results["incidents"]
+    )
+    assert results["strict_alert_match_rate"] <= results["alert_precision_explained"]
