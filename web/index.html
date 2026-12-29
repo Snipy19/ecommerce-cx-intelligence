@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
-  <script src="https://cdn.plot.ly/plotly-2.35.2.min.js" defer></script>
+  <script src="data/plotly.min.js" defer></script>
   <script src="app.js" defer></script>
 </head>
 <body>
@@ -42,7 +42,7 @@
         </button>
         <button class="nav-btn" data-view="ml">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/></svg>
-          Model, Drift &amp; DiD Impact
+          Model, Drift &amp; Simulated Recovery
         </button>
       </nav>
 
@@ -66,7 +66,7 @@
     <div class="main">
       <header class="topbar">
         <div class="topbar-left">
-          <button class="menu-btn" id="menu-btn" aria-label="Toggle menu">Menu</button>
+          <button class="menu-btn" id="menu-btn" aria-controls="sidebar" aria-expanded="true" aria-label="Toggle navigation">Menu</button>
           <div class="breadcrumb">CX Intelligence &nbsp;/&nbsp; <strong id="crumb-label">Executive Overview</strong></div>
         </div>
         <div class="topbar-right">

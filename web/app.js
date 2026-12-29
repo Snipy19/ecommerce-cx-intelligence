@@ -22,7 +22,7 @@ const VIEW_LABELS = {
   copilot: "AI Triage & Copilot",
   spikes: "Incident Spikes & RCA",
   sla: "SLA, Disputes & Comms",
-  ml: "Model, Drift & DiD Impact",
+  ml: "Model, Drift & Simulated Recovery",
 };
 
 const PRESETS = {
@@ -249,10 +249,10 @@ function renderExec(root) {
   const totD = rows.reduce((s, r) => s + r.disputes_count, 0);
   const totDispAmt = rows.reduce((s, r) => s + r.dispute_amount_inr, 0);
   const totCost = rows.reduce((s, r) => s + r.support_cost_inr, 0);
-  const avgSla = rows.reduce((s, r) => s + r.sla_breach_pct, 0) / rows.length;
-  const avgRes = rows.reduce((s, r) => s + r.avg_resolution_hrs, 0) / rows.length;
-  const avgCsat = rows.reduce((s, r) => s + r.avg_csat, 0) / rows.length;
-  const avgRep = rows.reduce((s, r) => s + r.repeat_contact_pct, 0) / rows.length;
+  const avgSla = 100 * rows.reduce((s, r) => s + r.breaches, 0) / Math.max(1, rows.reduce((s, r) => s + r.tickets_count, 0));
+  const avgRes = 1 * rows.reduce((s, r) => s + r.resolution_sum, 0) / Math.max(1, rows.reduce((s, r) => s + r.resolution_count, 0));
+  const avgCsat = 1 * rows.reduce((s, r) => s + r.csat_sum, 0) / Math.max(1, rows.reduce((s, r) => s + r.csat_count, 0));
+  const avgRep = 100 * rows.reduce((s, r) => s + r.repeats, 0) / Math.max(1, rows.reduce((s, r) => s + r.tickets_count, 0));
 
   root.innerHTML = `
     <div class="page-header">
@@ -271,7 +271,7 @@ function renderExec(root) {
     </div>
 
     <div class="kpi-grid">
-      ${kpiCard("Support Tickets", totT.toLocaleString("en-IN"), `${((100 * totT) / Math.max(totO, 1)).toFixed(1)}% contact rate on ${totO.toLocaleString("en-IN")} orders`, "indigo")}
+      ${kpiCard("Support Tickets", totT.toLocaleString("en-IN"), `${((100 * totT) / Math.max(totO, 1)).toFixed(1)} tickets per 100 orders across ${totO.toLocaleString("en-IN")} orders`, "indigo")}
       ${kpiCard("Formal Disputes", totD.toLocaleString("en-IN"), `${fmtINR(totDispAmt)} order exposure`, "crimson")}
       ${kpiCard("Est. Support Cost", fmtINR(totCost), "Handling + SLA + repeat penalties", "slate")}
       ${kpiCard("Avg SLA Breach", `${avgSla.toFixed(1)}%`, `Avg resolution: ${avgRes.toFixed(1)} hrs`, "amber")}
@@ -486,7 +486,7 @@ function renderSpikes(root) {
       ${kpiCard("Incidents Detected", `${se.incidents_detected} / ${se.incidents_total}`, `${(se.incident_recall * 100).toFixed(0)}% ground-truth recall`, "teal")}
       ${kpiCard("Detection Lead Time", `${se.avg_days_earlier_than_monthly_review.toFixed(0)} days faster`, `Avg lag: ${se.avg_detection_lag_days} days vs monthly review`, "indigo")}
       ${kpiCard("Alert Precision", `${(se.alert_precision_explained * 100).toFixed(1)}%`, `${se.critical_alerts} critical / ${se.warning_alerts} warning`, "amber")}
-      ${kpiCard("Excess Cost at Risk", fmtINR(se.total_est_cost_at_risk_inr), `${se.total_alerts} total alerts fired`, "crimson")}
+      ${kpiCard("Matched Incident Excess Cost", fmtINR(se.total_est_cost_at_risk_inr), `${se.total_alerts} total alerts fired`, "crimson")}
     </div>
 
     <div class="card">
@@ -825,7 +825,7 @@ function renderMl(root) {
       <div class="card-head"><h2 class="card-title">CX Intervention Impact (Pre vs Post Difference-in-Differences)</h2></div>
       <div class="table-wrap" style="margin-bottom:14px;">
         <table>
-          <thead><tr><th>Action</th><th>Issue Area</th><th>Metric</th><th>Treated Pre</th><th>Treated Post</th><th>Control Pre</th><th>Control Post</th><th>DiD Impact</th></tr></thead>
+          <thead><tr><th>Action</th><th>Issue Area</th><th>Metric</th><th>Treated Pre</th><th>Treated Post</th><th>Control Pre</th><th>Control Post</th><th>Simulated Recovery</th></tr></thead>
           <tbody>
             ${APP_DATA.did
               .map(
@@ -888,7 +888,7 @@ function setView(view) {
   STATE.view = view;
   document.querySelectorAll(".nav-btn").forEach((b) => b.classList.toggle("active", b.dataset.view === view));
   document.getElementById("crumb-label").textContent = VIEW_LABELS[view] || view;
-  document.getElementById("sidebar").classList.remove("open");
+  if (compactLayout.matches) setSidebar(false);
   const root = document.getElementById("view-root");
   if (view === "exec") renderExec(root);
   else if (view === "copilot") renderCopilot(root);
@@ -898,9 +898,20 @@ function setView(view) {
   window.scrollTo({ top: 0, behavior: "instant" });
 }
 
+const compactLayout = window.matchMedia("(max-width: 860px)");
+function setSidebar(open) {
+  document.getElementById("sidebar").hidden = !open;
+  document.getElementById("menu-btn").setAttribute("aria-expanded", String(open));
+}
 async function init() {
   document.querySelectorAll(".nav-btn").forEach((btn) => btn.addEventListener("click", () => setView(btn.dataset.view)));
-  document.getElementById("menu-btn").addEventListener("click", () => document.getElementById("sidebar").classList.toggle("open"));
+  document.getElementById("menu-btn").addEventListener("click", () => setSidebar(document.getElementById("sidebar").hidden));
+
+  setSidebar(!compactLayout.matches);
+  compactLayout.addEventListener("change", () => setSidebar(!compactLayout.matches));
+  new ResizeObserver(() => {
+    document.querySelectorAll(".js-plotly-plot").forEach(chart => window.Plotly?.Plots.resize(chart));
+  }).observe(document.querySelector(".main"));
 
   try {
     const [dataRes, modelRes] = await Promise.all([
