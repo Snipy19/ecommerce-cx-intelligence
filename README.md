@@ -1,20 +1,30 @@
-# E-commerce CX Intelligence
+﻿# E-commerce CX Intelligence
 
-A post-purchase analytics case study for CX, marketplace operations and business technology roles. Follow a wrong-item complaint from the support queue to a warehouse investigation, an owner and a pilot decision.
+**Should a marketplace operations team fund a packing-line change after a surge in wrong-item complaints?** This portfolio follows that decision from ticket text and order records to an incident alert, a cost estimate and a proposed warehouse audit. The case uses a fictional Indian marketplace with 60,000 orders and 19,162 support tickets over 180 days.
 
-**Start with the [Mumbai warehouse decision memo](docs/decision-memo.md).** Open the executive dashboard for service levels, then select **03 Incident Spikes & RCA** to explore the evidence. The [architecture](docs/architecture.md) traces each figure back to its source.
+**Start with the [one-page Mumbai warehouse decision memo](docs/decision-memo.md).** During the simulated incident, wrong or missing items accounted for 60.68% of Mumbai support tickets versus 11.41% at peer warehouses. That concentration warrants inspecting scan exceptions and outbound weights. The estimated INR 23,049 in excess support cost sets a ceiling for the modeled opportunity from this episode. The cost of the fix and the preventable share determine whether a pilot pays back.
 
-## Results from the simulated marketplace
+## Hiring review
 
-| Measure | Result | Interpretation |
-|---|---:|---|
-| Orders and tickets | 60,000 and 19,162 | 180 days, four injected incidents, seed 42 |
-| Intent macro-F1 | 0.9343 | Future synthetic tickets with recurring template families |
-| Incident recall | 4 of 4 | All four first matched on the simulated start date |
-| Strict alert match | 28.1% of 267 alerts | Requires matching scope, intent and incident window with a two-day grace period |
-| Estimated excess support cost | INR 144,048 | Four incident-specific estimates using assumed unit costs |
+| Role | Decision or skill to examine | Evidence to open |
+|---|---|---|
+| Business analyst or CX operations | Choose an intervention, name its owner and define a success measure with a throughput guardrail. | [Pilot recommendation](docs/decision-memo.md) and [Mumbai incident evidence](deliverables/evidence_packs/INC-001_evidence_pack.md) |
+| Fashion marketplace or category analyst | Investigate a brand-level increase in size and quality complaints. Determine what evidence would justify revising the size chart or auditing a batch. | [VelvetKnot incident](deliverables/evidence_packs/INC-002_evidence_pack.md) and [brand-by-warehouse analysis](sql/02_cx_marts.sql) |
+| Business technology or analytics consulting | Explain which parts of triage can be automated, how to evaluate missed incidents and how much alert review the client would inherit. | [Alert evaluation](outputs/spike_eval_metrics.json), [policy and escalation logic](src/rag_copilot.py) and [architecture](docs/architecture.md) |
+| BI or data analyst | Reconcile a dashboard KPI to ticket facts and explain the effect of the denominator on a recommendation. | [Executive workbook](deliverables/voc_cx_executive_workbook.xlsx), [SQL definitions](sql/02_cx_marts.sql) and [reconciliation test](tests/test_pipeline.py) |
 
-The broader same-intent/window match is 76.0%. Reviewing every individual alert would create considerable work. The memo proposes how to decide whether grouped alerts justify a pilot.
+## Results a reviewer can verify
+
+| Finding from this simulation | Interpretation | Evidence |
+|---|---|---|
+| **32.04%** seven-day order contact rate | 18,516 of 57,791 orders with complete follow-up generated at least one ticket within seven days of placement. | [Reproduce the SQL calculation](docs/architecture.md#verify-the-seven-day-contact-rate) |
+| **4 of 4** incidents detected on their first day | 75 of 267 alerts matched the target scope, intent and time window. Detecting every injected incident still left substantial review work. | [Per-incident matches and alert counts](outputs/spike_eval_metrics.json) |
+| **0.9343** intent macro-F1 | The Python classifier was evaluated on 5,379 later synthetic tickets. Template families recur across periods. | [Split, model comparison and class metrics](outputs/nlp_eval_metrics.json) |
+| **INR 144,048** estimated excess support cost | Sum of the four matched incident estimates using simulated handling, breach and repeat-contact costs. Realized savings would require a measured intervention. | [Incident estimates](outputs/spike_eval_metrics.json) and [unit-cost assumptions](sql/02_cx_marts.sql) |
+
+## Independent verification
+
+A reviewer can inspect the memo, SQL, incident reports and build evidence directly on GitHub. The linked run rebuilt the pipeline and ran pytest on Ubuntu with Python 3.12. The separate Edge smoke test exercises all five views and checks chart width before and after toggling the sidebar. These artifacts establish repository behavior on synthetic data. They do not establish employer sponsorship, use by a named retailer or live commercial outcomes. [Verified release run](https://github.com/Snipy19/ecommerce-cx-intelligence/actions/runs/52559226393) · [Test suite](tests/test_pipeline.py) · [Browser checks](tests/browser_layout.py)
 
 ## Run the dashboard
 
