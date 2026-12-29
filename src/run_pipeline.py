@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import time
 
+from export_web_data import export_web_data
 from generate_data import generate_all
 from build_warehouse import build_warehouse
 from train_nlp import train_and_evaluate
@@ -15,13 +16,14 @@ from build_powerbi_pack import build_powerbi_and_evidence_packs
 def main() -> None:
     t0 = time.time()
     steps = [
-        ("1/7 Generating synthetic VoC dataset & Policy KB", generate_all),
-        ("2/7 Building DuckDB warehouse, SQL marts & DQ checks", build_warehouse),
-        ("3/7 Training & evaluating NLP models (time-split)", train_and_evaluate),
-        ("4/7 Running MAD anomaly spike detector & topic clustering", run_spike_detection),
-        ("5/7 Running PSI & vocabulary drift monitor", run_drift_monitor),
-        ("6/7 Building 6-tab Excel executive workbook", build_workbook),
-        ("7/7 Exporting Power BI star-schema pack & Evidence Packs", build_powerbi_and_evidence_packs),
+        ("Generating synthetic VoC dataset & Policy KB", generate_all),
+        ("Building DuckDB warehouse, SQL marts & DQ checks", build_warehouse),
+        ("Training & evaluating NLP models (time-split)", train_and_evaluate),
+        ("Running MAD anomaly spike detector & topic clustering", run_spike_detection),
+        ("Running PSI & vocabulary drift monitor", run_drift_monitor),
+        ("Building 6-tab Excel executive workbook", build_workbook),
+        ("Exporting Power BI star-schema pack & Evidence Packs", build_powerbi_and_evidence_packs),
+        ("Exporting static dashboard assets", export_web_data),
     ]
     for label, fn in steps:
         print(f"\n=== {label} ===")
