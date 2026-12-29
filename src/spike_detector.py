@@ -14,12 +14,13 @@ Outputs:
 from __future__ import annotations
 
 import json
+import joblib
 import numpy as np
 import pandas as pd
 from sklearn.cluster import KMeans
 from sklearn.feature_extraction.text import TfidfVectorizer
 
-from config import OUTPUTS_DIR, PROCESSED_DIR, RAW_DIR, ensure_dirs
+from config import MODELS_DIR, OUTPUTS_DIR, PROCESSED_DIR, RAW_DIR, ensure_dirs
 from train_nlp import clean_text
 
 
@@ -179,10 +180,11 @@ def _evaluate_against_ground_truth(alerts_df: pd.DataFrame, gt_df: pd.DataFrame)
         "incidents_total": int(len(gt_df)),
         "incidents_detected": int(detected_count),
         "incident_recall": round(detected_count / max(len(gt_df), 1), 4),
+        "strict_alert_match_rate": round(len(matched_alert_idx) / max(total_alerts, 1), 4),
         "alert_precision_explained": round(precision_explained, 4),
         "avg_detection_lag_days": round(avg_lag, 2) if avg_lag is not None else None,
         "avg_days_earlier_than_monthly_review": round(avg_days_saved, 1),
-        "total_est_cost_at_risk_inr": round(float(alerts_df["est_cost_at_risk_inr"].sum()), 0) if total_alerts else 0.0,
+        "total_est_cost_at_risk_inr": round(sum(r["est_cost_at_risk_inr"] for r in incident_results), 0),
         "incidents": incident_results,
     }
 
@@ -224,6 +226,11 @@ def run_spike_detection() -> dict:
     tickets = pd.read_csv(PROCESSED_DIR / "tickets_enriched_summary.csv")
     tickets["ticket_date"] = pd.to_datetime(tickets["ticket_date"])
     gt_df = pd.read_csv(RAW_DIR / "ground_truth_spikes.csv")
+
+    # Replay the trained classifier across the simulated history. Earlier dates
+    # include training examples. Only the NLP test window is out of sample.
+    model = joblib.load(MODELS_DIR / "intent_model.joblib")
+    tickets["intent_category"] = model.predict(tickets["message_text"].map(clean_text))
 
     # 1. Platform-level Intent daily
     d_intent = tickets.groupby(["ticket_date", "intent_category"], as_index=False).agg(

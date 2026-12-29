@@ -1,14 +1,15 @@
 {
-  "total_alerts": 290,
-  "critical_alerts": 270,
-  "warning_alerts": 20,
+  "total_alerts": 267,
+  "critical_alerts": 241,
+  "warning_alerts": 26,
   "incidents_total": 4,
   "incidents_detected": 4,
   "incident_recall": 1.0,
-  "alert_precision_explained": 0.8241,
+  "strict_alert_match_rate": 0.2809,
+  "alert_precision_explained": 0.7603,
   "avg_detection_lag_days": 0.0,
   "avg_days_earlier_than_monthly_review": 21.0,
-  "total_est_cost_at_risk_inr": 470084.0,
+  "total_est_cost_at_risk_inr": 144048.0,
   "incidents": [
     {
       "incident_id": "INC-001",
@@ -18,9 +19,9 @@
       "first_alert_date": "2026-08-10",
       "detection_lag_days": 0,
       "days_earlier_than_monthly_review": 21,
-      "matched_alerts": 22,
+      "matched_alerts": 19,
       "peak_modified_z": 14.84,
-      "est_cost_at_risk_inr": 27143.0
+      "est_cost_at_risk_inr": 23049.0
     },
     {
       "incident_id": "INC-002",
@@ -30,9 +31,9 @@
       "first_alert_date": "2026-09-05",
       "detection_lag_days": 0,
       "days_earlier_than_monthly_review": 25,
-      "matched_alerts": 5,
+      "matched_alerts": 6,
       "peak_modified_z": 4.72,
-      "est_cost_at_risk_inr": 3744.0
+      "est_cost_at_risk_inr": 4350.0
     },
     {
       "incident_id": "INC-003",
@@ -42,9 +43,9 @@
       "first_alert_date": "2026-10-02",
       "detection_lag_days": 0,
       "days_earlier_than_monthly_review": 29,
-      "matched_alerts": 15,
-      "peak_modified_z": 9.58,
-      "est_cost_at_risk_inr": 38154.0
+      "matched_alerts": 13,
+      "peak_modified_z": 8.57,
+      "est_cost_at_risk_inr": 33166.0
     },
     {
       "incident_id": "INC-004",
@@ -54,9 +55,9 @@
       "first_alert_date": "2026-10-22",
       "detection_lag_days": 0,
       "days_earlier_than_monthly_review": 9,
-      "matched_alerts": 42,
-      "peak_modified_z": 14.31,
-      "est_cost_at_risk_inr": 94900.0
+      "matched_alerts": 37,
+      "peak_modified_z": 10.39,
+      "est_cost_at_risk_inr": 83483.0
     }
   ]
 }
