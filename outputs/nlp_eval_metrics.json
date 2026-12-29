@@ -1,0 +1,131 @@
+{
+  "split": {
+    "train_rows": 11235,
+    "val_rows": 2548,
+    "test_rows": 5379,
+    "train_end_date": "2026-09-25",
+    "val_end_date": "2026-10-20"
+  },
+  "intent_model_comparison": [
+    {
+      "model": "MultinomialNB",
+      "val_accuracy": 0.9278,
+      "val_macro_f1": 0.9288,
+      "val_weighted_f1": 0.9283
+    },
+    {
+      "model": "CalibratedLinearSVC",
+      "val_accuracy": 0.9262,
+      "val_macro_f1": 0.9278,
+      "val_weighted_f1": 0.9268
+    },
+    {
+      "model": "LogisticRegression",
+      "val_accuracy": 0.9243,
+      "val_macro_f1": 0.911,
+      "val_weighted_f1": 0.9256
+    }
+  ],
+  "selected_intent_model": "MultinomialNB",
+  "intent_test_metrics": {
+    "accuracy": 0.9325,
+    "macro_f1": 0.9343,
+    "weighted_f1": 0.9334,
+    "macro_roc_auc_ovr": 0.9973
+  },
+  "intent_per_class": [
+    {
+      "intent": "Counterfeit / Dispute",
+      "precision": 1.0,
+      "recall": 0.9503,
+      "f1": 0.9745,
+      "support": 181
+    },
+    {
+      "intent": "Coupon / Promo Issue",
+      "precision": 0.8392,
+      "recall": 0.9266,
+      "f1": 0.8807,
+      "support": 259
+    },
+    {
+      "intent": "Damaged / Quality Defect",
+      "precision": 0.9118,
+      "recall": 0.937,
+      "f1": 0.9242,
+      "support": 397
+    },
+    {
+      "intent": "Late Delivery",
+      "precision": 0.9281,
+      "recall": 0.9429,
+      "f1": 0.9354,
+      "support": 1260
+    },
+    {
+      "intent": "Missing Item",
+      "precision": 0.9372,
+      "recall": 0.933,
+      "f1": 0.9351,
+      "support": 224
+    },
+    {
+      "intent": "Order Cancellation Issue",
+      "precision": 0.9183,
+      "recall": 0.9336,
+      "f1": 0.9259,
+      "support": 301
+    },
+    {
+      "intent": "Payment / Double Charge",
+      "precision": 1.0,
+      "recall": 0.9167,
+      "f1": 0.9565,
+      "support": 264
+    },
+    {
+      "intent": "Refund Delay",
+      "precision": 0.8171,
+      "recall": 0.9361,
+      "f1": 0.8726,
+      "support": 501
+    },
+    {
+      "intent": "Return Pickup Failed",
+      "precision": 0.9986,
+      "recall": 0.9241,
+      "f1": 0.9599,
+      "support": 751
+    },
+    {
+      "intent": "Size / Fit Issue",
+      "precision": 0.94,
+      "recall": 0.9286,
+      "f1": 0.9343,
+      "support": 658
+    },
+    {
+      "intent": "Wallet / Loyalty Query",
+      "precision": 1.0,
+      "recall": 0.9257,
+      "f1": 0.9614,
+      "support": 269
+    },
+    {
+      "intent": "Wrong Item Delivered",
+      "precision": 0.983,
+      "recall": 0.9204,
+      "f1": 0.9507,
+      "support": 314
+    }
+  ],
+  "sentiment_test_metrics": {
+    "accuracy": 0.8366,
+    "macro_f1": 0.7722
+  },
+  "urgency_test_metrics": {
+    "accuracy": 0.7568,
+    "macro_f1": 0.7312
+  },
+  "error_count_test": 363
+}

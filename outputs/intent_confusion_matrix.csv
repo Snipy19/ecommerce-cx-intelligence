@@ -1,0 +1,13 @@
+,Late Delivery,Wrong Item Delivered,Refund Delay,Size / Fit Issue,Damaged / Quality Defect,Missing Item,Payment / Double Charge,Return Pickup Failed,Order Cancellation Issue,Coupon / Promo Issue,Counterfeit / Dispute,Wallet / Loyalty Query
+Late Delivery,1188,0,28,9,9,4,0,0,7,15,0,0
+Wrong Item Delivered,9,289,5,1,3,1,0,0,2,4,0,0
+Refund Delay,6,1,469,6,11,1,0,0,3,4,0,0
+Size / Fit Issue,13,1,17,611,6,2,0,1,2,5,0,0
+Damaged / Quality Defect,6,0,11,2,372,1,0,0,1,4,0,0
+Missing Item,6,0,3,4,1,209,0,0,0,1,0,0
+Payment / Double Charge,7,1,3,1,2,2,242,0,3,3,0,0
+Return Pickup Failed,16,0,23,6,2,1,0,694,4,5,0,0
+Order Cancellation Issue,9,2,5,4,0,0,0,0,281,0,0,0
+Coupon / Promo Issue,9,0,3,5,1,0,0,0,1,240,0,0
+Counterfeit / Dispute,2,0,4,0,1,2,0,0,0,0,172,0
+Wallet / Loyalty Query,9,0,3,1,0,0,0,0,2,5,0,249

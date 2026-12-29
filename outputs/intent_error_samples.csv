@@ -1,0 +1,51 @@
+ticket_id,ticket_date,message_text,intent_category,predicted_intent,pred_confidence
+TKT-001183,2026-10-21,"Raised request twice for ORD-003617 and still no resolution, pathetic experience. Requesting status information when possible.",Return Pickup Failed,Refund Delay,0.2957
+TKT-003978,2026-10-21,"Raised request twice for ORD-012237 and still no resolution, pathetic experience. Very disappointed and frustrated.",Wrong Item Delivered,Damaged / Quality Defect,0.2586
+TKT-004346,2026-10-21,"Please look into ORD-013329 worth Rs 1920, something went wrong with my order.",Late Delivery,Coupon / Promo Issue,0.4352
+TKT-008787,2026-10-21,"Need urgent help with ORD-027462! App isn't showing proper status for sunglasses. Worst experience, totally unacceptable!",Refund Delay,Damaged / Quality Defect,0.21
+TKT-009149,2026-10-21,"Very frustrated with order ORD-028589 from PeakWalk, please call me back and fix this today.",Size / Fit Issue,Late Delivery,0.376
+TKT-009582,2026-10-21,"please look into ord-030028 worth rs 2400, something went wrong with my order.",Damaged / Quality Defect,Coupon / Promo Issue,0.4352
+TKT-012222,2026-10-21,"Please look into ORD-038313 worth Rs 640, something went wrong with my order. Not happy at all with how this was handled.",Wrong Item Delivered,Missing Item,0.2646
+TKT-012699,2026-10-21,Need urgent help with ORD-039849! App isn't showing proper status for serum.,Late Delivery,Order Cancellation Issue,0.3152
+TKT-015586,2026-10-21,"Please look into ORD-048960 worth Rs 6928, something went wrong with my order.",Damaged / Quality Defect,Coupon / Promo Issue,0.4352
+TKT-003377,2026-10-22,Need urgent help with ORD-010292! App isn't showing proper status for wallet. Pls resolve ASAP.,Return Pickup Failed,Damaged / Quality Defect,0.2425
+TKT-011358,2026-10-22,"Very frustrated with order ORD-035521 from PeakWalk, please call me back and fix this today. Pathetic service, please fix immediately.",Order Cancellation Issue,Late Delivery,0.3558
+TKT-011792,2026-10-22,"Confused about the status of sunglasses order ORD-036921, kindly update me. Please check and share an update.",Return Pickup Failed,Late Delivery,0.7271
+TKT-012509,2026-10-22,"Please look into ORD-039257 worth Rs 350, something went wrong with my order. Just wanted to confirm the process.",Late Delivery,Coupon / Promo Issue,0.7649
+TKT-012844,2026-10-22,"Confused about the status of handbag order ORD-040357, kindly update me.",Wrong Item Delivered,Late Delivery,0.5378
+TKT-016254,2026-10-22,"Very frustrated with order ORD-050950 from BlinkBits, please call me back and fix this today. Really angry about this hassle.",Wrong Item Delivered,Late Delivery,0.3896
+TKT-018436,2026-10-22,"Confused about the status of t-shirt order ORD-057721, kindly update me.",Return Pickup Failed,Late Delivery,0.6889
+TKT-019137,2026-10-22,"very frustrated with order ord-059909 from velvetknot, please call me back and fix this today.",Payment / Double Charge,Late Delivery,0.5822
+TKT-004082,2026-10-23,"Not happy with TickTheory watch order ORD-012542, want refund or replacement asap. Pathetic service, please fix immediately.",Order Cancellation Issue,Refund Delay,0.4287
+TKT-004303,2026-10-23,"Hi team, Raised request twice for ORD-013197 and still no resolution, pathetic experience. Kindly clarify the next steps.",Return Pickup Failed,Refund Delay,0.3416
+TKT-006742,2026-10-23,"Not happy with BlinkBits belt order ORD-021013, want refund or replacement asap. Requesting status information when possible.",Coupon / Promo Issue,Refund Delay,0.3469
+TKT-008135,2026-10-23,"Customer care isn't helping on ORD-025331, I paid Rs 3442 and need immediate action.",Refund Delay,Size / Fit Issue,0.2569
+TKT-009002,2026-10-23,"Raised request twice for ORD-028151 and still no resolution, pathetic experience. Just wanted to confirm the process.",Late Delivery,Refund Delay,0.3445
+TKT-013716,2026-10-23,"Customer care isn't helping on ORD-043059, I paid Rs 1755 and need immediate action.",Refund Delay,Size / Fit Issue,0.2569
+TKT-014201,2026-10-23,"Please look into ORD-044642 worth Rs 1925, something went wrong with my order. Not happy at all with how this was handled.",Counterfeit / Dispute,Missing Item,0.2646
+TKT-016569,2026-10-23,Need urgent help with ORD-051929! App isn't showing proper status for belt.,Late Delivery,Order Cancellation Issue,0.3361
+TKT-017937,2026-10-23,Need urgent help with ORD-056262! App isn't showing proper status for sneakers. Really angry about this hassle.,Refund Delay,Damaged / Quality Defect,0.2243
+TKT-001847,2026-10-24,"Hi, small issue with my recent order ORD-005767, can someone check and respond?",Late Delivery,Refund Delay,0.2228
+TKT-003506,2026-10-24,Need urgent help with ORD-010697! App isn't showing proper status for sunscreen.,Payment / Double Charge,Order Cancellation Issue,0.3135
+TKT-005818,2026-10-24,"Confused about the status of jeans order ORD-017966, kindly update me.",Size / Fit Issue,Late Delivery,0.6355
+TKT-007858,2026-10-24,"Customer care isn't helping on ORD-024455, I paid Rs 7920 and need immediate action. Really angry about this hassle.",Missing Item,Size / Fit Issue,0.2292
+TKT-007949,2026-10-24,"Raised request twice for ORD-024774 and still no resolution, pathetic experience.",Late Delivery,Refund Delay,0.2761
+TKT-009185,2026-10-24,"Customer care isn't helping on ORD-028688, I paid Rs 6350 and need immediate action. Kindly clarify the next steps. Pls resolve ASAP.",Wallet / Loyalty Query,Late Delivery,0.3068
+TKT-011544,2026-10-24,"Raised request twice for ORD-036078 and still no resolution, pathetic experience. Very disappointed and frustrated.",Wrong Item Delivered,Damaged / Quality Defect,0.2586
+TKT-013213,2026-10-24,Need urgent help with ORD-041477! App isn't showing proper status for sunglasses!!,Refund Delay,Order Cancellation Issue,0.2708
+TKT-013262,2026-10-24,"Raised request twice for ORD-041643 and still no resolution, pathetic experience. Please check and share an update.",Return Pickup Failed,Refund Delay,0.269
+TKT-014383,2026-10-24,"Not happy with IndigoNest dress order ORD-045191, want refund or replacement asap. Kindly clarify the next steps.",Order Cancellation Issue,Refund Delay,0.4936
+TKT-014994,2026-10-24,"Customer care isn't helping on ORD-047098, I paid Rs 2120 and need immediate action. Very disappointed and frustrated.",Return Pickup Failed,Size / Fit Issue,0.2958
+TKT-015416,2026-10-24,"Not happy with KoraStudio jeans order ORD-048409, want refund or replacement asap. Pathetic service, please fix immediately.",Late Delivery,Refund Delay,0.4605
+TKT-015944,2026-10-24,"need urgent help with ord-050033! app isn't showing proper status for jacket. pathetic service, please fix immediately.",Wrong Item Delivered,Order Cancellation Issue,0.2351
+TKT-016050,2026-10-24,"Customer care isn't helping on ORD-050373, I paid Rs 1380 and need immediate action. Really angry about this hassle.",Return Pickup Failed,Size / Fit Issue,0.2292
+TKT-016893,2026-10-24,"Very frustrated with order ORD-052898 from PureBotanica, please call me back and fix this today.",Return Pickup Failed,Late Delivery,0.4944
+TKT-017260,2026-10-24,"Customer care isn't helping on ORD-054067, I paid Rs 360 and need immediate action. Really angry about this hassle.",Missing Item,Size / Fit Issue,0.2292
+TKT-018206,2026-10-24,"customer care isn't helping on ord-057058, i paid rs 2320 and need immediate action.",Late Delivery,Size / Fit Issue,0.2569
+TKT-019155,2026-10-24,"Please look into ORD-059977 worth Rs 800, something went wrong with my order. Very disappointed and frustrated.",Late Delivery,Missing Item,0.2806
+TKT-003317,2026-10-25,"Confused about the status of belt order ORD-010137, kindly update me.",Damaged / Quality Defect,Late Delivery,0.5697
+TKT-003704,2026-10-25,"Customer care isn't helping on ORD-011355, I paid Rs 1740 and need immediate action!! Worst experience, totally unacceptable!",Late Delivery,Size / Fit Issue,0.2737
+TKT-004259,2026-10-25,"Not happy with VelvetKnot dress order ORD-013032, want refund or replacement asap.",Wallet / Loyalty Query,Refund Delay,0.4683
+TKT-004653,2026-10-25,"Please look into ORD-014289 worth Rs 4920, something went wrong with my order.",Late Delivery,Coupon / Promo Issue,0.4352
+TKT-005718,2026-10-25,"Not happy with BrassAndCo handbag order ORD-017652, want refund or replacement asap. Please check and share an update.",Return Pickup Failed,Refund Delay,0.4556
+TKT-007305,2026-10-25,"Not happy with AetherWear jacket order ORD-022715, want refund or replacement asap. Requesting status information when possible.",Late Delivery,Refund Delay,0.3337
