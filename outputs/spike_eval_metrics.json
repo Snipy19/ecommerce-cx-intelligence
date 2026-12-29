@@ -1,0 +1,62 @@
+{
+  "total_alerts": 290,
+  "critical_alerts": 270,
+  "warning_alerts": 20,
+  "incidents_total": 4,
+  "incidents_detected": 4,
+  "incident_recall": 1.0,
+  "alert_precision_explained": 0.8241,
+  "avg_detection_lag_days": 0.0,
+  "avg_days_earlier_than_monthly_review": 21.0,
+  "total_est_cost_at_risk_inr": 470084.0,
+  "incidents": [
+    {
+      "incident_id": "INC-001",
+      "incident_name": "WH-BOM Barcode Mis-Pick Outage",
+      "detected": true,
+      "start_date": "2026-08-10",
+      "first_alert_date": "2026-08-10",
+      "detection_lag_days": 0,
+      "days_earlier_than_monthly_review": 21,
+      "matched_alerts": 22,
+      "peak_modified_z": 14.84,
+      "est_cost_at_risk_inr": 27143.0
+    },
+    {
+      "incident_id": "INC-002",
+      "incident_name": "VelvetKnot Festive Line Size & Stitching Defect",
+      "detected": true,
+      "start_date": "2026-09-05",
+      "first_alert_date": "2026-09-05",
+      "detection_lag_days": 0,
+      "days_earlier_than_monthly_review": 25,
+      "matched_alerts": 5,
+      "peak_modified_z": 4.72,
+      "est_cost_at_risk_inr": 3744.0
+    },
+    {
+      "incident_id": "INC-003",
+      "incident_name": "Prepaid Refund Gateway Settlement Delay",
+      "detected": true,
+      "start_date": "2026-10-02",
+      "first_alert_date": "2026-10-02",
+      "detection_lag_days": 0,
+      "days_earlier_than_monthly_review": 29,
+      "matched_alerts": 15,
+      "peak_modified_z": 9.58,
+      "est_cost_at_risk_inr": 38154.0
+    },
+    {
+      "incident_id": "INC-004",
+      "incident_name": "Festive Peak Tier-2/3 Courier SLA Collapse",
+      "detected": true,
+      "start_date": "2026-10-22",
+      "first_alert_date": "2026-10-22",
+      "detection_lag_days": 0,
+      "days_earlier_than_monthly_review": 9,
+      "matched_alerts": 42,
+      "peak_modified_z": 14.31,
+      "est_cost_at_risk_inr": 94900.0
+    }
+  ]
+}
