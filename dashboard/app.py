@@ -44,11 +44,11 @@ EMERALD_BG = "#D1FAE5"
 SERIES_COLORS = [INDIGO, TEAL, COBALT, "#64748B", "#0284C7", "#4F46E5"]
 
 NAV_ITEMS = [
-    ("exec", "01  Executive Overview", "Overview"),
-    ("copilot", "02  AI Triage & Copilot", "NLP + RAG"),
-    ("spikes", "03  Incident Spikes & RCA", "Detection"),
-    ("sla", "04  SLA, Disputes & Comms", "Operations"),
-    ("ml", "05  Model, Drift & DiD Impact", "Governance"),
+    ("exec", "Executive Overview", "Overview"),
+    ("copilot", "AI Triage & Copilot", "NLP + RAG"),
+    ("spikes", "Incident Spikes & RCA", "Detection"),
+    ("sla", "SLA, Disputes & Comms", "Operations"),
+    ("ml", "Model, Drift & Simulated Recovery", "Governance"),
 ]
 
 st.set_page_config(
@@ -76,7 +76,7 @@ st.markdown(
         .block-container {{
             padding-top: 1.4rem;
             padding-bottom: 2.5rem;
-            max-width: 1440px;
+            max-width: none;
         }}
         h1, h2, h3, h4, p, li, label, span {{
             color: {INK};
@@ -86,8 +86,7 @@ st.markdown(
         section[data-testid="stSidebar"] {{
             background-color: {OBSIDIAN};
             border-right: 1px solid {OBSIDIAN_BORDER};
-            min-width: 280px !important;
-            max-width: 280px !important;
+
         }}
         section[data-testid="stSidebar"] > div:first-child {{
             background-color: {OBSIDIAN};
@@ -499,9 +498,9 @@ with st.sidebar:
         unsafe_allow_html=True,
     )
 
-    for key, label, _sub in NAV_ITEMS:
+    for number, (key, label, _sub) in enumerate(NAV_ITEMS, start=1):
         is_active = st.session_state["active_page"] == key
-        if st.button(label, key=f"nav_{key}", type="primary" if is_active else "secondary", width="stretch"):
+        if st.button(f"{number:02d} | {label}", key=f"nav_{key}", type="primary" if is_active else "secondary", width="stretch"):
             st.session_state["active_page"] = key
             st.rerun()
 
@@ -561,11 +560,11 @@ if page == "exec":
     tot_t = int(pf["tickets_count"].sum())
     tot_o = int(pf["orders_count"].sum())
     k1, k2, k3, k4, k5 = st.columns(5)
-    render_kpi(k1, "Support Tickets", f"{tot_t:,}", f"{100*tot_t/max(tot_o,1):.1f}% contact rate on {tot_o:,} orders", "indigo")
+    render_kpi(k1, "Support Tickets", f"{tot_t:,}", f"{100*tot_t/max(tot_o,1):.1f} tickets per 100 orders across {tot_o:,} orders", "indigo")
     render_kpi(k2, "Formal Disputes", f"{int(pf['disputes_count'].sum()):,}", f"INR {pf['dispute_amount_inr'].sum()/1e5:.1f}L order exposure", "crimson")
     render_kpi(k3, "Est. Support Cost", f"INR {pf['support_cost_inr'].sum()/1e5:.1f}L", "Handling + SLA + repeat penalties", "slate")
-    render_kpi(k4, "Avg SLA Breach Rate", f"{pf['sla_breach_pct'].mean():.1f}%", f"Avg resolution: {pf['avg_resolution_hrs'].mean():.1f} hrs", "amber")
-    render_kpi(k5, "Average CSAT", f"{pf['avg_csat'].mean():.2f} / 5.0", f"{pf['repeat_contact_pct'].mean():.1f}% 7-day repeat contacts", "teal")
+    render_kpi(k4, "Avg SLA Breach Rate", f"{100 * pf['breaches'].sum() / max(1, pf['tickets_count'].sum()):.1f}%", f"Avg resolution: {1 * pf['resolution_sum'].sum() / max(1, pf['resolution_count'].sum()):.1f} hrs", "amber")
+    render_kpi(k5, "Average CSAT", f"{1 * pf['csat_sum'].sum() / max(1, pf['csat_count'].sum()):.2f} / 5.0", f"{100 * pf['repeats'].sum() / max(1, pf['tickets_count'].sum()):.1f}% 7-day repeat contacts", "teal")
 
     st.markdown('<div class="section-heading">Daily Ticket Volume vs 28-Day Rolling Baseline</div>', unsafe_allow_html=True)
     fig_trend = go.Figure()
@@ -687,7 +686,7 @@ elif page == "spikes":
     render_kpi(k1, "Incidents Detected", f"{se['incidents_detected']} / {se['incidents_total']}", f"{se['incident_recall']*100:.0f}% ground-truth recall", "teal")
     render_kpi(k2, "Detection Lead Time", f"{se['avg_days_earlier_than_monthly_review']:.0f} days faster", f"Avg lag: {se['avg_detection_lag_days']} days vs monthly review", "indigo")
     render_kpi(k3, "Alert Precision", f"{se['alert_precision_explained']*100:.1f}%", f"{se['critical_alerts']} critical / {se['warning_alerts']} warning", "amber")
-    render_kpi(k4, "Excess Cost at Risk", f"INR {se['total_est_cost_at_risk_inr']/1e5:.2f}L", f"{se['total_alerts']} total alerts fired", "crimson")
+    render_kpi(k4, "Matched Incident Excess Cost", f"INR {se['total_est_cost_at_risk_inr']/1e5:.2f}L", f"{se['total_alerts']} total alerts fired", "crimson")
 
     st.markdown('<div class="section-heading">Ground-Truth Incident Detection Performance</div>', unsafe_allow_html=True)
     inc_df = pd.DataFrame(se["incidents"]).rename(
@@ -793,7 +792,7 @@ elif page == "sla":
 
     with c2:
         st.markdown('<div class="section-heading">7-Day Repeat Contact % by City Tier &amp; Segment</div>', unsafe_allow_html=True)
-        coh = data["cohort"].groupby(["city_tier", "customer_segment"], as_index=False)["repeat_contact_pct"].mean()
+        coh = data["cohort"].groupby(["city_tier", "customer_segment"], as_index=False)[["repeats", "tickets"]].sum().assign(repeat_contact_pct=lambda rows: 100 * rows.repeats / rows.tickets)
         fig_c = px.bar(
             coh,
             x="city_tier",
@@ -938,7 +937,7 @@ elif page == "ml":
             "ctrl_pre_pct": "Control Pre %",
             "ctrl_post_pct": "Control Post %",
             "naive_diff_pp": "Naive Diff (pp)",
-            "did_impact_pp": "DiD Impact (pp)",
+            "did_impact_pp": "Simulated Recovery (pp)",
         }
     )
     st.dataframe(did_view, width="stretch", hide_index=True)
