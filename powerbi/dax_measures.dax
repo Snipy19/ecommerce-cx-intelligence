@@ -1,0 +1,81 @@
+// =========================================================================
+// VoC, Dispute & Support Triage AI — Power BI DAX Measures
+// Copy-paste into a dedicated `_Measures` table inside Power BI Desktop.
+// =========================================================================
+
+Total Orders = COUNTROWS(fact_orders)
+
+Total Tickets = COUNTROWS(fact_tickets)
+
+Contact Rate % =
+DIVIDE([Total Tickets], [Total Orders], 0)
+
+Total Disputes =
+CALCULATE(COUNTROWS(fact_tickets), fact_tickets[is_dispute] = 1)
+
+Dispute Rate % =
+DIVIDE([Total Disputes], [Total Tickets], 0)
+
+Dispute Exposure (INR) =
+SUM(fact_tickets[dispute_amount_inr])
+
+SLA Breach Count =
+CALCULATE(COUNTROWS(fact_tickets), fact_tickets[sla_breached] = 1)
+
+SLA Breach % =
+DIVIDE([SLA Breach Count], [Total Tickets], 0)
+
+SLA Compliance % =
+1 - [SLA Breach %]
+
+Avg First Response (Hrs) =
+AVERAGE(fact_tickets[first_response_hrs])
+
+Avg Resolution (Hrs) =
+AVERAGE(fact_tickets[resolution_hrs])
+
+Repeat Contact 7d % =
+AVERAGE(fact_tickets[repeat_contact_7d])
+
+Reopen Rate % =
+AVERAGE(fact_tickets[reopened_flag])
+
+Avg CSAT =
+AVERAGE(fact_tickets[csat_score])
+
+Negative Sentiment % =
+DIVIDE(
+    CALCULATE(COUNTROWS(fact_tickets), fact_tickets[sentiment_label] = "Negative"),
+    [Total Tickets],
+    0
+)
+
+Total Support Cost (INR) =
+SUMX(
+    fact_tickets,
+    SWITCH(
+        fact_tickets[channel],
+        "App Chat", 48,
+        "WhatsApp", 42,
+        "Email", 65,
+        "Call", 115,
+        "Social", 140,
+        55
+    )
+    + (fact_tickets[sla_breached] * 95)
+    + (fact_tickets[repeat_contact_7d] * 55)
+)
+
+Tickets 28d Rolling Avg =
+VAR MaxDate = MAX(dim_date[full_date])
+RETURN
+CALCULATE(
+    AVERAGEX(VALUES(dim_date[full_date]), [Total Tickets]),
+    DATESINPERIOD(dim_date[full_date], MaxDate, -28, DAY)
+)
+
+Critical Spike Alerts =
+CALCULATE(COUNTROWS(daily_spike_alerts), daily_spike_alerts[severity] = "Critical")
+
+Estimated Cost at Risk (INR) =
+SUM(daily_spike_alerts[est_cost_at_risk_inr])

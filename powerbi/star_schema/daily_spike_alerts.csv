@@ -1,0 +1,291 @@
+alert_date,dimension,entity,intent_category,daily_tickets,baseline_avg,baseline_median,lift_ratio,modified_z,excess_tickets,disputes_count,est_cost_at_risk_inr,severity,rca_classification
+2026-11-27,city_tier,Metro,Wallet / Loyalty Query,12,2.61,2.0,4.6,6.74,9.4,0,885.0,Critical,General CX Anomaly — Manual Review
+2026-11-27,intent,PLATFORM,Wallet / Loyalty Query,24,6.43,6.0,3.73,6.07,17.6,0,1761.0,Critical,General CX Anomaly — Manual Review
+2026-11-27,city_tier,Metro,Order Cancellation Issue,13,3.29,3.0,3.96,5.77,9.7,0,1206.0,Critical,General CX Anomaly — Manual Review
+2026-11-27,city_tier,Metro,Size / Fit Issue,24,7.14,7.0,3.36,5.73,16.9,0,2069.0,Critical,General CX Anomaly — Manual Review
+2026-11-27,intent,PLATFORM,Late Delivery,59,25.79,17.5,2.29,5.09,33.2,4,4088.0,Critical,General CX Anomaly — Manual Review
+2026-11-27,city_tier,Metro,Late Delivery,22,7.5,8.0,2.93,4.95,14.5,1,1531.0,Critical,Regional 3PL / Carrier Capacity
+2026-11-27,intent,PLATFORM,Size / Fit Issue,42,16.64,16.5,2.52,4.91,25.4,2,3166.0,Critical,General CX Anomaly — Manual Review
+2026-11-27,intent,PLATFORM,Order Cancellation Issue,21,7.14,7.0,2.94,4.72,13.9,0,1508.0,Critical,General CX Anomaly — Manual Review
+2026-11-27,warehouse,WH-DEL,Order Cancellation Issue,8,1.68,1.0,4.77,4.72,6.3,0,786.0,Critical,General CX Anomaly — Manual Review
+2026-11-27,warehouse,WH-BOM,Size / Fit Issue,11,3.68,3.0,2.99,4.62,7.3,0,727.0,Critical,General CX Anomaly — Manual Review
+2026-11-27,city_tier,Metro,Return Pickup Failed,15,4.82,5.0,3.11,4.47,10.2,1,1145.0,Critical,Regional 3PL / Carrier Capacity
+2026-11-27,brand,LuxeTint,Size / Fit Issue,7,0.89,1.0,7.0,4.05,6.1,0,751.0,Critical,Brand / Product Quality & Size Chart
+2026-11-27,intent,PLATFORM,Return Pickup Failed,35,15.57,11.5,2.25,3.96,19.4,1,2346.0,Critical,General CX Anomaly — Manual Review
+2026-11-27,city_tier,Tier-2,Return Pickup Failed,15,6.57,4.0,2.28,3.71,8.4,0,1032.0,Warning,Regional 3PL / Carrier Capacity
+2026-11-27,intent,PLATFORM,Wrong Item Delivered,21,7.14,7.5,2.94,3.64,13.9,6,1415.0,Critical,General CX Anomaly — Manual Review
+2026-11-27,warehouse,WH-DEL,Size / Fit Issue,12,4.11,4.0,2.92,3.6,7.9,1,1066.0,Critical,General CX Anomaly — Manual Review
+2026-11-27,city_tier,Tier-3,Late Delivery,14,6.64,3.5,2.11,3.54,7.4,2,947.0,Warning,Regional 3PL / Carrier Capacity
+2026-11-27,warehouse,WH-BLR,Wrong Item Delivered,7,1.57,2.0,4.45,3.37,5.4,1,623.0,Critical,Warehouse Ops / Mis-Pick
+2026-11-27,brand,BlinkBits,Late Delivery,6,1.93,1.0,3.11,3.37,4.1,0,475.0,Critical,General CX Anomaly — Manual Review
+2026-11-27,brand,ThreadLoom,Late Delivery,6,1.82,1.0,3.29,3.37,4.2,1,506.0,Critical,General CX Anomaly — Manual Review
+2026-11-27,brand,UrbanSutra,Late Delivery,6,0.96,1.0,6.0,3.37,5.0,1,582.0,Critical,General CX Anomaly — Manual Review
+2026-11-27,intent,PLATFORM,Refund Delay,25,11.46,10.5,2.18,3.26,13.5,2,1079.0,Warning,Payment Gateway / FinOps Delay
+2026-11-27,city_tier,Tier-2,Late Delivery,23,11.64,6.5,1.98,3.18,11.4,1,1549.0,Warning,Regional 3PL / Carrier Capacity
+2026-11-27,intent,PLATFORM,Damaged / Quality Defect,20,10.11,10.0,1.98,3.16,9.9,6,1278.0,Warning,General CX Anomaly — Manual Review
+2026-11-27,warehouse,WH-DEL,Return Pickup Failed,12,4.04,3.0,2.97,3.04,8.0,0,966.0,Critical,General CX Anomaly — Manual Review
+2026-11-27,intent,PLATFORM,Coupon / Promo Issue,17,6.29,6.5,2.7,2.83,10.7,0,1502.0,Critical,General CX Anomaly — Manual Review
+2026-11-25,warehouse,WH-BLR,Order Cancellation Issue,7,1.21,1.0,5.76,4.05,5.8,0,659.0,Critical,General CX Anomaly — Manual Review
+2026-11-16,warehouse,WH-DEL,Wrong Item Delivered,7,1.96,2.0,3.56,3.37,5.0,1,478.0,Critical,Warehouse Ops / Mis-Pick
+2026-11-07,warehouse,WH-BLR,Refund Delay,7,2.68,2.0,2.61,3.37,4.3,0,550.0,Critical,Payment Gateway / FinOps Delay
+2026-11-06,city_tier,Tier-2,Size / Fit Issue,12,5.61,5.0,2.14,3.13,6.4,0,822.0,Warning,General CX Anomaly — Manual Review
+2026-11-05,brand,VelvetKnot,Late Delivery,6,1.75,1.0,3.43,3.37,4.2,0,837.0,Critical,General CX Anomaly — Manual Review
+2026-11-04,brand,BlinkBits,Return Pickup Failed,6,1.54,1.5,3.91,3.67,4.5,0,746.0,Critical,General CX Anomaly — Manual Review
+2026-11-04,warehouse,WH-BOM,Damaged / Quality Defect,7,2.43,2.0,2.88,3.37,4.6,3,470.0,Critical,General CX Anomaly — Manual Review
+2026-11-03,brand,PeakWalk,Late Delivery,7,2.54,1.0,2.76,4.05,4.5,1,619.0,Critical,General CX Anomaly — Manual Review
+2026-11-03,city_tier,Tier-3,Return Pickup Failed,14,5.68,3.0,2.47,3.71,8.3,0,1491.0,Critical,Regional 3PL / Carrier Capacity
+2026-11-03,city_tier,Tier-3,Late Delivery,23,9.71,4.5,2.37,3.57,13.3,1,1965.0,Critical,Regional 3PL / Carrier Capacity
+2026-11-02,city_tier,Tier-2,Return Pickup Failed,28,8.46,4.0,3.31,5.4,19.5,2,3029.0,Critical,Regional 3PL / Carrier Capacity
+2026-11-02,intent,PLATFORM,Return Pickup Failed,44,18.14,10.0,2.43,5.1,25.9,5,4051.0,Critical,General CX Anomaly — Manual Review
+2026-11-02,city_tier,Tier-2,Late Delivery,38,14.46,7.0,2.63,4.65,23.5,1,3605.0,Critical,Regional 3PL / Carrier Capacity
+2026-11-02,warehouse,WH-BLR,Return Pickup Failed,10,4.11,3.0,2.43,4.04,5.9,2,998.0,Critical,General CX Anomaly — Manual Review
+2026-11-02,intent,PLATFORM,Late Delivery,62,31.96,18.0,1.94,3.71,30.0,3,4310.0,Critical,General CX Anomaly — Manual Review
+2026-11-02,city_tier,Tier-3,Return Pickup Failed,14,5.25,3.0,2.67,3.71,8.8,3,1371.0,Critical,Regional 3PL / Carrier Capacity
+2026-11-02,brand,BrassAndCo,Late Delivery,6,1.96,1.0,3.05,3.37,4.0,0,459.0,Critical,General CX Anomaly — Manual Review
+2026-11-02,brand,CloudStep,Return Pickup Failed,6,1.29,1.0,4.67,3.37,4.7,1,867.0,Critical,General CX Anomaly — Manual Review
+2026-11-01,intent,PLATFORM,Late Delivery,71,30.0,17.5,2.37,6.56,41.0,4,6274.0,Critical,General CX Anomaly — Manual Review
+2026-11-01,city_tier,Tier-2,Late Delivery,38,13.25,6.5,2.87,6.07,24.8,3,3841.0,Critical,Regional 3PL / Carrier Capacity
+2026-11-01,brand,PeakWalk,Late Delivery,9,2.11,1.0,4.27,5.4,6.9,0,1107.0,Critical,General CX Anomaly — Manual Review
+2026-11-01,city_tier,Tier-3,Late Delivery,22,8.64,4.0,2.55,4.05,13.4,1,2178.0,Critical,Regional 3PL / Carrier Capacity
+2026-11-01,city_tier,Metro,Size / Fit Issue,14,5.25,5.0,2.67,4.02,8.8,1,1084.0,Critical,General CX Anomaly — Manual Review
+2026-11-01,intent,PLATFORM,Return Pickup Failed,33,17.36,10.0,1.9,3.88,15.6,2,2390.0,Critical,General CX Anomaly — Manual Review
+2026-11-01,warehouse,WH-BOM,Late Delivery,28,7.11,6.0,3.94,3.71,20.9,1,3417.0,Critical,General CX Anomaly — Manual Review
+2026-11-01,city_tier,Tier-2,Return Pickup Failed,17,8.0,4.0,2.12,3.51,9.0,1,1447.0,Warning,Regional 3PL / Carrier Capacity
+2026-11-01,brand,BrassAndCo,Late Delivery,6,1.82,1.0,3.29,3.37,4.2,2,793.0,Critical,General CX Anomaly — Manual Review
+2026-11-01,brand,IndigoNest,Return Pickup Failed,6,0.86,1.0,6.0,3.37,5.1,0,658.0,Critical,General CX Anomaly — Manual Review
+2026-11-01,brand,LuxeTint,Late Delivery,7,2.39,2.0,2.93,3.37,4.6,0,681.0,Critical,General CX Anomaly — Manual Review
+2026-11-01,brand,SoleCraft,Late Delivery,6,1.5,1.0,4.0,3.37,4.5,0,556.0,Critical,General CX Anomaly — Manual Review
+2026-10-31,city_tier,Tier-2,Return Pickup Failed,24,7.21,4.0,3.33,6.74,16.8,1,2544.0,Critical,Regional 3PL / Carrier Capacity
+2026-10-31,city_tier,Tier-2,Late Delivery,33,12.21,6.0,2.7,6.07,20.8,3,3696.0,Critical,Regional 3PL / Carrier Capacity
+2026-10-31,brand,DewDrop,Return Pickup Failed,6,0.68,0.0,6.0,6.0,5.3,0,990.0,Critical,General CX Anomaly — Manual Review
+2026-10-31,intent,PLATFORM,Late Delivery,60,28.14,17.0,2.13,5.8,31.9,4,5344.0,Critical,General CX Anomaly — Manual Review
+2026-10-31,brand,BlinkBits,Late Delivery,9,2.0,1.0,4.5,5.4,7.0,0,1289.0,Critical,General CX Anomaly — Manual Review
+2026-10-31,intent,PLATFORM,Return Pickup Failed,37,16.25,9.5,2.28,5.3,20.8,1,2939.0,Critical,General CX Anomaly — Manual Review
+2026-10-31,city_tier,Tier-3,Late Delivery,19,8.07,4.0,2.35,4.05,10.9,1,1859.0,Critical,Regional 3PL / Carrier Capacity
+2026-10-31,warehouse,WH-BLR,Late Delivery,18,6.43,5.0,2.8,3.51,11.6,0,2183.0,Critical,General CX Anomaly — Manual Review
+2026-10-31,warehouse,WH-BOM,Return Pickup Failed,10,4.18,2.5,2.39,3.37,5.8,0,811.0,Critical,General CX Anomaly — Manual Review
+2026-10-31,warehouse,WH-DEL,Return Pickup Failed,10,3.75,2.5,2.67,3.37,6.2,0,702.0,Critical,General CX Anomaly — Manual Review
+2026-10-31,brand,LuxeTint,Late Delivery,7,2.25,2.0,3.11,3.37,4.8,1,603.0,Critical,General CX Anomaly — Manual Review
+2026-10-30,intent,PLATFORM,Return Pickup Failed,32,15.36,8.5,2.08,6.34,16.6,1,2502.0,Critical,General CX Anomaly — Manual Review
+2026-10-30,city_tier,Tier-2,Late Delivery,27,11.46,6.0,2.36,5.67,15.5,1,2364.0,Critical,Regional 3PL / Carrier Capacity
+2026-10-30,warehouse,WH-BOM,Return Pickup Failed,10,3.86,2.0,2.59,5.4,6.1,0,897.0,Critical,General CX Anomaly — Manual Review
+2026-10-30,intent,PLATFORM,Late Delivery,53,26.57,17.0,1.99,4.86,26.4,4,3940.0,Critical,General CX Anomaly — Manual Review
+2026-10-30,city_tier,Tier-2,Return Pickup Failed,13,6.86,3.5,1.9,4.27,6.1,0,1231.0,Critical,Regional 3PL / Carrier Capacity
+2026-10-30,city_tier,Tier-3,Return Pickup Failed,12,4.39,2.5,2.73,4.27,7.6,0,1135.0,Critical,Regional 3PL / Carrier Capacity
+2026-10-30,warehouse,WH-DEL,Return Pickup Failed,8,3.54,2.0,2.26,4.05,4.5,0,752.0,Critical,General CX Anomaly — Manual Review
+2026-10-30,city_tier,Tier-3,Late Delivery,17,7.5,4.0,2.27,3.51,9.5,3,1503.0,Warning,Regional 3PL / Carrier Capacity
+2026-10-30,brand,BlinkBits,Return Pickup Failed,6,0.96,1.0,6.0,3.37,5.0,0,572.0,Critical,General CX Anomaly — Manual Review
+2026-10-30,brand,IndigoNest,Late Delivery,6,1.11,1.0,5.42,3.37,4.9,0,734.0,Critical,General CX Anomaly — Manual Review
+2026-10-30,warehouse,WH-DEL,Late Delivery,13,6.82,4.0,1.91,3.04,6.2,1,920.0,Warning,General CX Anomaly — Manual Review
+2026-10-29,city_tier,Tier-2,Return Pickup Failed,19,6.29,3.0,3.02,9.24,12.7,1,2115.0,Critical,Regional 3PL / Carrier Capacity
+2026-10-29,city_tier,Tier-2,Late Delivery,31,10.54,6.0,2.94,8.43,20.5,0,2846.0,Critical,Regional 3PL / Carrier Capacity
+2026-10-29,warehouse,WH-BOM,Return Pickup Failed,14,3.36,2.0,4.17,8.09,10.6,0,1428.0,Critical,General CX Anomaly — Manual Review
+2026-10-29,intent,PLATFORM,Return Pickup Failed,32,14.71,8.5,2.17,6.34,17.3,2,2545.0,Critical,General CX Anomaly — Manual Review
+2026-10-29,intent,PLATFORM,Late Delivery,54,24.96,17.0,2.16,4.99,29.0,2,4148.0,Critical,General CX Anomaly — Manual Review
+2026-10-29,warehouse,WH-CCU,Late Delivery,9,3.39,2.0,2.65,4.72,5.6,0,890.0,Critical,General CX Anomaly — Manual Review
+2026-10-29,brand,PeakWalk,Late Delivery,6,1.75,1.0,3.43,3.37,4.2,0,610.0,Critical,General CX Anomaly — Manual Review
+2026-10-29,city_tier,Tier-3,Late Delivery,16,6.96,4.0,2.3,3.24,9.0,2,1447.0,Warning,Regional 3PL / Carrier Capacity
+2026-10-28,city_tier,Tier-2,Return Pickup Failed,21,5.61,3.0,3.75,10.39,15.4,1,2305.0,Critical,Regional 3PL / Carrier Capacity
+2026-10-28,intent,PLATFORM,Return Pickup Failed,42,13.54,8.5,3.1,9.04,28.5,1,4114.0,Critical,General CX Anomaly — Manual Review
+2026-10-28,warehouse,WH-BOM,Return Pickup Failed,14,2.93,2.0,4.78,8.09,11.1,1,1791.0,Critical,General CX Anomaly — Manual Review
+2026-10-28,warehouse,WH-DEL,Late Delivery,19,6.04,4.0,3.15,6.74,13.0,2,1846.0,Critical,General CX Anomaly — Manual Review
+2026-10-28,city_tier,Tier-3,Return Pickup Failed,12,3.89,2.0,3.08,6.74,8.1,0,1296.0,Critical,Regional 3PL / Carrier Capacity
+2026-10-28,city_tier,Tier-2,Late Delivery,25,9.86,6.0,2.54,6.41,15.1,2,2312.0,Critical,Regional 3PL / Carrier Capacity
+2026-10-28,city_tier,Tier-3,Late Delivery,22,6.29,4.0,3.5,6.07,15.7,0,2411.0,Critical,Regional 3PL / Carrier Capacity
+2026-10-28,warehouse,WH-DEL,Return Pickup Failed,10,3.21,2.0,3.11,5.4,6.8,0,927.0,Critical,General CX Anomaly — Manual Review
+2026-10-28,intent,PLATFORM,Late Delivery,55,23.86,17.0,2.31,5.13,31.1,2,4601.0,Critical,General CX Anomaly — Manual Review
+2026-10-28,brand,BlinkBits,Late Delivery,8,1.57,1.0,5.09,4.72,6.4,0,980.0,Critical,General CX Anomaly — Manual Review
+2026-10-28,brand,CarryEdge,Late Delivery,7,1.54,1.5,4.56,4.49,5.5,1,825.0,Critical,General CX Anomaly — Manual Review
+2026-10-28,brand,CloudStep,Damaged / Quality Defect,6,0.64,1.0,6.0,3.37,5.4,0,684.0,Critical,Brand / Product Quality & Size Chart
+2026-10-28,brand,CloudStep,Return Pickup Failed,6,1.18,1.0,5.09,3.37,4.8,0,518.0,Critical,General CX Anomaly — Manual Review
+2026-10-27,city_tier,Tier-2,Late Delivery,30,8.89,5.5,3.37,10.45,21.1,0,3192.0,Critical,Regional 3PL / Carrier Capacity
+2026-10-27,city_tier,Tier-2,Return Pickup Failed,18,5.14,3.0,3.5,8.66,12.9,1,2251.0,Critical,Regional 3PL / Carrier Capacity
+2026-10-27,intent,PLATFORM,Late Delivery,55,22.43,16.5,2.45,7.42,32.6,2,4834.0,Critical,General CX Anomaly — Manual Review
+2026-10-27,intent,PLATFORM,Return Pickup Failed,35,12.68,8.5,2.76,7.15,22.3,3,3579.0,Critical,General CX Anomaly — Manual Review
+2026-10-27,city_tier,Tier-3,Late Delivery,18,5.79,4.0,3.11,6.3,12.2,2,1951.0,Critical,Regional 3PL / Carrier Capacity
+2026-10-27,warehouse,WH-BOM,Return Pickup Failed,11,2.64,2.0,4.16,6.07,8.4,0,1393.0,Critical,General CX Anomaly — Manual Review
+2026-10-27,brand,PeakWalk,Late Delivery,9,1.39,1.0,6.46,5.4,7.6,1,1094.0,Critical,General CX Anomaly — Manual Review
+2026-10-27,warehouse,WH-DEL,Late Delivery,14,5.64,4.0,2.48,5.0,8.4,0,1276.0,Critical,General CX Anomaly — Manual Review
+2026-10-27,warehouse,WH-CCU,Late Delivery,9,3.14,2.0,2.86,4.72,5.9,0,854.0,Critical,General CX Anomaly — Manual Review
+2026-10-27,warehouse,WH-DEL,Return Pickup Failed,9,3.0,2.0,3.0,4.72,6.0,0,788.0,Critical,General CX Anomaly — Manual Review
+2026-10-27,warehouse,WH-BOM,Late Delivery,17,5.07,4.0,3.35,3.51,11.9,1,1714.0,Critical,General CX Anomaly — Manual Review
+2026-10-26,city_tier,Tier-2,Late Delivery,37,7.71,5.0,4.8,14.31,29.3,3,4549.0,Critical,Regional 3PL / Carrier Capacity
+2026-10-26,intent,PLATFORM,Late Delivery,68,20.43,16.0,3.33,11.69,47.6,4,7211.0,Critical,General CX Anomaly — Manual Review
+2026-10-26,intent,PLATFORM,Return Pickup Failed,39,11.5,8.0,3.39,10.45,27.5,3,3760.0,Critical,General CX Anomaly — Manual Review
+2026-10-26,city_tier,Tier-2,Return Pickup Failed,19,4.46,3.0,4.26,9.24,14.5,1,1979.0,Critical,Regional 3PL / Carrier Capacity
+2026-10-26,brand,AuraGlow,Late Delivery,8,0.71,0.0,8.0,8.0,7.3,0,1314.0,Critical,General CX Anomaly — Manual Review
+2026-10-26,warehouse,WH-CCU,Return Pickup Failed,11,1.46,1.0,7.51,6.74,9.5,1,1466.0,Critical,General CX Anomaly — Manual Review
+2026-10-26,city_tier,Tier-3,Late Delivery,19,5.18,4.0,3.67,6.74,13.8,1,2239.0,Critical,Regional 3PL / Carrier Capacity
+2026-10-26,warehouse,WH-HYD,Late Delivery,11,2.93,2.0,3.76,6.07,8.1,0,1397.0,Critical,General CX Anomaly — Manual Review
+2026-10-26,warehouse,WH-DEL,Late Delivery,16,5.25,4.0,3.05,6.0,10.8,0,1662.0,Critical,General CX Anomaly — Manual Review
+2026-10-26,brand,ThreadLoom,Late Delivery,6,1.04,0.5,5.79,5.5,5.0,0,925.0,Critical,General CX Anomaly — Manual Review
+2026-10-26,warehouse,WH-BOM,Late Delivery,19,4.46,4.0,4.26,5.06,14.5,2,2646.0,Critical,General CX Anomaly — Manual Review
+2026-10-26,warehouse,WH-BLR,Late Delivery,15,4.79,4.0,3.13,4.95,10.2,2,1233.0,Critical,General CX Anomaly — Manual Review
+2026-10-26,warehouse,WH-DEL,Return Pickup Failed,9,2.68,2.0,3.36,4.72,6.3,1,772.0,Critical,General CX Anomaly — Manual Review
+2026-10-26,brand,AetherWear,Late Delivery,7,1.11,1.0,6.32,4.05,5.9,1,828.0,Critical,General CX Anomaly — Manual Review
+2026-10-26,brand,LuxeTint,Late Delivery,7,1.71,1.0,4.08,4.05,5.3,0,808.0,Critical,General CX Anomaly — Manual Review
+2026-10-26,warehouse,WH-BOM,Return Pickup Failed,7,2.43,2.0,2.88,3.37,4.6,1,641.0,Critical,General CX Anomaly — Manual Review
+2026-10-26,warehouse,WH-CCU,Late Delivery,7,3.0,2.0,2.33,3.37,4.0,0,378.0,Critical,General CX Anomaly — Manual Review
+2026-10-25,intent,PLATFORM,Late Delivery,55,19.14,16.0,2.87,8.77,35.9,3,5727.0,Critical,General CX Anomaly — Manual Review
+2026-10-25,city_tier,Tier-3,Late Delivery,21,4.61,4.0,4.56,8.5,16.4,0,2745.0,Critical,Regional 3PL / Carrier Capacity
+2026-10-25,city_tier,Tier-2,Late Delivery,23,7.14,5.0,3.22,8.05,15.9,2,2674.0,Critical,Regional 3PL / Carrier Capacity
+2026-10-25,intent,PLATFORM,Return Pickup Failed,29,10.79,8.0,2.69,7.08,18.2,2,2633.0,Critical,General CX Anomaly — Manual Review
+2026-10-25,city_tier,Tier-2,Return Pickup Failed,15,4.0,3.0,3.75,6.93,11.0,1,1651.0,Critical,Regional 3PL / Carrier Capacity
+2026-10-25,warehouse,WH-CCU,Late Delivery,11,2.79,2.0,3.95,6.07,8.2,0,1363.0,Critical,General CX Anomaly — Manual Review
+2026-10-25,warehouse,WH-DEL,Return Pickup Failed,11,2.39,2.0,4.6,6.07,8.6,0,1510.0,Critical,General CX Anomaly — Manual Review
+2026-10-25,brand,VelvetKnot,Late Delivery,6,0.82,0.0,6.0,6.0,5.2,0,942.0,Critical,General CX Anomaly — Manual Review
+2026-10-25,warehouse,WH-DEL,Late Delivery,14,4.93,4.0,2.84,5.0,9.1,1,1335.0,Critical,General CX Anomaly — Manual Review
+2026-10-25,warehouse,WH-BLR,Late Delivery,14,4.32,4.0,3.24,4.5,9.7,1,1555.0,Critical,General CX Anomaly — Manual Review
+2026-10-25,warehouse,WH-BLR,Return Pickup Failed,8,3.0,2.0,2.67,4.05,5.0,1,647.0,Critical,General CX Anomaly — Manual Review
+2026-10-25,brand,PeakWalk,Late Delivery,6,1.18,1.0,5.09,3.37,4.8,0,719.0,Critical,General CX Anomaly — Manual Review
+2026-10-25,brand,SoleCraft,Late Delivery,6,1.07,1.0,5.6,3.37,4.9,0,927.0,Critical,General CX Anomaly — Manual Review
+2026-10-24,city_tier,Tier-2,Late Delivery,32,6.29,5.0,5.09,12.07,25.7,0,3545.0,Critical,Regional 3PL / Carrier Capacity
+2026-10-24,intent,PLATFORM,Late Delivery,64,17.46,16.0,3.66,10.79,46.5,2,6658.0,Critical,General CX Anomaly — Manual Review
+2026-10-24,intent,PLATFORM,Return Pickup Failed,36,9.82,8.0,3.67,9.44,26.2,2,3306.0,Critical,General CX Anomaly — Manual Review
+2026-10-24,city_tier,Tier-3,Late Delivery,21,3.96,3.5,5.3,9.35,17.0,2,2943.0,Critical,Regional 3PL / Carrier Capacity
+2026-10-24,city_tier,Tier-3,Return Pickup Failed,14,2.36,2.0,5.94,8.09,11.6,0,1387.0,Critical,Regional 3PL / Carrier Capacity
+2026-10-24,city_tier,Tier-2,Return Pickup Failed,17,3.5,3.0,4.86,8.08,13.5,2,1967.0,Critical,Regional 3PL / Carrier Capacity
+2026-10-24,warehouse,WH-HYD,Late Delivery,13,2.36,2.0,5.52,7.42,10.6,0,1495.0,Critical,General CX Anomaly — Manual Review
+2026-10-24,warehouse,WH-DEL,Late Delivery,18,4.36,3.5,4.13,6.52,13.6,0,1802.0,Critical,General CX Anomaly — Manual Review
+2026-10-24,warehouse,WH-BLR,Return Pickup Failed,10,2.75,2.0,3.64,5.4,7.2,1,856.0,Critical,General CX Anomaly — Manual Review
+2026-10-24,warehouse,WH-BOM,Return Pickup Failed,9,2.04,2.0,4.42,4.72,7.0,0,857.0,Critical,General CX Anomaly — Manual Review
+2026-10-24,warehouse,WH-CCU,Late Delivery,9,2.68,2.0,3.36,4.72,6.3,1,934.0,Critical,General CX Anomaly — Manual Review
+2026-10-24,warehouse,WH-DEL,Return Pickup Failed,9,2.11,2.0,4.27,4.72,6.9,0,722.0,Critical,General CX Anomaly — Manual Review
+2026-10-24,brand,TickTheory,Late Delivery,8,0.93,1.0,8.0,4.72,7.1,0,1082.0,Critical,General CX Anomaly — Manual Review
+2026-10-24,brand,BlinkBits,Late Delivery,7,1.04,1.0,6.76,4.05,6.0,0,590.0,Critical,General CX Anomaly — Manual Review
+2026-10-24,brand,LuxeTint,Late Delivery,7,1.39,1.0,5.03,4.05,5.6,0,795.0,Critical,General CX Anomaly — Manual Review
+2026-10-24,warehouse,WH-BLR,Late Delivery,12,3.93,4.0,3.05,3.6,8.1,1,1470.0,Critical,General CX Anomaly — Manual Review
+2026-10-23,city_tier,Tier-2,Late Delivery,25,5.61,5.0,4.46,8.94,19.4,2,3013.0,Critical,Regional 3PL / Carrier Capacity
+2026-10-23,warehouse,WH-DEL,Late Delivery,17,3.86,3.0,4.41,8.08,13.1,0,1880.0,Critical,General CX Anomaly — Manual Review
+2026-10-23,intent,PLATFORM,Late Delivery,49,16.21,16.0,3.02,7.42,32.8,2,4683.0,Critical,General CX Anomaly — Manual Review
+2026-10-23,city_tier,Tier-3,Late Delivery,15,3.54,3.0,4.24,6.93,11.5,0,1621.0,Critical,Regional 3PL / Carrier Capacity
+2026-10-23,brand,VelvetKnot,Late Delivery,6,0.5,0.0,6.0,6.0,5.5,0,855.0,Critical,General CX Anomaly — Manual Review
+2026-10-23,city_tier,Tier-2,Return Pickup Failed,12,3.18,3.0,3.78,5.2,8.8,0,1162.0,Critical,Regional 3PL / Carrier Capacity
+2026-10-23,intent,PLATFORM,Return Pickup Failed,22,9.32,8.0,2.36,4.72,12.7,0,1808.0,Critical,General CX Anomaly — Manual Review
+2026-10-23,warehouse,WH-BLR,Late Delivery,12,3.54,4.0,3.39,3.6,8.5,0,1354.0,Critical,General CX Anomaly — Manual Review
+2026-10-23,warehouse,WH-CCU,Late Delivery,7,2.61,2.0,2.68,3.37,4.4,0,638.0,Critical,General CX Anomaly — Manual Review
+2026-10-23,brand,BlinkBits,Late Delivery,6,0.89,1.0,6.0,3.37,5.1,0,689.0,Critical,General CX Anomaly — Manual Review
+2026-10-22,intent,PLATFORM,Return Pickup Failed,37,8.18,8.0,4.52,9.78,28.8,0,3726.0,Critical,General CX Anomaly — Manual Review
+2026-10-22,city_tier,Tier-2,Return Pickup Failed,17,2.61,2.5,6.52,9.17,14.4,0,2076.0,Critical,Regional 3PL / Carrier Capacity
+2026-10-22,city_tier,Tier-3,Late Delivery,18,2.96,3.0,6.07,8.66,15.0,2,2444.0,Critical,Regional 3PL / Carrier Capacity
+2026-10-22,city_tier,Tier-3,Return Pickup Failed,14,1.82,2.0,7.69,8.09,12.2,0,1488.0,Critical,Regional 3PL / Carrier Capacity
+2026-10-22,intent,PLATFORM,Late Delivery,49,15.07,16.0,3.25,7.42,33.9,3,4654.0,Critical,General CX Anomaly — Manual Review
+2026-10-22,city_tier,Tier-2,Late Delivery,21,5.07,5.0,4.14,7.16,15.9,1,2032.0,Critical,Regional 3PL / Carrier Capacity
+2026-10-22,warehouse,WH-DEL,Late Delivery,14,3.64,3.0,3.84,6.35,10.4,0,1363.0,Critical,General CX Anomaly — Manual Review
+2026-10-22,warehouse,WH-DEL,Return Pickup Failed,11,1.68,2.0,6.55,6.07,9.3,0,1521.0,Critical,General CX Anomaly — Manual Review
+2026-10-22,warehouse,WH-HYD,Return Pickup Failed,10,1.18,1.0,8.48,6.07,8.8,0,820.0,Critical,General CX Anomaly — Manual Review
+2026-10-22,brand,ThreadLoom,Late Delivery,6,0.79,0.0,6.0,6.0,5.2,0,845.0,Critical,General CX Anomaly — Manual Review
+2026-10-22,warehouse,WH-CCU,Late Delivery,8,2.36,2.0,3.39,4.05,5.6,0,969.0,Critical,General CX Anomaly — Manual Review
+2026-10-22,warehouse,WH-BLR,Return Pickup Failed,7,2.46,2.0,2.84,3.37,4.5,0,748.0,Critical,General CX Anomaly — Manual Review
+2026-10-22,brand,LuxeTint,Late Delivery,6,1.25,1.0,4.8,3.37,4.8,0,542.0,Critical,General CX Anomaly — Manual Review
+2026-10-21,intent,PLATFORM,Late Delivery,30,14.5,15.5,2.07,3.68,15.5,1,1600.0,Critical,General CX Anomaly — Manual Review
+2026-10-21,city_tier,Metro,Late Delivery,15,6.64,6.5,2.26,3.33,8.4,0,899.0,Warning,Regional 3PL / Carrier Capacity
+2026-10-09,intent,PLATFORM,Refund Delay,34,16.18,12.0,2.1,6.35,17.8,1,3129.0,Critical,Payment Gateway / FinOps Delay
+2026-10-09,intent,PLATFORM,Payment / Double Charge,22,9.64,7.0,2.28,5.06,12.4,7,1970.0,Critical,Payment Gateway / FinOps Delay
+2026-10-09,warehouse,WH-CCU,Payment / Double Charge,7,1.18,1.0,5.94,4.05,5.8,3,832.0,Critical,Payment Gateway / FinOps Delay
+2026-10-09,warehouse,WH-CCU,Refund Delay,8,2.04,2.0,3.93,4.05,6.0,0,1163.0,Critical,Payment Gateway / FinOps Delay
+2026-10-09,warehouse,WH-BLR,Refund Delay,9,4.04,3.0,2.23,3.46,5.0,1,873.0,Warning,Payment Gateway / FinOps Delay
+2026-10-09,city_tier,Tier-2,Refund Delay,15,5.89,5.0,2.55,3.37,9.1,1,1611.0,Critical,Payment Gateway / FinOps Delay
+2026-10-09,warehouse,WH-BOM,Payment / Double Charge,9,2.54,2.0,3.55,3.15,6.5,3,1170.0,Critical,Payment Gateway / FinOps Delay
+2026-10-08,city_tier,Metro,Payment / Double Charge,15,3.43,3.0,4.38,6.93,11.6,3,1635.0,Critical,Payment Gateway / FinOps Delay
+2026-10-08,intent,PLATFORM,Refund Delay,31,15.54,12.0,2.0,5.48,15.5,2,2784.0,Critical,Payment Gateway / FinOps Delay
+2026-10-08,intent,PLATFORM,Payment / Double Charge,23,9.0,7.0,2.56,5.4,14.0,5,2256.0,Critical,Payment Gateway / FinOps Delay
+2026-10-08,warehouse,WH-BOM,Refund Delay,12,3.61,3.0,3.33,5.2,8.4,0,1425.0,Critical,Payment Gateway / FinOps Delay
+2026-10-08,city_tier,Tier-2,Refund Delay,13,5.57,4.5,2.33,3.82,7.4,0,1364.0,Critical,Payment Gateway / FinOps Delay
+2026-10-07,intent,PLATFORM,Refund Delay,44,14.36,11.5,3.06,9.58,29.6,1,4748.0,Critical,Payment Gateway / FinOps Delay
+2026-10-07,city_tier,Tier-2,Payment / Double Charge,13,2.61,2.0,4.99,7.42,10.4,7,1720.0,Critical,Payment Gateway / FinOps Delay
+2026-10-07,intent,PLATFORM,Payment / Double Charge,28,8.18,7.0,3.42,7.08,19.8,9,3191.0,Critical,Payment Gateway / FinOps Delay
+2026-10-07,city_tier,Tier-2,Refund Delay,20,5.07,4.5,3.94,6.97,14.9,1,2559.0,Critical,Payment Gateway / FinOps Delay
+2026-10-07,warehouse,WH-CCU,Refund Delay,12,1.64,2.0,7.3,6.74,10.4,0,1611.0,Critical,Payment Gateway / FinOps Delay
+2026-10-07,brand,TickTheory,Payment / Double Charge,6,0.36,0.0,6.0,6.0,5.6,1,946.0,Critical,Payment Gateway / FinOps Delay
+2026-10-07,warehouse,WH-DEL,Payment / Double Charge,9,1.71,1.0,5.25,5.4,7.3,3,1181.0,Critical,Payment Gateway / FinOps Delay
+2026-10-07,warehouse,WH-BLR,Payment / Double Charge,8,2.04,1.0,3.93,4.72,6.0,1,1060.0,Critical,Payment Gateway / FinOps Delay
+2026-10-07,city_tier,Metro,Payment / Double Charge,12,3.07,2.5,3.91,4.27,8.9,2,1539.0,Critical,Payment Gateway / FinOps Delay
+2026-10-07,warehouse,WH-DEL,Refund Delay,12,3.75,3.5,3.2,3.82,8.2,0,1373.0,Critical,Payment Gateway / FinOps Delay
+2026-10-07,warehouse,WH-BLR,Refund Delay,9,3.71,3.0,2.42,3.46,5.3,0,778.0,Critical,Payment Gateway / FinOps Delay
+2026-10-07,warehouse,WH-BOM,Payment / Double Charge,7,2.18,2.0,3.21,3.37,4.8,3,784.0,Critical,Payment Gateway / FinOps Delay
+2026-10-07,city_tier,Metro,Refund Delay,16,6.89,6.0,2.32,3.37,9.1,0,1490.0,Critical,Payment Gateway / FinOps Delay
+2026-10-06,intent,PLATFORM,Refund Delay,33,13.64,11.5,2.42,6.34,19.4,0,3224.0,Critical,Payment Gateway / FinOps Delay
+2026-10-06,intent,PLATFORM,Payment / Double Charge,19,7.75,7.0,2.45,4.05,11.2,4,1564.0,Critical,Payment Gateway / FinOps Delay
+2026-10-06,warehouse,WH-DEL,Payment / Double Charge,7,1.57,1.0,4.45,4.05,5.4,1,712.0,Critical,Payment Gateway / FinOps Delay
+2026-10-06,warehouse,WH-BLR,Refund Delay,10,3.5,3.0,2.86,4.04,6.5,0,1212.0,Critical,Payment Gateway / FinOps Delay
+2026-10-06,city_tier,Metro,Refund Delay,17,6.43,6.0,2.64,3.71,10.6,0,1690.0,Critical,Payment Gateway / FinOps Delay
+2026-10-06,city_tier,Tier-2,Refund Delay,12,4.93,4.5,2.43,3.37,7.1,0,1232.0,Critical,Payment Gateway / FinOps Delay
+2026-10-05,intent,PLATFORM,Refund Delay,36,12.75,11.0,2.82,7.54,23.2,2,3978.0,Critical,Payment Gateway / FinOps Delay
+2026-10-05,warehouse,WH-HYD,Refund Delay,8,1.43,1.0,5.6,4.72,6.6,0,1258.0,Critical,Payment Gateway / FinOps Delay
+2026-10-05,city_tier,Metro,Refund Delay,17,6.0,6.0,2.83,4.49,11.0,1,1783.0,Critical,Payment Gateway / FinOps Delay
+2026-10-05,warehouse,WH-BLR,Refund Delay,10,3.29,3.0,3.04,4.04,6.7,1,1083.0,Critical,Payment Gateway / FinOps Delay
+2026-10-05,warehouse,WH-DEL,Refund Delay,9,3.36,3.0,2.68,3.46,5.6,1,917.0,Critical,Payment Gateway / FinOps Delay
+2026-10-05,intent,PLATFORM,Payment / Double Charge,16,7.5,7.0,2.13,3.04,8.5,3,1160.0,Warning,Payment Gateway / FinOps Delay
+2026-10-04,city_tier,Tier-2,Refund Delay,18,4.18,4.0,4.31,6.3,13.8,1,2357.0,Critical,Payment Gateway / FinOps Delay
+2026-10-04,intent,PLATFORM,Refund Delay,31,12.14,11.0,2.55,6.03,18.9,1,3208.0,Critical,Payment Gateway / FinOps Delay
+2026-10-04,intent,PLATFORM,Payment / Double Charge,16,7.14,6.5,2.24,3.73,8.9,8,1296.0,Critical,Payment Gateway / FinOps Delay
+2026-10-04,warehouse,WH-BLR,Refund Delay,9,3.14,3.0,2.86,3.46,5.9,0,1094.0,Critical,Payment Gateway / FinOps Delay
+2026-10-04,warehouse,WH-BOM,Refund Delay,9,3.14,3.0,2.86,3.46,5.9,1,991.0,Critical,Payment Gateway / FinOps Delay
+2026-10-03,intent,PLATFORM,Refund Delay,30,11.57,11.0,2.59,5.73,18.4,0,2410.0,Critical,Payment Gateway / FinOps Delay
+2026-10-03,warehouse,WH-DEL,Refund Delay,12,2.96,3.0,4.05,5.2,9.0,0,1041.0,Critical,Payment Gateway / FinOps Delay
+2026-10-03,city_tier,Metro,Refund Delay,17,5.46,6.0,3.11,4.49,11.5,0,1553.0,Critical,Payment Gateway / FinOps Delay
+2026-10-03,intent,PLATFORM,Payment / Double Charge,16,6.75,6.0,2.37,4.08,9.2,4,1398.0,Critical,Payment Gateway / FinOps Delay
+2026-10-02,intent,PLATFORM,Payment / Double Charge,21,6.11,6.0,3.44,6.12,14.9,8,1838.0,Critical,Payment Gateway / FinOps Delay
+2026-10-02,warehouse,WH-BOM,Payment / Double Charge,7,1.61,1.0,4.36,4.05,5.4,3,447.0,Critical,Payment Gateway / FinOps Delay
+2026-09-30,brand,SoleCraft,Late Delivery,6,0.96,1.0,6.0,5.0,5.0,0,632.0,Critical,General CX Anomaly — Manual Review
+2026-09-18,brand,VelvetKnot,Size / Fit Issue,8,1.96,1.0,4.07,4.72,6.0,0,883.0,Critical,Brand / Product Quality & Size Chart
+2026-09-16,brand,VelvetKnot,Damaged / Quality Defect,7,1.54,1.0,4.56,4.05,5.5,2,663.0,Critical,Brand / Product Quality & Size Chart
+2026-09-14,brand,VelvetKnot,Size / Fit Issue,7,1.57,1.0,4.45,4.05,5.4,0,527.0,Critical,Brand / Product Quality & Size Chart
+2026-09-13,brand,VelvetKnot,Size / Fit Issue,6,1.5,1.0,4.0,3.37,4.5,1,739.0,Critical,Brand / Product Quality & Size Chart
+2026-09-13,city_tier,Metro,Late Delivery,16,6.36,6.0,2.52,3.37,9.6,2,1240.0,Critical,Regional 3PL / Carrier Capacity
+2026-09-08,warehouse,WH-DEL,Return Pickup Failed,7,2.21,2.0,3.16,3.37,4.8,0,412.0,Critical,General CX Anomaly — Manual Review
+2026-09-07,warehouse,WH-BOM,Size / Fit Issue,10,3.25,3.0,3.08,4.04,6.8,1,728.0,Critical,General CX Anomaly — Manual Review
+2026-09-05,brand,VelvetKnot,Size / Fit Issue,7,0.75,1.0,7.0,4.05,6.2,1,932.0,Critical,Brand / Product Quality & Size Chart
+2026-09-05,intent,PLATFORM,Size / Fit Issue,26,13.64,12.0,1.91,4.04,12.4,4,1458.0,Critical,General CX Anomaly — Manual Review
+2026-09-05,warehouse,WH-HYD,Size / Fit Issue,7,2.11,2.0,3.32,3.37,4.9,1,507.0,Critical,General CX Anomaly — Manual Review
+2026-09-02,warehouse,WH-HYD,Late Delivery,7,2.46,2.0,2.84,3.37,4.5,1,468.0,Critical,General CX Anomaly — Manual Review
+2026-08-31,intent,PLATFORM,Late Delivery,25,14.07,14.0,1.78,2.94,10.9,2,1671.0,Warning,General CX Anomaly — Manual Review
+2026-08-27,warehouse,WH-DEL,Size / Fit Issue,9,3.25,3.0,2.77,3.46,5.8,0,564.0,Critical,General CX Anomaly — Manual Review
+2026-08-23,warehouse,WH-BOM,Missing Item,14,4.57,2.5,3.06,3.1,9.4,5,968.0,Critical,Warehouse Ops / Mis-Pick
+2026-08-21,warehouse,WH-BOM,Wrong Item Delivered,21,7.93,3.5,2.65,3.93,13.1,5,1403.0,Critical,Warehouse Ops / Mis-Pick
+2026-08-20,warehouse,WH-BOM,Wrong Item Delivered,24,7.14,2.5,3.36,5.8,16.9,6,2279.0,Critical,Warehouse Ops / Mis-Pick
+2026-08-20,warehouse,WH-BOM,Missing Item,9,4.0,1.0,2.25,5.4,5.0,3,722.0,Critical,Warehouse Ops / Mis-Pick
+2026-08-20,city_tier,Tier-2,Wrong Item Delivered,13,3.46,3.0,3.75,3.37,9.5,3,1334.0,Critical,General CX Anomaly — Manual Review
+2026-08-19,warehouse,WH-BOM,Missing Item,12,3.61,1.0,3.33,7.42,8.4,1,673.0,Critical,Warehouse Ops / Mis-Pick
+2026-08-19,warehouse,WH-BOM,Wrong Item Delivered,23,6.43,2.5,3.58,5.53,16.6,2,1752.0,Critical,Warehouse Ops / Mis-Pick
+2026-08-19,intent,PLATFORM,Wrong Item Delivered,27,11.75,8.0,2.3,3.2,15.2,2,1566.0,Warning,General CX Anomaly — Manual Review
+2026-08-19,city_tier,Metro,Wrong Item Delivered,13,5.64,4.0,2.3,3.04,7.4,1,861.0,Critical,General CX Anomaly — Manual Review
+2026-08-19,intent,PLATFORM,Missing Item,16,6.96,5.5,2.3,2.83,9.0,2,761.0,Warning,General CX Anomaly — Manual Review
+2026-08-18,warehouse,WH-BOM,Missing Item,12,3.36,1.0,3.57,7.42,8.6,2,1008.0,Critical,Warehouse Ops / Mis-Pick
+2026-08-18,warehouse,WH-BOM,Wrong Item Delivered,20,5.79,2.0,3.46,6.07,14.2,2,1390.0,Critical,Warehouse Ops / Mis-Pick
+2026-08-18,intent,PLATFORM,Wrong Item Delivered,26,11.07,8.0,2.35,3.47,14.9,2,1346.0,Critical,General CX Anomaly — Manual Review
+2026-08-17,warehouse,WH-BOM,Missing Item,11,3.04,1.0,3.62,6.74,8.0,0,941.0,Critical,Warehouse Ops / Mis-Pick
+2026-08-17,brand,CloudStep,Wrong Item Delivered,6,0.43,0.0,6.0,6.0,5.6,1,904.0,Critical,General CX Anomaly — Manual Review
+2026-08-16,warehouse,WH-BOM,Wrong Item Delivered,18,5.04,2.0,3.57,7.19,13.0,5,1703.0,Critical,Warehouse Ops / Mis-Pick
+2026-08-16,warehouse,WH-BOM,Missing Item,8,2.82,1.0,2.84,4.72,5.2,3,582.0,Critical,Warehouse Ops / Mis-Pick
+2026-08-16,intent,PLATFORM,Wrong Item Delivered,21,10.43,8.0,2.01,2.92,10.6,6,1296.0,Warning,General CX Anomaly — Manual Review
+2026-08-15,warehouse,WH-BOM,Missing Item,8,2.57,1.0,3.11,4.72,5.4,1,499.0,Critical,Warehouse Ops / Mis-Pick
+2026-08-14,warehouse,WH-BOM,Wrong Item Delivered,18,4.39,2.0,4.1,10.79,13.6,4,1889.0,Critical,Warehouse Ops / Mis-Pick
+2026-08-14,city_tier,Metro,Wrong Item Delivered,16,4.39,3.0,3.64,5.85,11.6,4,1497.0,Critical,General CX Anomaly — Manual Review
+2026-08-14,warehouse,WH-BOM,Missing Item,9,2.25,1.0,4.0,5.4,6.8,3,814.0,Critical,Warehouse Ops / Mis-Pick
+2026-08-14,intent,PLATFORM,Wrong Item Delivered,24,9.82,8.0,2.44,3.6,14.2,5,1752.0,Critical,General CX Anomaly — Manual Review
+2026-08-13,warehouse,WH-BOM,Wrong Item Delivered,19,3.86,2.0,4.93,11.47,15.1,3,1794.0,Critical,Warehouse Ops / Mis-Pick
+2026-08-13,city_tier,Metro,Wrong Item Delivered,14,3.96,3.0,3.53,6.35,10.0,2,1256.0,Critical,General CX Anomaly — Manual Review
+2026-08-13,intent,PLATFORM,Wrong Item Delivered,24,9.25,8.0,2.59,4.32,14.8,3,1808.0,Critical,General CX Anomaly — Manual Review
+2026-08-13,warehouse,WH-BOM,Missing Item,7,2.07,1.0,3.38,4.05,4.9,2,613.0,Critical,Warehouse Ops / Mis-Pick
+2026-08-12,warehouse,WH-BOM,Wrong Item Delivered,24,3.07,2.0,7.81,14.84,20.9,5,2025.0,Critical,Warehouse Ops / Mis-Pick
+2026-08-12,warehouse,WH-BOM,Missing Item,12,1.64,1.0,7.3,7.42,10.4,3,1251.0,Critical,Warehouse Ops / Mis-Pick
+2026-08-12,intent,PLATFORM,Wrong Item Delivered,29,8.54,8.0,3.4,7.08,20.5,5,1941.0,Critical,General CX Anomaly — Manual Review
+2026-08-12,city_tier,Metro,Wrong Item Delivered,14,3.54,3.0,3.96,6.35,10.5,1,981.0,Critical,General CX Anomaly — Manual Review
+2026-08-11,warehouse,WH-BOM,Wrong Item Delivered,18,2.5,2.0,7.2,10.79,15.5,6,2086.0,Critical,Warehouse Ops / Mis-Pick
+2026-08-11,city_tier,Metro,Wrong Item Delivered,15,3.04,3.0,4.94,6.93,12.0,6,1460.0,Critical,General CX Anomaly — Manual Review
+2026-08-11,intent,PLATFORM,Wrong Item Delivered,25,7.89,7.5,3.17,6.39,17.1,8,2100.0,Critical,General CX Anomaly — Manual Review
+2026-08-11,warehouse,WH-BOM,Missing Item,10,1.36,1.0,7.37,6.07,8.6,3,1087.0,Critical,Warehouse Ops / Mis-Pick
+2026-08-10,warehouse,WH-BOM,Wrong Item Delivered,9,2.25,2.0,4.0,4.95,6.8,2,806.0,Critical,Warehouse Ops / Mis-Pick
+2026-08-10,warehouse,WH-BOM,Missing Item,8,1.14,1.0,7.0,4.72,6.9,1,858.0,Critical,Warehouse Ops / Mis-Pick
+2026-08-03,warehouse,WH-BLR,Size / Fit Issue,7,2.75,2.0,2.55,3.37,4.2,0,314.0,Critical,General CX Anomaly — Manual Review
+2026-08-03,warehouse,WH-CCU,Late Delivery,7,1.79,2.0,3.92,3.37,5.2,0,594.0,Critical,General CX Anomaly — Manual Review
+2026-08-03,intent,PLATFORM,Size / Fit Issue,25,13.39,13.5,1.87,3.1,11.6,1,999.0,Warning,General CX Anomaly — Manual Review
+2026-08-02,warehouse,WH-DEL,Late Delivery,9,3.54,3.0,2.55,3.46,5.5,0,590.0,Critical,General CX Anomaly — Manual Review
+2026-07-29,city_tier,Tier-2,Late Delivery,14,5.0,5.0,2.8,4.02,9.0,0,968.0,Critical,Regional 3PL / Carrier Capacity
+2026-07-29,intent,PLATFORM,Wrong Item Delivered,16,7.86,7.5,2.04,3.1,8.1,4,1084.0,Warning,General CX Anomaly — Manual Review
+2026-07-25,warehouse,WH-DEL,Size / Fit Issue,9,3.25,3.0,2.77,3.46,5.8,2,780.0,Critical,General CX Anomaly — Manual Review
+2026-07-23,warehouse,WH-BOM,Size / Fit Issue,10,2.86,2.5,3.5,4.74,7.1,0,894.0,Critical,General CX Anomaly — Manual Review
+2026-06-22,intent,PLATFORM,Damaged / Quality Defect,16,7.65,8.0,2.09,2.83,8.4,5,1143.0,Warning,General CX Anomaly — Manual Review
+2026-06-17,warehouse,WH-BLR,Payment / Double Charge,7,1.13,1.0,6.18,4.05,5.9,1,758.0,Critical,Payment Gateway / FinOps Delay

@@ -1,0 +1,5 @@
+action_id,issue_area,owner,status,metric_name,treat_pre_pct,treat_post_pct,ctrl_pre_pct,ctrl_post_pct,naive_diff_pp,did_impact_pp
+ACT-001,WH-BOM Wrong/Missing Item Surge,Supply Chain Ops — West,Implemented — Monitoring,WH-BOM Wrong/Missing Item Share (%),60.68,6.07,11.41,12.01,-54.61,-55.21
+ACT-002,VelvetKnot Size & Stitching Defects,Category & Brand QA,Implemented — Monitoring,VelvetKnot Size/Quality Share (%),67.02,14.89,22.09,23.26,-52.12,-53.29
+ACT-003,Prepaid Refund Delay & Double Debit,Payments & FinOps,Implemented — Monitoring,Prepaid Refund SLA Breach (%),76.34,20.97,32.49,34.64,-55.37,-57.52
+ACT-004,Festive Tier-2/3 Late Delivery & Pickup,Logistics & 3PL Partnerships,In Progress,Tier-2/3 Late Delivery/Pickup Share (%),59.96,24.04,24.69,26.59,-35.91,-37.82
