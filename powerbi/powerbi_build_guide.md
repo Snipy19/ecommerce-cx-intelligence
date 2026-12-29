@@ -1,6 +1,6 @@
 # Power BI Desktop Build Guide (10-Minute Import)
 
-Because `.pbix` is a proprietary binary format, this folder supplies clean star-schema CSVs plus copy-paste DAX so you can assemble the native Power BI dashboard in ~10 minutes.
+Open [CX Operations/CX.pbip](CX%20Operations/CX.pbip) in Power BI Desktop. Choose Refresh to load the embedded synthetic snapshot. Select August and Mumbai on Warehouse Investigation to explore the incident. The following instructions cover building an additional model using the detailed CSV exports.
 
 ## 1. Load Data (`Get Data -> Text/CSV`)
 Import every CSV from `powerbi/star_schema/`:

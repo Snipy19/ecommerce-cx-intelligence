@@ -1,4 +1,4 @@
-"""Build formatted 6-tab Excel Executive Workbook with live formulas & charts.
+"""Build formatted 7-tab Excel Executive Workbook with live formulas & charts.
 
 Tabs:
 1. Executive Summary       (KPI cards linked via formulas, intent Pareto, embedded bar chart)
@@ -372,6 +372,32 @@ def build_workbook() -> str:
         ws_exec.cell(rr, 8).alignment = Alignment(horizontal="center")
 
     _auto_fit(ws_exec, min_w=13, max_w=28)
+    pilot = wb.create_sheet("Warehouse Pilot")
+    _add_title_banner(pilot, "Mumbai warehouse | Pilot economics",
+                      "Simulated INC-001. Edit the blue assumption cells to compare one comparable incident.", 4)
+    incident = next(row for row in spike_eval["incidents"] if row["incident_id"] == "INC-001")
+    pilot["A4"] = "Modeled excess support cost (INR)"
+    pilot["B4"] = incident["est_cost_at_risk_inr"]
+    pilot["A5"] = "Proposed pilot spend (INR)"
+    pilot["B5"] = 10000
+    for col, label in enumerate(("Scenario", "Preventable share", "Break-even spend (INR)", "Net benefit (INR)"), 1):
+        pilot.cell(8, col, label)
+    _style_header_row(pilot, 8, 4)
+    for row, (label, share) in enumerate((("Conservative", 0.25), ("Base", 0.50), ("Upside", 0.75)), 9):
+        pilot.cell(row, 1, label)
+        pilot.cell(row, 2, share).number_format = "0%"
+        pilot.cell(row, 3, f"=$B$4*B{row}")
+        pilot.cell(row, 4, f"=C{row}-$B$5")
+        for col in (3, 4):
+            pilot.cell(row, col).number_format = '#,##0.00;[Red](#,##0.00);0'
+    for address in ("B5", "B9", "B10", "B11"):
+        pilot[address].fill = PatternFill("solid", fgColor="DBEAFE")
+    pilot["A14"] = "Decision rule"
+    pilot.merge_cells("A15:D15")
+    pilot["A15"] = "Pilot when preventable support cost exceeds spend and packing throughput meets the guardrail."
+    pilot.sheet_view.showGridLines = False
+    for col, width in zip("ABCD", (40, 22, 29, 24)):
+        pilot.column_dimensions[col].width = width
     wb.save(EXCEL_WORKBOOK_PATH)
     print(f"Saved Excel executive workbook: {EXCEL_WORKBOOK_PATH}")
     return str(EXCEL_WORKBOOK_PATH)

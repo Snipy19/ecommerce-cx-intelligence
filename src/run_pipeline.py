@@ -21,7 +21,7 @@ def main() -> None:
         ("Training & evaluating NLP models (time-split)", train_and_evaluate),
         ("Running MAD anomaly spike detector & topic clustering", run_spike_detection),
         ("Running PSI & vocabulary drift monitor", run_drift_monitor),
-        ("Building 6-tab Excel executive workbook", build_workbook),
+        ("Building 7-tab Excel executive workbook", build_workbook),
         ("Exporting Power BI star-schema pack & Evidence Packs", build_powerbi_and_evidence_packs),
         ("Exporting static dashboard assets", export_web_data),
     ]

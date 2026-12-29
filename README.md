@@ -1,4 +1,4 @@
-﻿# E-commerce CX Intelligence
+# E-commerce CX Intelligence
 
 **Should a marketplace operations team fund a packing-line change after a surge in wrong-item complaints?** This portfolio follows that decision from ticket text and order records to an incident alert, a cost estimate and a proposed warehouse audit. The case uses a fictional Indian marketplace with 60,000 orders and 19,162 support tickets over 180 days.
 
@@ -45,6 +45,16 @@ python -m venv .venv
 ```
 
 On Linux or macOS use `.venv/bin/python`. The pipeline rebuilds generated datasets, model files, reports and web assets. To explore the API, run `python -m uvicorn api:app --app-dir src` in the activated environment and open **http://localhost:8000/docs**. Run the API and static demo on separate ports if using both.
+
+## Excel and Power BI walkthrough
+
+Open **Warehouse Pilot** in the [Excel workbook](deliverables/voc_cx_executive_workbook.xlsx). Change the proposed spend or preventable share. At 50% preventability, the Mumbai estimate supports INR 11,524.50 in break-even spend per comparable episode. At the illustrative INR 10,000 spend, modeled net benefit is INR 1,524.50.
+
+Download the [Power BI project bundle](deliverables/cx_powerbi_project.zip), extract it and open `CX.pbip` in Power BI Desktop. Refresh once to import the embedded, aggregated ticket snapshot. **Executive CX Overview** shows service levels, demand and cost. On **Warehouse Investigation**, select August and Mumbai Bhiwandi Hub. The daily trend and complaint mix respond to both filters. The incident evidence pack uses a narrower August 10–24 window.
+
+![Static preview of executive KPIs, monthly demand and cost by intent](powerbi/executive-preview.png)
+
+The image is a static rendering of the report data. The project definitions and embedded data have been validated. Desktop rendering remains unverified.
 
 ## Analyst deliverables
 

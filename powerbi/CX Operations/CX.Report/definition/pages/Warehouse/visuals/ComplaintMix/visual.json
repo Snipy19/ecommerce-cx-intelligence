@@ -1,0 +1,74 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.1.0/schema.json",
+  "name": "ComplaintMix",
+  "position": {
+    "x": 625,
+    "y": 178,
+    "width": 625,
+    "height": 510,
+    "z": 803
+  },
+  "visual": {
+    "visualType": "barChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "CX"
+                    }
+                  },
+                  "Property": "Intent"
+                }
+              },
+              "queryRef": "CX.Intent"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "CX"
+                    }
+                  },
+                  "Property": "Ticket volume"
+                }
+              },
+              "queryRef": "CX.Ticket volume"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Contact mix in selected warehouses'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

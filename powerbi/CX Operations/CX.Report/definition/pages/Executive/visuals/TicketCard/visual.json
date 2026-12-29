@@ -1,0 +1,57 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.1.0/schema.json",
+  "name": "TicketCard",
+  "position": {
+    "x": 360,
+    "y": 12,
+    "width": 280,
+    "height": 145,
+    "z": 372
+  },
+  "visual": {
+    "visualType": "card",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "CX"
+                    }
+                  },
+                  "Property": "Ticket volume"
+                }
+              },
+              "queryRef": "CX.Ticket volume"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Support tickets'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

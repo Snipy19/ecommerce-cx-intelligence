@@ -151,8 +151,12 @@ def test_excel_powerbi_and_evidence_deliverables():
         "SLA & Funnel",
         "CX Action Tracker",
         "Comm Redesign Matrix",
+        "Warehouse Pilot",
     ]
     assert wb.sheetnames == expected_tabs
+    pilot = wb["Warehouse Pilot"]
+    assert pilot["C10"].value == "=$B$4*B10"
+    assert pilot["D10"].value == "=C10-$B$5"
     ws_exec = wb["Executive Summary"]
     assert str(ws_exec["A5"].value).startswith("=")
 
@@ -176,3 +180,33 @@ def test_browser_payload_is_strict_json_and_totals_reconcile():
         incident["est_cost_at_risk_inr"] for incident in results["incidents"]
     )
     assert results["strict_alert_match_rate"] <= results["alert_precision_explained"]
+
+
+def test_powerbi_snapshot_matches_ticket_facts():
+    import base64
+    import re
+    import zlib
+
+    project = POWERBI_DIR / "CX Operations"
+    model = json.loads((project / "CX.SemanticModel/model.bim").read_text())
+    table = model["model"]["tables"][0]
+    source = " ".join(table["partitions"][0]["source"]["expression"])
+    chunks = re.search(r"Text.Combine\(\{(.*?)\}\)", source).group(1)
+    rows = json.loads(zlib.decompress(base64.b64decode("".join(json.loads("[" + chunks + "]"))), -15))
+    snapshot = pd.DataFrame(rows, columns=[column["name"] for column in table["columns"]])
+    tickets = pd.read_csv(PROCESSED_DIR / "tickets_enriched_summary.csv")
+    assert snapshot.Tickets.sum() == len(tickets)
+    assert snapshot.Breaches.sum() == tickets.sla_breached.sum()
+    assert snapshot.SupportCost.sum() == pytest.approx(tickets.total_support_cost_inr.sum())
+    report = project / "CX.Report/definition/pages"
+    pages = json.loads((report / "pages.json").read_text())["pageOrder"]
+    assert pages == ["Executive", "Warehouse"]
+    known = {field["name"] for field in table["columns"] + table["measures"]}
+    for page in pages:
+        visuals = list((report / page / "visuals").glob("*/visual.json"))
+        assert len(visuals) >= 5
+        for visual in visuals:
+            content = json.loads(visual.read_text())
+            for role in content["visual"]["query"]["queryState"].values():
+                for projection in role["projections"]:
+                    assert projection["queryRef"].removeprefix("CX.") in known

@@ -4,6 +4,7 @@ from __future__ import annotations
 import json
 import pandas as pd
 
+from build_powerbi_project import build_project
 from config import EVIDENCE_DIR, OUTPUTS_DIR, POWERBI_DIR, PROCESSED_DIR, RAW_DIR, ensure_dirs
 
 DAX_MEASURES = """// =========================================================================
@@ -91,7 +92,7 @@ SUM(daily_spike_alerts[est_cost_at_risk_inr])
 
 BUILD_GUIDE = """# Power BI Desktop Build Guide (10-Minute Import)
 
-Because `.pbix` is a proprietary binary format, this folder supplies clean star-schema CSVs plus copy-paste DAX so you can assemble the native Power BI dashboard in ~10 minutes.
+Open [CX Operations/CX.pbip](CX%20Operations/CX.pbip) in Power BI Desktop. Choose Refresh to load the embedded synthetic snapshot. Select August and Mumbai on Warehouse Investigation to explore the incident. The following instructions cover building an additional model using the detailed CSV exports.
 
 ## 1. Load Data (`Get Data -> Text/CSV`)
 Import every CSV from `powerbi/star_schema/`:
@@ -126,8 +127,11 @@ Create a blank table `_Measures` and paste the formulas from `dax_measures.dax`.
 """
 
 
+
+
 def build_powerbi_and_evidence_packs() -> dict:
     ensure_dirs()
+    build_project()
     ss_dir = POWERBI_DIR / "star_schema"
     ss_dir.mkdir(parents=True, exist_ok=True)
 
