@@ -153,6 +153,12 @@ async function init(){
     for(const [key,[label]] of Object.entries(views))$("dimension").add(new Option(label,key));
     $("quality").textContent=number.format(details.quality.repeat_delivered_buyers)+" of "+number.format(details.quality.delivered_buyers)+" delivered-order customers purchased more than once.";
     $("model").textContent="Historical risk benchmark: ROC-AUC "+model.roc_auc.toFixed(3)+". The validation threshold produced "+number.format(model.confusion_matrix[0][1])+" false positives on the later test set. Keep it out of automatic routing.";
+    fetchData("reviews").then(result=>{
+      $("reviews").textContent="Language check: "+result.language_sample.pt+" of "+result.language_sample_size+
+        " sampled long reviews were classified as Portuguese. On "+number.format(result.test_count)+
+        " later reviews, the text model reached "+result.proxy_macro_f1.toFixed(3)+
+        " macro-F1 for low versus high star ratings. Ratings are sentiment proxies. Three-star reviews were excluded.";
+    }).catch(()=>{$("reviews").textContent="Review evaluation unavailable.";});
     restore();
     window.onpopstate=restore;
     $("month").onchange=update;

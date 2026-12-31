@@ -17,3 +17,4 @@ de59d97 published the interactive dashboard. PR 2 tracks the historical analysis
 9ab5ede added the decision workspace. The Linux workflow now exercises the same interactions in Chromium after pytest.
 
 First-visit guide and boxed navigation tested in Edge, including dismissal, reload, reopening and completion. Deep links skip the automatic guide.
+0dc2bb4 delivered the guide. Review evaluation used 8,794 held-out comments. Only aggregate metrics are published.
