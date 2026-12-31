@@ -5,3 +5,4 @@ Development branch: feature/cx-intelligence-v2. Baseline: 7614fbc. Public baseli
 The audit and baseline tests are complete. Historical import, historical dashboard, model evaluation, design changes, deployment and acceptance checks are pending. The original simulation remains available. Use git log --oneline main..HEAD for milestone identifiers.
 4403a03 recorded the passing baseline. The Olist archive now reconciles 99,441 orders, 96,470 eligible deliveries and BRL 16,008,872.12 in payment records.
 dba5939 published the historical importer. The historical default page now renders in Edge, switches themes, filters the trend and fits a 390px viewport. The prior dashboard remains at simulation.html.
+cf55190 published the historical dashboard. Delivery-risk evaluation ran on 25,352 later purchases with a strictly historical training-label cutoff.

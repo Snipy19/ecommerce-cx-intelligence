@@ -1,0 +1,14 @@
+{
+  "cutoff": "2018-05-01",
+  "train_orders": 68318,
+  "test_orders": 25352,
+  "features": [
+    "promised_days",
+    "weekend_purchase",
+    "purchase_hour"
+  ],
+  "roc_auc": 0.6718963205461168,
+  "average_precision": 0.10231998525871062,
+  "baseline_average_precision": 0.043980751025560115,
+  "brier_score": 0.042660087680043604
+}
