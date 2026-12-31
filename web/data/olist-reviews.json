@@ -1,0 +1,21 @@
+{
+  "language_sample": {
+    "pt": 298,
+    "it": 2
+  },
+  "language_sample_size": 300,
+  "train_count": 23003,
+  "test_count": 8794,
+  "proxy_macro_f1": 0.9067646511456264,
+  "majority_macro_f1": 0.4167661493566786,
+  "confusion_matrix_low_high": [
+    [
+      2372,
+      138
+    ],
+    [
+      563,
+      5721
+    ]
+  ]
+}

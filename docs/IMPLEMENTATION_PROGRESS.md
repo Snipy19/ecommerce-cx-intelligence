@@ -15,3 +15,7 @@ Follow-up: rebuilt Olist customer, seller, category, review and geography marts 
 de59d97 published the interactive dashboard. PR 2 tracks the historical analysis release, data dictionary, metric definitions and deployment checks.
 3800804 documented the release. PR 2 merged at d95a528. Browser tests verified six supported evidence questions, incident and financial exports, and zero-spend ROI handling.
 9ab5ede added the decision workspace. The Linux workflow now exercises the same interactions in Chromium after pytest.
+
+First-visit guide and boxed navigation tested in Edge, including dismissal, reload, reopening and completion. Deep links skip the automatic guide.
+0dc2bb4 delivered the guide. Review evaluation used 8,794 held-out comments. Only aggregate metrics are published.
+3b4cf79 added the review benchmark. Verified date range, all six selectable trends and period-specific evidence in browser tests.
