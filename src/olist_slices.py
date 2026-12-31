@@ -40,6 +40,8 @@ def build(archive):
     items = items.merge(products, how="left", validate="many_to_one")
     items["category"] = items.product_category_name_english.fillna(items.product_category_name).fillna("Unknown")
     items = items.merge(sellers, validate="many_to_one")
+    items["seller_city"] = (items.seller_city.str.normalize("NFKD").str.encode("ascii", "ignore")
+                            .str.decode("ascii").str.lower().str.split().str.join(" "))
     items = items.merge(orders[["order_id", "month", "customer_state"]], validate="many_to_one")
     items["cents"] = (items.price * 100).round().astype(int)
     totals = items.groupby("seller_id").cents.sum().sort_values(ascending=False, kind="stable")
