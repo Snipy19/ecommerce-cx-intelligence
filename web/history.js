@@ -92,6 +92,7 @@ function render() {
   investigation();
   $("answer").textContent=answerQuestion();
   renderTable();
+  document.dispatchEvent(new Event("periodchange"));
 }
 function renderTable(){
   const view=$("dimension").value;
@@ -143,7 +144,9 @@ function update(){
   sortKey="";
   syncRange();
   const url=new URL(location.href);
-  url.search=new URLSearchParams({month:$("month").value,end:$("endMonth").value,measure:$("measure").value,view:$("dimension").value});
+  for(const [key,id] of Object.entries({month:"month",end:"endMonth",measure:"measure",view:"dimension"})){
+    url.searchParams.set(key,$(id).value);
+  }
   history.pushState(null,"",url);
   render();
 }

@@ -351,14 +351,14 @@ function renderCopilot(root) {
       <div>
         <div class="eyebrow">Applied NLP &amp; Grounded RAG</div>
         <h1 class="page-title">Automated Ticket Triage &amp; Policy Copilot</h1>
-        <p class="page-subtitle">Runs real exported MultinomialNB &amp; LogisticRegression weights directly in your browser with policy-cited reply drafting.</p>
+        <p class="page-subtitle">Choose a sample complaint or edit the message, then select Analyze Ticket to review the urgency, queue and policy references. Use fictional details only.</p>
       </div>
     </div>
 
     <div class="card">
       <div class="card-head">
         <h2 class="card-title">Live Ticket Input</h2>
-        <select id="preset-sel" class="inline-select">
+        <select id="preset-sel" class="inline-select" aria-label="Sample complaint">
           ${Object.keys(PRESETS).map((k) => `<option value="${esc(k)}">${esc(k)}</option>`).join("")}
         </select>
       </div>
@@ -518,7 +518,7 @@ function renderSpikes(root) {
     <div class="card">
       <div class="card-head">
         <h2 class="card-title">Warehouse x Brand Root-Cause Heatmap</h2>
-        <select id="rca-intent-sel" class="inline-select">
+        <select id="rca-intent-sel" class="inline-select" aria-label="Complaint intent for root cause analysis">
           ${intents.map((it) => `<option value="${esc(it)}" ${it === STATE.rcaIntent ? "selected" : ""}>${esc(it)}</option>`).join("")}
         </select>
       </div>
@@ -530,10 +530,10 @@ function renderSpikes(root) {
         <div class="card-head">
           <h2 class="card-title">Spike Alert Log</h2>
           <div style="display:flex;gap:8px;flex-wrap:wrap;">
-            <select id="sp-sev" class="inline-select" style="min-width:120px;">
+            <select id="sp-sev" class="inline-select" aria-label="Incident severity" style="min-width:120px;">
               ${["ALL", "Critical", "Warning"].map((v) => `<option value="${v}" ${STATE.spikeSeverity === v ? "selected" : ""}>${v === "ALL" ? "All Severities" : v}</option>`).join("")}
             </select>
-            <select id="sp-dim" class="inline-select" style="min-width:130px;">
+            <select id="sp-dim" class="inline-select" aria-label="Incident dimension" style="min-width:130px;">
               ${dims.map((v) => `<option value="${v}" ${STATE.spikeDimension === v ? "selected" : ""}>${v === "ALL" ? "All Dimensions" : v}</option>`).join("")}
             </select>
           </div>
@@ -564,7 +564,7 @@ function renderSpikes(root) {
       <div class="card">
         <div class="card-head">
           <h2 class="card-title">1-Page Incident Evidence Packs</h2>
-          <select id="pack-sel" class="inline-select" style="min-width:170px;">
+          <select id="pack-sel" class="inline-select" aria-label="Incident evidence pack" style="min-width:170px;">
             ${packKeys.map((k) => `<option value="${esc(k)}" ${STATE.selectedPack === k ? "selected" : ""}>${esc(k)}</option>`).join("")}
           </select>
         </div>
@@ -886,6 +886,10 @@ function renderMl(root) {
 // ---------------- Navigation & Bootstrap ----------------
 function setView(view) {
   STATE.view = view;
+  for (const link of document.querySelectorAll(".sim-route a, .nav-btn")) {
+    if ((link.dataset.view || link.hash?.slice(1)) === view) link.setAttribute("aria-current","page");
+    else link.removeAttribute("aria-current");
+  }
   document.querySelectorAll(".nav-btn").forEach((b) => b.classList.toggle("active", b.dataset.view === view));
   document.getElementById("crumb-label").textContent = VIEW_LABELS[view] || view;
   if (compactLayout.matches) setSidebar(false);
@@ -895,6 +899,11 @@ function setView(view) {
   else if (view === "spikes") renderSpikes(root);
   else if (view === "sla") renderSla(root);
   else if (view === "ml") renderMl(root);
+  for (const region of root.querySelectorAll(".table-wrap,.evidence-pre")) {
+    region.tabIndex = 0;
+    region.setAttribute("role", "region");
+    region.setAttribute("aria-label", region.closest(".card").querySelector("h2")?.textContent || "Analysis table");
+  }
   window.scrollTo({ top: 0, behavior: "instant" });
 }
 
@@ -904,7 +913,10 @@ function setSidebar(open) {
   document.getElementById("menu-btn").setAttribute("aria-expanded", String(open));
 }
 async function init() {
-  document.querySelectorAll(".nav-btn").forEach((btn) => btn.addEventListener("click", () => setView(btn.dataset.view)));
+  document.querySelectorAll(".nav-btn").forEach((btn) => btn.addEventListener("click", () => {
+    if (location.hash === "#" + btn.dataset.view) setSidebar(!compactLayout.matches);
+    else location.hash = btn.dataset.view;
+  }));
   document.getElementById("menu-btn").addEventListener("click", () => setSidebar(document.getElementById("sidebar").hidden));
 
   setSidebar(!compactLayout.matches);
@@ -929,7 +941,12 @@ async function init() {
     badge.className = "sb-badge " + (ds === "Stable" ? "ok" : ds === "Moderate Drift" ? "warn" : "crit");
     badge.innerHTML = `<span class="dot"></span>${esc(ds)}`;
 
-    setView("exec");
+    function renderRoute() {
+      const key = location.hash.slice(1);
+      setView(Object.hasOwn(VIEW_LABELS,key) ? key : "exec");
+    }
+    window.addEventListener("hashchange",renderRoute);
+    renderRoute();
   } catch (err) {
     document.getElementById("view-root").innerHTML = `<div class="card"><strong>Failed to load analytics assets.</strong><p>${esc(err.message)}</p></div>`;
   }

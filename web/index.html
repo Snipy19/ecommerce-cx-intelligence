@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>E-commerce CX Intelligence | Dhruv Raj Ghai</title>
-<meta name="description" content="Explore delivery performance, customer retention and marketplace sales across historical Brazilian orders.">
+<meta name="description" content="Triage a fictional support ticket, investigate incidents and explore historical delivery performance across 99,441 Olist orders.">
 <link rel="canonical" href="https://ecommerce-cx-intelligence.vercel.app/">
 <meta property="og:title" content="E-commerce CX Intelligence">
 <meta property="og:description" content="Follow Olist orders from checkout to delivery, review and repeat purchase.">
@@ -16,6 +16,7 @@
 <script defer src="decisions.js"></script><script defer src="history.js"></script>
 <link rel="stylesheet" href="navigation.css">
 <script defer src="navigation.js"></script>
+<script defer src="mix.js"></script>
 </head>
 <body>
 <header>
@@ -43,13 +44,15 @@
 </dialog>
 <main>
 <section class="hero">
-<div><p class="eyebrow">OLIST · BRAZIL · HISTORICAL DATA · BRL</p>
-<h1>What happens after checkout?</h1>
-<p>Compare late arrivals, customer feedback and repeat purchases across the Brazilian marketplace.</p>
-<nav><a class="primary" href="#dashboard">Open dashboard</a><a href="https://github.com/Snipy19/ecommerce-cx-intelligence/blob/main/docs/decision-memo.md">Simulation case study</a><a href="#method">Methodology</a></nav></div>
+<div><p class="eyebrow">INTERACTIVE SIMULATION · INDIA · SYNTHETIC DATA</p>
+<h1>Run the support desk</h1>
+<p>Start with a sample complaint. Check the predicted urgency and draft reply, then investigate which incidents are driving ticket volume.</p>
+<nav aria-label="Start the simulation"><a id="launch" class="primary" href="simulation.html#copilot">Start simulation</a><a href="simulation.html#spikes">Investigate incidents</a></nav>
+<a class="historical-link" href="#dashboard">Explore historical Olist orders ↓</a></div>
 <div id="emblem" aria-hidden="true"><img src="cx.svg" alt="" width="120" height="120"></div>
 </section>
 <section id="dashboard" tabindex="-1">
+<p class="eyebrow">OLIST · BRAZIL · HISTORICAL DATA · BRL</p>
 <h2>Marketplace operations</h2>
 <div class="controls"><label>Purchase period <select id="month"><option value="">All months</option></select></label>
 <label>Through month<select id="endMonth" disabled><option value="">Single month</option></select></label>
@@ -59,6 +62,22 @@
 <section class="panel"><div class="controls"><h2>Monthly performance</h2><label>Trend<select id="measure">
 <option value="late">Late delivery rate</option><option value="orders">Orders</option><option value="merchandise">Merchandise value</option><option value="payments">Payments</option><option value="reviews">Review score</option><option value="canceled">Cancellation rate</option>
 </select></label></div><p id="insight"></p><div id="trend" aria-label="Monthly values, select a month to drill down"></div></section>
+</section>
+<section class="panel" id="mix">
+<h2>Compare a market segment</h2>
+<p>Combine filters within the purchase period above. These filters only change this comparison and its export.</p>
+<label>Compare by <select id="grain">
+<option value="">Choose an analysis</option>
+<option value="items">Items · location, category and seller</option>
+<option value="orders">Orders · payment, delivery and ratings</option>
+</select></label>
+<p id="mix-note"></p>
+<div class="mix-grid" id="mix-filters"></div>
+<p id="mix-total" role="status"></p>
+<div id="mix-bars"></div>
+<nav aria-label="Comparison actions" id="mix-actions" hidden>
+<button id="mix-clear">Clear comparison</button><button id="mix-download">Export comparison</button>
+<button id="mix-copy">Copy filtered link</button></nav>
 </section>
 <section class="panel" id="explore" tabindex="-1"><h2>Explore the evidence</h2>
 <div class="controls"><label>Analysis <select id="dimension"></select></label>
@@ -87,6 +106,7 @@
 <div id="economics" role="status"></div><button id="benefitsCSV" disabled>Download modeled scenarios</button></section>
 <section class="panel" id="reports" tabindex="-1"><h2>Historical reports</h2><p>Full-period exports · September 2016 to October 2018 · BRL</p>
 <nav><a href="reports/olist-operations.xlsx" download>Excel workbook</a><a href="reports/olist-powerbi.zip" download>Power BI source (refresh unverified)</a><button onclick="window.print()">Print view</button></nav></section>
+<nav aria-label="Further reading"><a href="#method">Methodology</a><a href="https://github.com/Snipy19/ecommerce-cx-intelligence/blob/main/docs/decision-memo.md">Simulation case study</a></nav>
 <details id="method"><summary>Data source, KPI dictionary and limitations</summary>
 <p>Purchase month determines the period. Gross merchandise value sums item prices before freight. Recorded payments include split tenders. Average order value divides merchandise by all orders. Cancellation rate uses all orders. Reviews are weighted by response count. Late delivery means arrival after the promised calendar day among delivered orders with both dates. The earliest and latest months have limited coverage.</p>
 <p>Adapted from the <a href="https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce">Olist Brazilian E-Commerce Public Dataset</a> under <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>. The separate Indian support simulation uses generated tickets and INR costs.</p>

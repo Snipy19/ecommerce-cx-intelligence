@@ -10,7 +10,20 @@ Run these from the repository root after installing requirements. Replace the ar
 
     python src/import_olist.py PATH_TO_ZIP
     python src/olist_breakdowns.py PATH_TO_ZIP
+    python src/olist_slices.py PATH_TO_ZIP
+    python src/olist_reviews.py PATH_TO_ZIP
     python src/evaluate_olist_delay.py PATH_TO_ZIP
     python src/olist_reports.py
 
 Copy outputs/olist_delay_evaluation.json to web/data/olist-delay.json after evaluation. Verify with python -m pytest -q after running the simulation pipeline.
+
+### Comparison exports
+
+The two Olist derivatives use the same CC BY-NC-SA 4.0 license. Each row starts with zero-based dimension codes in label order and ends with a count and an integer amount in centavos. The website downloads a comparison only when selected.
+
+| File | Unit | Interpretation |
+| --- | --- | --- |
+| olist-items-mix.json | 112,650 items | Item prices excluding freight. Geography uses buyer state and normalized seller city. Seller numbers rank merchants by full-period merchandise sales. |
+| olist-orders-mix.json | 99,441 orders | Payments summed once per order. Multiple methods form one group. Lowest review score represents orders with several ratings. Buyer groups count delivered purchases over the full history. |
+
+The separate exports prevent double counting payments across sellers. City normalization removes accents and repeated spaces. Spelling variants can remain. Counts exclude months without matches. No customer IDs or customer cities are exported.

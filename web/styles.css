@@ -97,7 +97,7 @@ html, body {
   font-weight: 700;
   letter-spacing: 0.11em;
   text-transform: uppercase;
-  color: #64748b;
+  color: #a4b8d0;
   padding: 0 10px;
   margin-bottom: 8px;
 }
@@ -421,6 +421,7 @@ html, body {
 }
 
 /* Panels & Layouts */
+.grid-2 > *, .grid-2-wide > * { min-width: 0; }
 .grid-2 {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -654,6 +655,18 @@ tbody tr:hover { background: #f8fafc; }
 .nav-list { counter-reset: view; }
 .nav-btn::before { counter-increment: view; content: counter(view, decimal-leading-zero); font-variant-numeric: tabular-nums; }
 
+.sim-route {display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:14px 4%;background:#ecf3fa;color:#18324c;font-size:13px}
+.sim-route strong {margin-right:10px}
+.sim-route a {padding:10px 12px;border:1px solid #b0c6db;border-radius:9px;background:white;color:#153966;text-decoration:none;font-weight:600}
+.sim-route a:hover,.sim-route a[aria-current] {color:white;background:#234c94}
+@media(max-width:540px) {
+  .inline-select {max-width:100%;min-width:0}
+  .card-head > div {flex-wrap:wrap;max-width:100%}
+  .card {overflow-wrap:anywhere}
+  .topbar-right {display:none}
+  .sim-route {display:grid;grid-template-columns:1fr 1fr;text-align:center}
+  .sim-route strong {grid-column:1/-1}
+}
 .history-return {
   display: block;
   margin: 14px 0 6px;

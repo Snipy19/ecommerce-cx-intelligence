@@ -5,6 +5,24 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 
 
+def test_cross_filter_totals_by_month():
+    monthly = json.loads((ROOT / "web/data/olist-monthly.json").read_text())["months"]
+    for name, count, measure in [("items", 112650, "merchandise"), ("orders", 99441, "payments")]:
+        data = json.loads((ROOT / f"web/data/olist-{name}-mix.json").read_text())
+        labels = data["labels"]
+        assert not any(key.endswith("_id") for key in labels)
+        assert sum(row[-2] for row in data["rows"]) == count
+        for row in data["rows"]:
+            assert len(row) == len(labels) + 2
+            assert all(0 <= code < len(levels) for code, levels in zip(row, labels.values()))
+        for month in monthly:
+            rows = [r for r in data["rows"] if labels["month"][r[0]] == month["month"]]
+            assert sum(r[-1] for r in rows) == round(month[measure] * 100)
+            if name == "orders":
+                assert sum(r[-2] for r in rows) == month["orders"]
+                assert sum(r[-2] for r in rows if labels["delivery"][r[3]] == "Late") == month["late"]
+
+
 def test_olist_public_snapshot():
     payload = json.loads((ROOT / "web/data/olist-monthly.json").read_text())
     months = payload["months"]

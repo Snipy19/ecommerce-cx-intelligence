@@ -7,7 +7,13 @@
 
 Explore 99,441 historical Brazilian marketplace orders by purchase month. Of 96,470 delivered orders with known delivery and promise dates, 6,534 arrived late (6.77%). Recorded payments totaled BRL 16.01 million. Partial months and changes in order mix matter when comparing rates. Choose a period to inspect its denominator or download the selected aggregates.
 
-![Historical dashboard showing delivery performance and BRL payments](docs/screenshots/historical-dashboard.png)
+## Try the support simulation
+
+**[Start with a sample ticket](https://ecommerce-cx-intelligence.vercel.app/simulation.html#copilot)** and select **Analyze Ticket**. Check the predicted urgency, escalation queue and policy references before accepting the reply. [Investigate incident spikes](https://ecommerce-cx-intelligence.vercel.app/simulation.html#spikes) and [evaluate recovery](https://ecommerce-cx-intelligence.vercel.app/simulation.html#ml) using synthetic Indian support data. All outcomes in this exercise are simulated.
+
+![Homepage with the primary simulation button and a separate historical workspace](web/overview.png)
+
+For a historical comparison, [inspect Q1 2018 health and beauty items](https://ecommerce-cx-intelligence.vercel.app/?mix=items&year=2018&quarter=Q1&category=health_beauty&customer_state=SP#mix). Filter by seller city, copy the link or download monthly totals. Switch to orders to analyze delivery, payment and review outcomes without duplicating payments across items.
 
 **Author** â€” Dhruv Raj Ghai, Electronics and Communication Engineering, Thapar Institute of Engineering and Technology. [GitHub](https://github.com/Snipy19)
 
@@ -122,6 +128,6 @@ All customers, policies, incidents and costs are simulated. The post-fix compari
 
 The [public application](https://ecommerce-cx-intelligence.vercel.app/) opens on Olist. Use Explore for state, category, seller, payment, delivery duration, Portuguese review theme, rating, retention and segment tables. Select a month, share the resulting URL, search rows or export the current table. The calculator uses editable operating assumptions.
 
-[Historical Excel workbook](web/reports/olist-operations.xlsx) · [Power BI project](web/reports/olist-powerbi.zip) · [KPI definitions](docs/KPI_DEFINITIONS.md) · [Data dictionary](docs/DATA_DICTIONARY.md) · [Limitations](docs/DATA_LIMITATIONS.md) · [Business case](docs/BUSINESS_CASE_STUDY.md) · [Testing](docs/TESTING.md) · [Deployment](docs/DEPLOYMENT.md)
+[Historical Excel workbook](web/reports/olist-operations.xlsx) Â· [Power BI project](web/reports/olist-powerbi.zip) Â· [KPI definitions](docs/KPI_DEFINITIONS.md) Â· [Data dictionary](docs/DATA_DICTIONARY.md) Â· [Limitations](docs/DATA_LIMITATIONS.md) Â· [Business case](docs/BUSINESS_CASE_STUDY.md) Â· [Testing](docs/TESTING.md) Â· [Deployment](docs/DEPLOYMENT.md)
 
 ![Historical operations dashboard](web/overview.png)
