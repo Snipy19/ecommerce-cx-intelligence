@@ -7,3 +7,4 @@ The audit and baseline tests are complete. Historical import, historical dashboa
 dba5939 published the historical importer. The historical default page now renders in Edge, switches themes, filters the trend and fits a 390px viewport. The prior dashboard remains at simulation.html.
 cf55190 published the historical dashboard. Delivery-risk evaluation ran on 25,352 later purchases with a strictly historical training-label cutoff.
 9c68742 published the delay benchmark. The historical preview reached READY on Vercel Hobby. The local mobile smoke check and aggregate regression checks cover the new entry point.
+fc75448 added snapshot regression coverage. PR #1 opened; interview materials prepared from the release evidence.
