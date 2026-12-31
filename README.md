@@ -1,5 +1,18 @@
 # E-commerce CX Intelligence
 
+![CX Intelligence logo](web/cx.svg)
+[![Pipeline verification](https://github.com/Snipy19/ecommerce-cx-intelligence/actions/workflows/test.yml/badge.svg)](https://github.com/Snipy19/ecommerce-cx-intelligence/actions/workflows/test.yml)
+
+[Open the live dashboard](https://ecommerce-cx-intelligence.vercel.app) · [Historical source and rebuild](docs/DATA_SOURCES.md) · [Delay model card](docs/MODEL_CARD.md)
+
+Explore 99,441 historical Brazilian marketplace orders by purchase month. Of 96,470 delivered orders with known delivery and promise dates, 6,534 arrived late (6.77%). Recorded payments totaled BRL 16.01 million. Partial months and changes in order mix matter when comparing rates. Choose a period to inspect its denominator or download the selected aggregates.
+
+![Historical dashboard showing delivery performance and BRL payments](docs/screenshots/historical-dashboard.png)
+
+**Author** — Dhruv Raj Ghai, Electronics and Communication Engineering, Thapar Institute of Engineering and Technology. [GitHub](https://github.com/Snipy19)
+
+## Separate simulation case study
+
 A post-purchase analytics case study for business, CX, and technology consulting roles. [Read the one-page Mumbai warehouse decision memo](docs/decision-memo.md).
 
 ## Situation
