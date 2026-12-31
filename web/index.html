@@ -21,7 +21,19 @@
 <header>
 <a class="brand" href="./"><img src="cx.svg" width="36" height="36" alt="">CX Intelligence</a>
 <nav aria-label="Workspace"><a href="#dashboard">Dashboard</a><a href="#explore">Explore</a><a href="#reports">Reports</a>
-<a href="simulation.html">Support simulation</a><button type="button" id="guide-launch" aria-haspopup="dialog" aria-controls="guide">Guide</button><button id="theme">Dark mode</button></nav>
+<a href="simulation.html">Support simulation</a><button type="button" id="guide-launch" aria-haspopup="dialog" aria-controls="guide">Guide</button>
+<button type="button" id="theme" aria-label="Switch to dark mode" title="Switch to dark mode">
+  <svg viewBox="0 0 24 24" width="21" height="21" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <g class="moon">
+      <path d="M20.6 14a9 9 0 1 1-11-11A8 8 0 0 0 20.6 14Z" fill="currentColor" fill-opacity=".12"/>
+      <path d="M17 3v5m-2.5-2.5h5M21 9v2m-1-1h2" stroke-width="1.5"/>
+    </g>
+    <g class="sun">
+      <circle cx="12" cy="12" r="4.5" fill="currentColor"/>
+      <path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M5 19l1.4-1.4M17.6 6.4 19 5"/>
+    </g>
+  </svg>
+</button></nav>
 </header>
 <dialog id="guide" aria-labelledby="step-title" aria-describedby="step-body">
   <div class="row"><span id="step-count"></span><button id="guide-close" autofocus>Close guide</button></div>

@@ -162,7 +162,9 @@ function restore(){
 }
 function theme(dark){
   document.documentElement.classList.toggle("dark",dark);
-  $("theme").textContent=dark?"Light mode":"Dark mode";
+  const toggle=$("theme");
+  toggle.title=dark?"Switch to light mode":"Switch to dark mode";
+  toggle.setAttribute("aria-label",toggle.title);
 }
 try{theme(localStorage.getItem("cx-theme")==="dark");}catch{theme(false);}
 $("theme").onclick=()=>{
