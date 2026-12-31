@@ -518,7 +518,7 @@ function renderSpikes(root) {
     <div class="card">
       <div class="card-head">
         <h2 class="card-title">Warehouse x Brand Root-Cause Heatmap</h2>
-        <select id="rca-intent-sel" class="inline-select">
+        <select id="rca-intent-sel" class="inline-select" aria-label="Complaint intent for root cause analysis">
           ${intents.map((it) => `<option value="${esc(it)}" ${it === STATE.rcaIntent ? "selected" : ""}>${esc(it)}</option>`).join("")}
         </select>
       </div>
@@ -530,10 +530,10 @@ function renderSpikes(root) {
         <div class="card-head">
           <h2 class="card-title">Spike Alert Log</h2>
           <div style="display:flex;gap:8px;flex-wrap:wrap;">
-            <select id="sp-sev" class="inline-select" style="min-width:120px;">
+            <select id="sp-sev" class="inline-select" aria-label="Incident severity" style="min-width:120px;">
               ${["ALL", "Critical", "Warning"].map((v) => `<option value="${v}" ${STATE.spikeSeverity === v ? "selected" : ""}>${v === "ALL" ? "All Severities" : v}</option>`).join("")}
             </select>
-            <select id="sp-dim" class="inline-select" style="min-width:130px;">
+            <select id="sp-dim" class="inline-select" aria-label="Incident dimension" style="min-width:130px;">
               ${dims.map((v) => `<option value="${v}" ${STATE.spikeDimension === v ? "selected" : ""}>${v === "ALL" ? "All Dimensions" : v}</option>`).join("")}
             </select>
           </div>
@@ -564,7 +564,7 @@ function renderSpikes(root) {
       <div class="card">
         <div class="card-head">
           <h2 class="card-title">1-Page Incident Evidence Packs</h2>
-          <select id="pack-sel" class="inline-select" style="min-width:170px;">
+          <select id="pack-sel" class="inline-select" aria-label="Incident evidence pack" style="min-width:170px;">
             ${packKeys.map((k) => `<option value="${esc(k)}" ${STATE.selectedPack === k ? "selected" : ""}>${esc(k)}</option>`).join("")}
           </select>
         </div>
@@ -899,6 +899,11 @@ function setView(view) {
   else if (view === "spikes") renderSpikes(root);
   else if (view === "sla") renderSla(root);
   else if (view === "ml") renderMl(root);
+  for (const region of root.querySelectorAll(".table-wrap,.evidence-pre")) {
+    region.tabIndex = 0;
+    region.setAttribute("role", "region");
+    region.setAttribute("aria-label", region.closest(".card").querySelector("h2")?.textContent || "Analysis table");
+  }
   window.scrollTo({ top: 0, behavior: "instant" });
 }
 
