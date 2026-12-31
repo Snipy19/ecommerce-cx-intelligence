@@ -27,7 +27,7 @@ with sync_playwright() as pw:
         page.click("#step-next")
     assert not page.is_visible("#guide")
     page.click("a[href='#method']")
-    assert page.locator("#method").evaluate("el => el.open")
+    page.wait_for_selector("#method[open]", timeout=5000)
     page.goto(url)
     page.wait_for_selector(".card")
     assert not page.is_visible("#guide")
