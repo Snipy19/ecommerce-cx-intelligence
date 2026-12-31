@@ -26,7 +26,7 @@ if __name__ == "__main__":
     with sync_playwright() as driver:
         browser = driver.chromium.launch(channel=os.getenv("BROWSER_CHANNEL", "msedge"))
         page = browser.new_page(viewport={"width": 1600, "height": 960})
-        page.goto(os.getenv("STATIC_URL", "http://127.0.0.1:8000"), wait_until="domcontentloaded")
+        page.goto(os.getenv("STATIC_URL", "http://127.0.0.1:8000").rstrip("/") + "/simulation.html", wait_until="domcontentloaded")
         menu = page.locator("#menu-btn")
         expect(page.locator(".js-plotly-plot").first).to_be_visible()
         check_resize(page, menu, menu)

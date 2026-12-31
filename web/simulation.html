@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CX Intelligence | VoC, Dispute &amp; Support Triage Platform</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="data/plotly.min.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="brand-mark">CX</div>
+        <div>
+          <div class="brand-title">VoC Intelligence</div>
+          <div class="brand-sub">Enterprise Support &amp; Dispute Suite</div>
+        </div>
+      </div>
+
+      <a href="./" style="color:white">Back to historical analysis</a><div class="nav-label">Simulation workspace</div>
+      <nav class="nav-list" id="nav-list">
+        <button class="nav-btn active" data-view="exec">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="9" rx="1"/><rect x="14" y="3" width="7" height="5" rx="1"/><rect x="14" y="12" width="7" height="9" rx="1"/><rect x="3" y="16" width="7" height="5" rx="1"/></svg>
+          Executive Overview
+        </button>
+        <button class="nav-btn" data-view="copilot">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          AI Triage &amp; Copilot
+        </button>
+        <button class="nav-btn" data-view="spikes">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+          Incident Spikes &amp; RCA
+        </button>
+        <button class="nav-btn" data-view="sla">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          SLA, Disputes &amp; Comms
+        </button>
+        <button class="nav-btn" data-view="ml">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/></svg>
+          Model, Drift &amp; Simulated Recovery
+        </button>
+      </nav>
+
+      <div class="sb-telemetry" id="sb-telemetry">
+        <div class="sb-telemetry-title">System Telemetry</div>
+        <div class="sb-grid">
+          <div><div class="sb-val" id="sb-f1">--</div><div class="sb-lbl">Intent Macro-F1</div></div>
+          <div><div class="sb-val" id="sb-inc">--</div><div class="sb-lbl">Incidents Caught</div></div>
+          <div><div class="sb-val" id="sb-lead">--</div><div class="sb-lbl">Lead Time Saved</div></div>
+          <div><div class="sb-val">10 / 10</div><div class="sb-lbl">SQL DQ Checks</div></div>
+        </div>
+        <span class="sb-badge warn" id="sb-drift-badge"><span class="dot"></span>Loading...</span>
+      </div>
+
+      <div class="sb-footer">
+        <strong>Data Disclosure</strong><br/>
+        Deterministic 180-day synthetic e-commerce dataset (<code>seed=42</code>) with 4 injected operational incidents.
+      </div>
+    </aside>
+
+    <div class="main">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="menu-btn" id="menu-btn" aria-controls="sidebar" aria-expanded="true" aria-label="Toggle navigation">Menu</button>
+          <div class="breadcrumb">CX Intelligence &nbsp;/&nbsp; <strong id="crumb-label">Executive Overview</strong></div>
+        </div>
+        <div class="topbar-right">
+          <span class="meta-chip">Seed 42 · Simulated Data</span>
+          <span class="meta-chip accent">DuckDB · NLP · RAG</span>
+        </div>
+      </header>
+
+      <main class="content" id="view-root">
+        <div class="loading-state">Loading verified analytics dataset...</div>
+      </main>
+    </div>
+  </div>
+</body>
+</html>
