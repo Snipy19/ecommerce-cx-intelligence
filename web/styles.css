@@ -654,6 +654,14 @@ tbody tr:hover { background: #f8fafc; }
 .nav-list { counter-reset: view; }
 .nav-btn::before { counter-increment: view; content: counter(view, decimal-leading-zero); font-variant-numeric: tabular-nums; }
 
+.sim-route {display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:14px 4%;background:#ecf3fa;color:#18324c;font-size:13px}
+.sim-route strong {margin-right:10px}
+.sim-route a {padding:10px 12px;border:1px solid #b0c6db;border-radius:9px;background:white;color:#153966;text-decoration:none;font-weight:600}
+.sim-route a:hover,.sim-route a[aria-current] {color:white;background:#234c94}
+@media(max-width:540px) {
+  .sim-route {display:grid;grid-template-columns:1fr 1fr;text-align:center}
+  .sim-route strong {grid-column:1/-1}
+}
 .history-return {
   display: block;
   margin: 14px 0 6px;

@@ -351,14 +351,14 @@ function renderCopilot(root) {
       <div>
         <div class="eyebrow">Applied NLP &amp; Grounded RAG</div>
         <h1 class="page-title">Automated Ticket Triage &amp; Policy Copilot</h1>
-        <p class="page-subtitle">Runs real exported MultinomialNB &amp; LogisticRegression weights directly in your browser with policy-cited reply drafting.</p>
+        <p class="page-subtitle">Choose a sample complaint or edit the message, then select Analyze Ticket to review the urgency, queue and policy references. Use fictional details only.</p>
       </div>
     </div>
 
     <div class="card">
       <div class="card-head">
         <h2 class="card-title">Live Ticket Input</h2>
-        <select id="preset-sel" class="inline-select">
+        <select id="preset-sel" class="inline-select" aria-label="Sample complaint">
           ${Object.keys(PRESETS).map((k) => `<option value="${esc(k)}">${esc(k)}</option>`).join("")}
         </select>
       </div>
@@ -886,6 +886,10 @@ function renderMl(root) {
 // ---------------- Navigation & Bootstrap ----------------
 function setView(view) {
   STATE.view = view;
+  for (const link of document.querySelectorAll(".sim-route a, .nav-btn")) {
+    if ((link.dataset.view || link.hash?.slice(1)) === view) link.setAttribute("aria-current","page");
+    else link.removeAttribute("aria-current");
+  }
   document.querySelectorAll(".nav-btn").forEach((b) => b.classList.toggle("active", b.dataset.view === view));
   document.getElementById("crumb-label").textContent = VIEW_LABELS[view] || view;
   if (compactLayout.matches) setSidebar(false);
@@ -904,7 +908,10 @@ function setSidebar(open) {
   document.getElementById("menu-btn").setAttribute("aria-expanded", String(open));
 }
 async function init() {
-  document.querySelectorAll(".nav-btn").forEach((btn) => btn.addEventListener("click", () => setView(btn.dataset.view)));
+  document.querySelectorAll(".nav-btn").forEach((btn) => btn.addEventListener("click", () => {
+    if (location.hash === "#" + btn.dataset.view) setSidebar(!compactLayout.matches);
+    else location.hash = btn.dataset.view;
+  }));
   document.getElementById("menu-btn").addEventListener("click", () => setSidebar(document.getElementById("sidebar").hidden));
 
   setSidebar(!compactLayout.matches);
@@ -929,7 +936,12 @@ async function init() {
     badge.className = "sb-badge " + (ds === "Stable" ? "ok" : ds === "Moderate Drift" ? "warn" : "crit");
     badge.innerHTML = `<span class="dot"></span>${esc(ds)}`;
 
-    setView("exec");
+    function renderRoute() {
+      const key = location.hash.slice(1);
+      setView(Object.hasOwn(VIEW_LABELS,key) ? key : "exec");
+    }
+    window.addEventListener("hashchange",renderRoute);
+    renderRoute();
   } catch (err) {
     document.getElementById("view-root").innerHTML = `<div class="card"><strong>Failed to load analytics assets.</strong><p>${esc(err.message)}</p></div>`;
   }
