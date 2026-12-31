@@ -27,7 +27,7 @@ with sync_playwright() as pw:
         page.click("#step-next")
     assert not page.is_visible("#guide")
     page.click("a[href='#method']")
-    assert page.locator("#method").evaluate("el => el.open")
+    page.wait_for_selector("#method[open]", timeout=5000)
     page.goto(url)
     page.wait_for_selector(".card")
     assert not page.is_visible("#guide")
@@ -66,12 +66,17 @@ with sync_playwright() as pw:
         with page.expect_download() as result:
             page.click(selector)
         assert result.value.path().stat().st_size>0
-    page.click("#theme")
+    assert page.is_visible("#theme .moon") and not page.is_visible("#theme .sun")
+    page.get_by_role("button", name="Switch to dark mode").click()
     page.reload()
     page.wait_for_selector("html.dark")
     for width in [320,390,768,1024,1440]:
         page.set_viewport_size({"width":width,"height":900})
         assert page.evaluate("document.documentElement.scrollWidth<=innerWidth"),width
+        assert page.is_visible("#theme .sun") and not page.is_visible("#theme .moon")
+        page.get_by_role("button", name="Switch to light mode").press("Enter")
+        assert page.is_visible("#theme .moon") and not page.is_visible("#theme .sun")
+        page.get_by_role("button", name="Switch to dark mode").click()
     page.click("text=Support simulation")
     page.wait_for_selector(".js-plotly-plot")
     page.emulate_media(reduced_motion="reduce")

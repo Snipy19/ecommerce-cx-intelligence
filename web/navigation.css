@@ -1,3 +1,15 @@
+#theme {width:40px;height:40px;padding:0;border-radius:50%;justify-self:center;color:#4154a4}
+.dark #theme {color:#ffce66}
+#theme:hover {border-color:currentColor;background:var(--tint)}
+#theme .sun,.dark #theme .moon {display:none}
+.dark #theme .sun {display:inline}
+@media(max-width:700px) {
+  #theme {width:44px;height:44px}
+}
+@media(prefers-reduced-motion:no-preference) {
+  #theme svg {transition:transform .2s ease}
+  #theme:hover svg {transform:rotate(15deg)}
+}
 /* Shared controls for navigation, downloads and the guided walkthrough. */
 :root {
   --edge: color-mix(in srgb, var(--ink) 17%, transparent);
