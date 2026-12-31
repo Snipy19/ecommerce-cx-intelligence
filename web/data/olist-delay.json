@@ -1,0 +1,58 @@
+{
+  "threshold": 0.04593178195134137,
+  "threshold_objective": "Maximum validation F1",
+  "validation_orders": 17563,
+  "validation_start": "2018-02-01",
+  "precision": 0.04398422090729783,
+  "recall": 1.0,
+  "f1": 0.08426223313810693,
+  "confusion_matrix": [
+    [
+      2,
+      24235
+    ],
+    [
+      0,
+      1115
+    ]
+  ],
+  "calibration": [
+    {
+      "mean_prediction": 0.06406131351328795,
+      "observed_frequency": 0.01239425536100728
+    },
+    {
+      "mean_prediction": 0.07104972215320873,
+      "observed_frequency": 0.030410742496050552
+    },
+    {
+      "mean_prediction": 0.07504097751994353,
+      "observed_frequency": 0.044799684231300575
+    },
+    {
+      "mean_prediction": 0.07893841743763295,
+      "observed_frequency": 0.04823784209490057
+    },
+    {
+      "mean_prediction": 0.08445787799542515,
+      "observed_frequency": 0.08420636489424788
+    }
+  ],
+  "standardized_coefficients": {
+    "promised_days": -0.07877053404248502,
+    "weekend_purchase": -0.024092518917076047,
+    "purchase_hour": 0.027573226925473756
+  },
+  "cutoff": "2018-05-01",
+  "train_orders": 68318,
+  "test_orders": 25352,
+  "features": [
+    "promised_days",
+    "weekend_purchase",
+    "purchase_hour"
+  ],
+  "roc_auc": 0.6718963205461168,
+  "average_precision": 0.10231998525871062,
+  "baseline_average_precision": 0.043980751025560115,
+  "brier_score": 0.042660087680043604
+}

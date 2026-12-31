@@ -1,11 +1,58 @@
-﻿<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>E-commerce CX Intelligence | Historical operations</title><meta name="description" content="Explore Olist order volume, delivery reliability and payment records by purchase month. A portfolio by Dhruv Raj Ghai.">
-<link rel="icon" href="cx.svg"><link rel="stylesheet" href="history.css"><script defer src="history.js"></script></head>
-<body><header><a class="brand" href="./"><span class="cube" aria-hidden="true"><i></i><i></i><i></i></span>CX Intelligence</a><nav><a href="simulation.html">Support simulation</a><button id="theme">Switch theme</button></nav></header>
-<main><p class="eyebrow">OLIST / BRAZIL / 2016–2018</p><h1>Marketplace operations</h1><p>Explore delivery reliability and sales across historical Brazilian e-commerce orders.</p>
-<section class="controls"><label>Purchase period <select id="month"><option value="">All months</option></select></label><button id="export" disabled>Download selected CSV</button></section>
-<p id="status" role="status">Loading historical aggregates…</p><section id="cards" aria-label="Selected period metrics"></section>
-<section class="panel"><h2>Delivery reliability</h2><p>Late arrivals as a share of delivered orders with both dates. Each row uses the purchase month.</p><div id="trend"></div></section>
-<details><summary>Source and metric definitions</summary><p>Merchandise value sums item prices before freight. Recorded payments include split payments. Reviews are weighted by review count. Partial months at the dataset boundaries require care when comparing trends.</p><p>Monthly aggregates adapted from the <a href="https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce">Olist Brazilian E-Commerce Public Dataset</a> under <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>. The separate support simulation uses fictional tickets and costs.</p></details></main>
-<footer>Dhruv Raj Ghai · <a href="https://github.com/Snipy19/ecommerce-cx-intelligence">Source and methodology</a></footer></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>E-commerce CX Intelligence | Dhruv Raj Ghai</title>
+<meta name="description" content="Explore delivery performance, customer retention and marketplace sales across historical Brazilian orders.">
+<link rel="canonical" href="https://ecommerce-cx-intelligence.vercel.app/">
+<meta property="og:title" content="E-commerce CX Intelligence">
+<meta property="og:description" content="Follow Olist orders from checkout to delivery, review and repeat purchase.">
+<meta property="og:image" content="https://ecommerce-cx-intelligence.vercel.app/overview.png">
+<meta property="og:url" content="https://ecommerce-cx-intelligence.vercel.app/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="cx.svg">
+<link rel="stylesheet" href="history.css">
+<script defer src="history.js"></script>
+</head>
+<body>
+<header>
+<a class="brand" href="./"><img src="cx.svg" width="36" height="36" alt="">CX Intelligence</a>
+<nav aria-label="Workspace"><a href="#dashboard">Dashboard</a><a href="#explore">Explore</a><a href="#reports">Reports</a>
+<a href="simulation.html">Support simulation</a><button id="theme">Dark mode</button></nav>
+</header>
+<main>
+<section class="hero">
+<div><p class="eyebrow">OLIST · BRAZIL · HISTORICAL DATA · BRL</p>
+<h1>What happens after checkout?</h1>
+<p>Compare late arrivals, customer feedback and repeat purchases across the Brazilian marketplace.</p>
+<nav><a class="primary" href="#dashboard">Open dashboard</a><a href="https://github.com/Snipy19/ecommerce-cx-intelligence/blob/main/docs/decision-memo.md">Simulation case study</a><a href="#method">Methodology</a></nav></div>
+<div id="emblem" aria-hidden="true"><img src="cx.svg" alt="" width="120" height="120"></div>
+</section>
+<section id="dashboard">
+<h2>Marketplace operations</h2>
+<div class="controls"><label>Purchase period <select id="month"><option value="">All months</option></select></label>
+<button id="reset">Clear filters</button><button id="export" disabled>Download selected CSV</button></div>
+<p id="status" role="status">Loading historical aggregates…</p>
+<div id="cards"></div>
+<section class="panel"><h2>Delivery reliability</h2><p id="insight"></p><div id="trend"></div></section>
+</section>
+<section class="panel" id="explore"><h2>Explore the evidence</h2>
+<div class="controls"><label>Analysis <select id="dimension"></select></label>
+<label>Search rows <input id="search" type="search"></label>
+<button id="download" disabled>Export table</button></div>
+<p id="definition"></p><div class="scroll" tabindex="0" aria-label="Scrollable analysis"><table id="table"></table></div>
+<div class="controls"><button id="back">Previous</button><span id="page" role="status"></span><button id="next">Next</button></div></section>
+<section class="panel"><h2>Delivery pilot calculator</h2><p>Estimate the cost of preventing a late delivery in the selected period. Both inputs are illustrative assumptions.</p>
+<div class="controls"><label>Preventable share (%) <input type="number" id="share" min="0" max="100" value="10"></label>
+<label>Pilot spend (BRL) <input type="number" min="0" id="spend" value="1000"></label></div><p id="scenario" role="status"></p></section>
+<section class="panel" id="reports"><h2>Historical reports</h2><p>Full-period exports · September 2016 to October 2018 · BRL</p>
+<nav><a href="reports/olist-operations.xlsx" download>Excel workbook</a><a href="reports/olist-powerbi.zip" download>Power BI project</a><button onclick="window.print()">Print view</button></nav></section>
+<details id="method"><summary>Data source, KPI dictionary and limitations</summary>
+<p>Purchase month determines the period. Gross merchandise value sums item prices before freight. Recorded payments include split tenders. Average order value divides merchandise by all orders. Cancellation rate uses all orders. Reviews are weighted by response count. Late delivery means arrival after the promised calendar day among delivered orders with both dates. The earliest and latest months have limited coverage.</p>
+<p>Adapted from the <a href="https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce">Olist Brazilian E-Commerce Public Dataset</a> under <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>. The separate Indian support simulation uses generated tickets and INR costs.</p>
+<p id="quality"></p><p id="model"></p>
+<a href="https://github.com/Snipy19/ecommerce-cx-intelligence/blob/main/docs/MODEL_EVALUATION.md">Read the model evaluation</a></details>
+</main>
+<footer>Dhruv Raj Ghai · Python, DuckDB and JavaScript · <a href="https://github.com/Snipy19/ecommerce-cx-intelligence">GitHub repository</a></footer>
+</body></html>
