@@ -18,3 +18,4 @@ de59d97 published the interactive dashboard. PR 2 tracks the historical analysis
 
 First-visit guide and boxed navigation tested in Edge, including dismissal, reload, reopening and completion. Deep links skip the automatic guide.
 0dc2bb4 delivered the guide. Review evaluation used 8,794 held-out comments. Only aggregate metrics are published.
+3b4cf79 added the review benchmark. Verified date range, all six selectable trends and period-specific evidence in browser tests.

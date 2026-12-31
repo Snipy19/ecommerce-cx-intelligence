@@ -14,7 +14,18 @@ const views = {
   segments: ["Customer segments", "Full history, independent of month. Recency uses days since last delivered purchase. High-value repeat buyers have multiple orders and top-quartile spend."]
 };
 let months = [], details, rows = [], page = 0, sortKey = "", direction = 1;
-const selected = () => months.filter(row => !$("month").value || row.month === $("month").value);
+function inPeriod(row) {
+  const first = $("month").value;
+  const last = $("endMonth").value || first;
+  return !row.month || !first || (row.month>=first && row.month<=last);
+}
+const selected = () => months.filter(inPeriod);
+function syncRange(){
+  const start=$("month").value;
+  $("endMonth").disabled=!start;
+  if(!start || $("endMonth").value<=start) $("endMonth").value="";
+  for(const option of $("endMonth").options) option.disabled=Boolean(option.value && option.value<=start);
+}
 const sum = key => selected().reduce((total,row) => total + row[key], 0);
 function node(tag, text) {
   const el = document.createElement(tag);
@@ -51,14 +62,29 @@ function render() {
   $("insight").textContent=periods.length===1 && previous?.eligible && eligible
     ? "Change from "+previous.month+": "+(100*(sum("late")/eligible-previous.late/previous.eligible)).toFixed(2)+" percentage points."
     : peak ? "Highest late share among months with at least 100 eligible deliveries: "+peak.month+" ("+rate(peak.late,peak.eligible)+"). Inspect state volumes before attributing a cause." : "Limited coverage for this period.";
+  const metric=$("measure").value;
+  const value=row=>{
+    if(metric==="reviews")return row.responses ? row.scores/row.responses : null;
+    if(metric==="late")return row.eligible ? 100*row.late/row.eligible : null;
+    if(metric==="canceled")return row.orders ? 100*row.canceled/row.orders : null;
+    return row[metric];
+  };
+  const format=n=>{
+    if(n===null)return "Unavailable";
+    if(["payments","merchandise"].includes(metric))return currency.format(n);
+    return number.format(n)+(["late","canceled"].includes(metric)?"%":"");
+  };
+  const maximum=Math.max(1,...periods.map(value));
+  $("insight").hidden=metric!=="late";
   $("trend").replaceChildren(...periods.map(row=>{
-    const line=node("div",""), bar=node("meter","");
-    bar.max=1;
-    bar.value=row.eligible ? row.late/row.eligible : 0;
-    bar.setAttribute("aria-label","Late share for "+row.month);
+    const line=node("div",""), track=node("span",""), bar=node("span","");
+    track.className="track";
+    const measure=value(row);
+    bar.style.width=(100*measure/maximum)+"%";
+    track.append(bar);
     const button=node("button",row.month);
-    button.onclick=()=>{ $("month").value=row.month; update(); };
-    line.append(button,bar,rate(row.late,row.eligible));
+    button.onclick=()=>{ $("month").value=row.month; $("endMonth").value=""; update(); };
+    line.append(button,track,node("span",format(measure)));
     return line;
   }));
   scenario();
@@ -71,7 +97,7 @@ function renderTable(){
   const view=$("dimension").value;
   const term=$("search").value.trim().toLowerCase();
   $("definition").textContent=views[view][1];
-  rows=details[view].filter(row=>(!row.month || !$("month").value || row.month===$("month").value)
+  rows=details[view].filter(row=>inPeriod(row)
     && Object.values(row).join(" ").toLowerCase().includes(term));
   if(view==="cohorts") rows=rows.map(r=>({...r,retention_pct:100*r.active/r.acquired}));
   if(view==="geography") rows=rows.map(r=>({...r,late_pct:r.eligible?100*r.late/r.eligible:null}));
@@ -115,8 +141,9 @@ function download(data,name){
 function update(){
   page=0;
   sortKey="";
+  syncRange();
   const url=new URL(location.href);
-  url.search=new URLSearchParams({month:$("month").value,view:$("dimension").value});
+  url.search=new URLSearchParams({month:$("month").value,end:$("endMonth").value,measure:$("measure").value,view:$("dimension").value});
   history.pushState(null,"",url);
   render();
 }
@@ -124,6 +151,10 @@ function restore(){
   const params=new URLSearchParams(location.search);
   $("dimension").value=Object.hasOwn(views,params.get("view"))?params.get("view"):"geography";
   $("month").value=months.some(row=>row.month===params.get("month"))?params.get("month"):"";
+  $("endMonth").value=params.get("end")||"";
+  $("measure").value=params.get("measure")||"late";
+  if(!$("measure").value)$("measure").value="late";
+  syncRange();
   $("search").value="";
   page=0;
   sortKey="";
@@ -149,7 +180,10 @@ async function init(){
     const [historyData, breakdowns, model]=await Promise.all(["monthly","breakdowns","delay"].map(fetchData));
     months=historyData.months;
     details=breakdowns;
-    for(const row of months)$("month").add(new Option(row.month,row.month));
+    for(const row of months){
+      $("month").add(new Option(row.month,row.month));
+      $("endMonth").add(new Option(row.month,row.month));
+    }
     for(const [key,[label]] of Object.entries(views))$("dimension").add(new Option(label,key));
     $("quality").textContent=number.format(details.quality.repeat_delivered_buyers)+" of "+number.format(details.quality.delivered_buyers)+" delivered-order customers purchased more than once.";
     $("model").textContent="Historical risk benchmark: ROC-AUC "+model.roc_auc.toFixed(3)+". The validation threshold produced "+number.format(model.confusion_matrix[0][1])+" false positives on the later test set. Keep it out of automatic routing.";
@@ -161,7 +195,7 @@ async function init(){
     }).catch(()=>{$("reviews").textContent="Review evaluation unavailable.";});
     restore();
     window.onpopstate=restore;
-    $("month").onchange=update;
+    $("month").onchange=$("endMonth").onchange=$("measure").onchange=update;
     $("dimension").onchange=()=>{$("search").value="";update();};
     $("search").oninput=()=>{page=0;renderTable();};
     $("share").oninput=$("spend").oninput=$("eventCost").oninput=()=>{scenario();economics();};
@@ -169,7 +203,7 @@ async function init(){
     $("severity").onchange=investigation;
     $("back").onclick=()=>{page--;renderTable();};
     $("next").onclick=()=>{page++;renderTable();};
-    $("reset").onclick=()=>{$("severity").value="";$("search").value="";$("month").value="";$("dimension").value="geography";update();};
+    $("reset").onclick=()=>{$("measure").value="late";$("severity").value="";$("search").value="";$("month").value="";$("dimension").value="geography";update();};
     $("export").disabled=false;
     $("export").onclick=()=>download(selected(),"monthly");
     $("download").onclick=()=>download(rows,$("dimension").value);

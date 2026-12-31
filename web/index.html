@@ -40,10 +40,13 @@
 <section id="dashboard" tabindex="-1">
 <h2>Marketplace operations</h2>
 <div class="controls"><label>Purchase period <select id="month"><option value="">All months</option></select></label>
+<label>Through month<select id="endMonth" disabled><option value="">Single month</option></select></label>
 <button id="reset">Clear filters</button><button id="export" disabled>Download selected CSV</button></div>
 <p id="status" role="status">Loading historical aggregates…</p>
 <div id="cards"></div>
-<section class="panel"><h2>Delivery reliability</h2><p id="insight"></p><div id="trend"></div></section>
+<section class="panel"><div class="controls"><h2>Monthly performance</h2><label>Trend<select id="measure">
+<option value="late">Late delivery rate</option><option value="orders">Orders</option><option value="merchandise">Merchandise value</option><option value="payments">Payments</option><option value="reviews">Review score</option><option value="canceled">Cancellation rate</option>
+</select></label></div><p id="insight"></p><div id="trend" aria-label="Monthly values, select a month to drill down"></div></section>
 </section>
 <section class="panel" id="explore" tabindex="-1"><h2>Explore the evidence</h2>
 <div class="controls"><label>Analysis <select id="dimension"></select></label>

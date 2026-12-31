@@ -38,6 +38,12 @@ with sync_playwright() as pw:
         page.screenshot(path="web/overview.png")
     page.select_option("#month","2018-01")
     assert page.locator("#trend div").count()==1
+    page.select_option("#endMonth","2018-03")
+    assert page.locator("#trend div").count()==3
+    for metric in ["orders","payments","merchandise","reviews","canceled","late"]:
+        page.select_option("#measure",metric)
+        assert page.locator("#trend .track").count()==3
+    page.select_option("#endMonth","")
     for option in page.locator("#dimension option").all():
         page.select_option("#dimension",option.get_attribute("value"))
         assert page.locator("tbody tr").count()>0

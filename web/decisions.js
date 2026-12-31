@@ -1,6 +1,6 @@
 // Deterministic questions use only aggregate data from the selected purchase period.
 function answerQuestion() {
-  const scoped = group => details[group].filter(row => !$("month").value || row.month === $("month").value);
+  const scoped = group => details[group].filter(row => inPeriod(row));
   const totals = (group, key, value) => {
     const sums = new Map();
     for (const row of scoped(group)) sums.set(row[key], (sums.get(row[key]) ?? 0) + row[value]);
@@ -65,6 +65,7 @@ function investigation() {
     const button=node("button","Inspect states");
     button.onclick=()=>{
       $("month").value=signal.period;
+      $("endMonth").value="";
       $("dimension").value="geography";
       $("search").value="";
       update();
@@ -93,7 +94,7 @@ function economics(){
     const net=gross-spend;
     const roi=spend?rate(net,spend):"Unavailable";
     $("economics").append(node("p",label+" · "+number.format(value)+"% preventable · "+currency.format(gross)+" avoided cost · "+currency.format(net)+" net · ROI "+roi));
-    return {period:$("month").value||"All",scenario:label,late:sum("late"),cost_brl:cost,share_pct:value,spend_brl:spend,modeled_gross_brl:gross.toFixed(2),modeled_net_brl:net.toFixed(2),roi};
+    return {period:[$("month").value,$("endMonth").value].filter(Boolean).join(" to ")||"All",scenario:label,late:sum("late"),cost_brl:cost,share_pct:value,spend_brl:spend,modeled_gross_brl:gross.toFixed(2),modeled_net_brl:net.toFixed(2),roi};
   });
   $("benefitsCSV").disabled=false;
   $("benefitsCSV").onclick=()=>download(scenarios,"modeled-benefit");

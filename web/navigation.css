@@ -79,3 +79,12 @@ footer a {margin:6px}
 @media(min-width:701px) and (max-width:999px) {
   #cards {grid-template-columns:repeat(2,minmax(0,1fr))}
 }
+
+#trend div {grid-template-columns:6rem minmax(0,1fr) minmax(8rem,auto);padding-block:4px}
+#trend div > span:last-child {text-align:right}
+.track {display:block;height:12px;background:var(--tint);border-radius:4px;overflow:hidden}
+.track span {display:block;height:100%;border-radius:4px;background:var(--accent)}
+@media(max-width:540px){
+  #trend div {grid-template-columns:1fr auto}
+  #trend .track {grid-row:2;grid-column:1/-1}
+}
