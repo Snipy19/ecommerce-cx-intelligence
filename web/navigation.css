@@ -1,0 +1,81 @@
+/* Shared controls for navigation, downloads and the guided walkthrough. */
+:root {
+  --edge: color-mix(in srgb, var(--ink) 17%, transparent);
+  --tint: color-mix(in srgb, var(--accent) 9%, var(--surface));
+}
+header {
+  border-bottom: 1px solid var(--edge);
+  gap: 14px;
+  padding-block: 14px;
+}
+nav {justify-content:flex-start; gap:8px}
+nav a, nav button, footer a, details > a, dialog button, dialog a, .controls button,
+#incidentCSV, #benefitsCSV, #signals button {
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:9px;
+  min-height:42px;
+  padding:9px 15px;
+  border:1px solid var(--edge);
+  border-radius:10px;
+  background:var(--surface);
+  color:var(--ink);
+  text-decoration:none;
+  font-size:14px;
+  font-weight:600;
+  line-height:1.35;
+  box-shadow:0 2px 3px #0b302409;
+}
+header nav {padding:5px;background:var(--bg);border:1px solid var(--edge);border-radius:14px}
+header nav a,header nav button {padding:8px 12px;min-height:38px}
+nav a:hover,nav a[aria-current],footer a:hover,details > a:hover,dialog a:hover,
+#guide-launch {background:var(--tint);border-color:var(--accent);color:var(--accent)}
+nav a.primary,dialog .primary,dialog .primary:hover:not(:disabled) {
+  background:var(--accent);color:var(--surface);border-color:transparent
+}
+nav a.primary:hover {filter:brightness(.9)}
+.hero nav {margin-top:26px}
+.hero nav a {min-height:48px}
+.hero nav a::after,header a[href="simulation.html"]::after {content:"→";font-size:18px}
+nav a[href^="https"]::after,footer a::after,details > a::after {content:"↗"}
+nav a[download]::before {content:"↓";font-size:19px;color:var(--accent)}
+#guide-launch::before {content:"?";border:1.5px solid currentColor;border-radius:50%;width:17px;line-height:17px}
+#guide {width:min(490px,92vw);padding:28px;background:var(--surface);color:var(--ink);border:1px solid var(--edge);border-radius:20px;box-shadow:0 22px 80px #071c3544}
+#guide::backdrop {background:#071e30a6;backdrop-filter:blur(4px)}
+#guide h2 {font-size:1.7rem;line-height:1.18;margin-top:22px}
+#step-count {font-size:13px;font-weight:700;letter-spacing:.06em;color:var(--accent);text-transform:uppercase}
+#step-body {color:var(--muted);margin:14px 0 24px}
+#guide .row {display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+#guide-close {border:0;box-shadow:none;color:var(--muted);padding:6px}
+#guide nav {margin-top:12px}
+#guide nav button {flex:1}
+#guide #step-link {display:flex;background:var(--tint);color:var(--accent)}
+#signals li {margin-bottom:10px}
+footer a {margin:6px}
+@media(min-width:1000px) {
+  header {position:sticky;top:0;z-index:10}
+  html {scroll-padding-top:100px}
+}
+@media(max-width:700px) {
+  header nav {display:grid;width:100%;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}
+  header nav a,header nav button {padding:5px;font-size:12px;min-height:44px}
+  header a[href="simulation.html"]::after {display:none}
+  #guide {padding:20px}
+  .hero nav a,#reports nav a {flex:auto}
+}
+@media(prefers-reduced-motion:no-preference) {
+  nav a,nav button {transition:background .16s,border-color .16s,transform .16s}
+  nav a:hover {transform:translateY(-1px)}
+  #guide[open] {animation:appear .2s ease-out}
+}
+@media print {header,dialog,footer a {display:none}}
+
+@media(min-width:1000px) {
+  #cards {grid-template-columns:repeat(4,minmax(0,1fr))}
+  #dashboard .controls {justify-content:flex-start;align-items:flex-end}
+  #dashboard #export {margin-left:auto}
+}
+@media(min-width:701px) and (max-width:999px) {
+  #cards {grid-template-columns:repeat(2,minmax(0,1fr))}
+}

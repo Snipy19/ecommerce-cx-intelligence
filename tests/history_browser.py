@@ -15,10 +15,26 @@ with sync_playwright() as pw:
     errors = []
     page.on("pageerror", lambda error: errors.append(str(error)))
     page.goto(url)
+    page.wait_for_selector("#guide[open]")
+    page.click("#step-next")
+    assert "drivers" in page.inner_text("#step-title")
+    page.keyboard.press("Escape")
+    page.reload()
     page.wait_for_selector(".card", timeout=12000)
+    assert not page.is_visible("#guide")
+    page.click("#guide-launch")
+    for _ in range(4):
+        page.click("#step-next")
+    assert not page.is_visible("#guide")
+    page.click("a[href='#method']")
+    assert page.locator("#method").evaluate("el => el.open")
+    page.goto(url)
+    page.wait_for_selector(".card")
+    assert not page.is_visible("#guide")
     assert "99,441" in page.locator("#cards").inner_text()
     print("Navigation ms",page.evaluate("performance.getEntriesByType('navigation')[0].duration"))
     if os.getenv("CAPTURE"):
+        page.wait_for_timeout(1200)
         page.screenshot(path="web/overview.png")
     page.select_option("#month","2018-01")
     assert page.locator("#trend div").count()==1

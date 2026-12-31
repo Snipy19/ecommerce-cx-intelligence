@@ -653,3 +653,20 @@ tbody tr:hover { background: #f8fafc; }
 .sidebar[hidden] + .main { margin-left: 0; }
 .nav-list { counter-reset: view; }
 .nav-btn::before { counter-increment: view; content: counter(view, decimal-leading-zero); font-variant-numeric: tabular-nums; }
+
+.history-return {
+  display: block;
+  margin: 14px 0 6px;
+  padding: 12px 14px;
+  border: 1px solid #425871;
+  border-radius: 10px;
+  background: #182a40;
+  color: #e1efff;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 14px;
+}
+.history-return:hover, .history-return:focus-visible {
+  background: #22405c;
+  border-color: #78b8f3;
+}
