@@ -1,42 +1,167 @@
 const $ = id => document.getElementById(id);
-const formatter = new Intl.NumberFormat("en-US");
-const brl = new Intl.NumberFormat("pt-BR", {style:"currency",currency:"BRL"});
-let months = [];
-function selected(){return months.filter(row => !$("month").value || row.month === $("month").value);}
-function render(){
-  const rows = selected();
-  const sum = key => rows.reduce((total,row)=>total+row[key],0);
-  const rate = (a,b) => b ? (100*a/b).toFixed(1)+"%" : "Unavailable";
-  const metrics = [["Orders",formatter.format(sum("orders"))],["Merchandise value",brl.format(sum("merchandise"))],
-    ["Recorded payments",brl.format(sum("payments"))],["Late deliveries",rate(sum("late"),sum("eligible"))],
-    ["Average review",sum("responses")?(sum("scores")/sum("responses")).toFixed(2)+" / 5":"Unavailable"]];
-  $("cards").replaceChildren(...metrics.map(([name,value])=>{
-    const item=document.createElement("article");item.className="card";item.textContent=name;
-    const number=document.createElement("strong");number.textContent=value;item.append(number);return item;
-  }));
-  $("trend").replaceChildren(...rows.map(row=>{
-    const line=document.createElement("div"),bar=document.createElement("meter");
-    bar.max=1;bar.value=row.eligible?row.late/row.eligible:0;bar.setAttribute("aria-label","Late delivery share for "+row.month);
-    line.append(row.month,bar,rate(row.late,row.eligible));return line;
-  }));
-  $("status").textContent=formatter.format(sum("eligible"))+" eligible deliveries in the selected period.";
-}
-$("theme").onclick=()=>document.documentElement.classList.toggle("dark");
-$("month").onchange=render;
-$("export").onclick=()=>{
-  const rows=selected(),keys=Object.keys(rows[0]);
-  const csv=[keys,...rows.map(row=>keys.map(key=>row[key]))].map(values=>values.join(",")).join("\n");
-  const link=document.createElement("a");link.href=URL.createObjectURL(new Blob([csv],{type:"text/csv"}));
-  link.download="olist-monthly.csv";link.click();setTimeout(()=>URL.revokeObjectURL(link.href),1000);
+const number = new Intl.NumberFormat("en-US", {maximumFractionDigits: 2});
+const currency = new Intl.NumberFormat("pt-BR", {style:"currency", currency:"BRL"});
+const rate = (n,d) => d ? (100*n/d).toFixed(2)+"%" : "Unavailable";
+const views = {
+  geography: ["Customer states", "Orders and payment totals by destination state. Late counts use eligible deliveries."],
+  categories: ["Product categories", "Merchandise in BRL and item count by category."],
+  sellers: ["Seller concentration", "Top ten sellers ranked separately each month by merchandise value in BRL."],
+  payments: ["Payment methods", "Sum of payment records by method in BRL, including split payments."],
+  duration: ["Delivery time", "Purchase to delivery in days. P90 is the 90th percentile."],
+  ratings: ["Ratings by delivery outcome", "Review records grouped by score and delivery outcome. Missing delivery evidence is unassessed."],
+  themes: ["Portuguese review themes", "Keyword matches in written feedback. One review may mention several themes. Low ratings are one or two stars."],
+  cohorts: ["Customer retention", "Month is purchase activity, cohort is first delivered purchase month. Retention divides active buyers by the original cohort. Only observed activity appears."],
+  segments: ["Customer segments", "Full history, independent of month. Recency uses days since last delivered purchase. High-value repeat buyers have multiple orders and top-quartile spend."]
 };
+let months = [], details, rows = [], page = 0, sortKey = "", direction = 1;
+const selected = () => months.filter(row => !$("month").value || row.month === $("month").value);
+const sum = key => selected().reduce((total,row) => total + row[key], 0);
+function node(tag, text) {
+  const el = document.createElement(tag);
+  el.textContent = text;
+  return el;
+}
+function scenario() {
+  const share = $("share").valueAsNumber;
+  const spend = $("spend").valueAsNumber;
+  const count = sum("late") * share / 100;
+  $("scenario").textContent = !Number.isFinite(count+spend) || share<0 || share>100 || spend<0
+    ? "Enter a valid spend and a share between 0 and 100%."
+    : count ? number.format(count)+" expected preventions · "+currency.format(spend/count)+" per prevention." : "No expected preventions for these inputs.";
+}
+function render() {
+  const eligible = sum("eligible"), orders = sum("orders"), responses = sum("responses");
+  const metrics = [
+    ["Orders",number.format(orders)],["Merchandise",currency.format(sum("merchandise"))],
+    ["Payments",currency.format(sum("payments"))],["Late deliveries",rate(sum("late"),eligible)],
+    ["Average review",responses ? (sum("scores")/responses).toFixed(2)+" / 5" : "Unavailable"],
+    ["Freight",currency.format(sum("freight"))],["Average order",currency.format(sum("merchandise")/orders)],
+    ["Cancellation rate",rate(sum("canceled"),orders)]
+  ];
+  $("cards").replaceChildren(...metrics.map(([name,value])=>{
+    const item=node("article",name);
+    item.className="card";
+    item.append(node("strong",value));
+    return item;
+  }));
+  $("status").textContent=number.format(eligible)+" eligible deliveries · "+number.format(responses)+" review records";
+  const periods=selected();
+  const previous=months[months.indexOf(periods[0])-1];
+  const peak=periods.filter(r=>r.eligible>=100).sort((a,b)=>b.late/b.eligible-a.late/a.eligible)[0];
+  $("insight").textContent=periods.length===1 && previous?.eligible && eligible
+    ? "Change from "+previous.month+": "+(100*(sum("late")/eligible-previous.late/previous.eligible)).toFixed(2)+" percentage points."
+    : peak ? "Highest late share among months with at least 100 eligible deliveries: "+peak.month+" ("+rate(peak.late,peak.eligible)+"). Inspect state volumes before attributing a cause." : "Limited coverage for this period.";
+  $("trend").replaceChildren(...periods.map(row=>{
+    const line=node("div",""), bar=node("meter","");
+    bar.max=1;
+    bar.value=row.eligible ? row.late/row.eligible : 0;
+    bar.setAttribute("aria-label","Late share for "+row.month);
+    const button=node("button",row.month);
+    button.onclick=()=>{ $("month").value=row.month; update(); };
+    line.append(button,bar,rate(row.late,row.eligible));
+    return line;
+  }));
+  scenario();
+  renderTable();
+}
+function renderTable(){
+  const view=$("dimension").value;
+  const term=$("search").value.trim().toLowerCase();
+  $("definition").textContent=views[view][1];
+  rows=details[view].filter(row=>(!row.month || !$("month").value || row.month===$("month").value)
+    && Object.values(row).join(" ").toLowerCase().includes(term));
+  if(view==="cohorts") rows=rows.map(r=>({...r,retention_pct:100*r.active/r.acquired}));
+  if(view==="geography") rows=rows.map(r=>({...r,late_pct:r.eligible?100*r.late/r.eligible:null}));
+  if(sortKey) rows.sort((a,b)=>direction*String(a[sortKey]).localeCompare(String(b[sortKey]),"en",{numeric:true}));
+  const table=$("table");
+  table.replaceChildren();
+  if(rows.length){
+    const header=table.createTHead().insertRow();
+    for(const key of Object.keys(rows[0])){
+      const th=node("th","");
+      const button=node("button",({sum:"Merchandise BRL",size:"Items"})[key] || key.replaceAll("_"," "));
+      button.onclick=()=>{direction=sortKey===key?-direction:1; sortKey=key; page=0; renderTable();};
+      th.append(button);
+      header.append(th);
+    }
+    const body=table.createTBody();
+    for(const record of rows.slice(page*10,page*10+10)){
+      const tr=body.insertRow();
+      for(const value of Object.values(record)) tr.insertCell().textContent=typeof value==="number"?number.format(value):value??"Unavailable";
+    }
+  }
+  $("back").disabled=page===0;
+  $("next").disabled=(page+1)*10>=rows.length;
+  $("download").disabled=!rows.length;
+  $("page").textContent=rows.length?"Page "+(page+1)+" of "+Math.ceil(rows.length/10):"No matching rows";
+}
+function download(data,name){
+  if(!data.length)return;
+  const quote=value=>'"'+String(value??"").replace(/^[=+@-]/,"'$&").replaceAll('"','""')+'"';
+  const csv=[Object.keys(data[0]),...data.map(Object.values)].map(line=>line.map(quote).join(",")).join("\r\n");
+  const link=document.createElement("a");
+  link.href=URL.createObjectURL(new Blob([csv],{type:"text/csv"}));
+  link.download="olist-"+name+".csv";
+  link.click();
+  setTimeout(()=>URL.revokeObjectURL(link.href),1000);
+}
+function update(){
+  page=0;
+  sortKey="";
+  const url=new URL(location.href);
+  url.search=new URLSearchParams({month:$("month").value,view:$("dimension").value});
+  history.pushState(null,"",url);
+  render();
+}
+function restore(){
+  const params=new URLSearchParams(location.search);
+  $("dimension").value=Object.hasOwn(views,params.get("view"))?params.get("view"):"geography";
+  $("month").value=months.some(row=>row.month===params.get("month"))?params.get("month"):"";
+  $("search").value="";
+  page=0;
+  sortKey="";
+  render();
+}
+function theme(dark){
+  document.documentElement.classList.toggle("dark",dark);
+  $("theme").textContent=dark?"Light mode":"Dark mode";
+}
+try{theme(localStorage.getItem("cx-theme")==="dark");}catch{theme(false);}
+$("theme").onclick=()=>{
+  const dark=!document.documentElement.classList.contains("dark");
+  theme(dark);
+  try{localStorage.setItem("cx-theme",dark?"dark":"light");}catch{}
+};
+async function fetchData(name){
+  const response=await fetch("data/olist-"+name+".json");
+  if(!response.ok)throw Error("Data unavailable");
+  return response.json();
+}
 async function init(){
   try{
-    const response=await fetch("data/olist-monthly.json");
-    if(!response.ok)throw Error("Data unavailable");
-    months=(await response.json()).months;
-    if(!months.length)throw Error("No periods available");
+    const [historyData, breakdowns, model]=await Promise.all(["monthly","breakdowns","delay"].map(fetchData));
+    months=historyData.months;
+    details=breakdowns;
     for(const row of months)$("month").add(new Option(row.month,row.month));
-    render();$("export").disabled=false;
-  }catch(error){$("status").textContent="Historical data could not be loaded. Refresh to retry.";}
+    for(const [key,[label]] of Object.entries(views))$("dimension").add(new Option(label,key));
+    $("quality").textContent=number.format(details.quality.repeat_delivered_buyers)+" of "+number.format(details.quality.delivered_buyers)+" delivered-order customers purchased more than once.";
+    $("model").textContent="Historical risk benchmark: ROC-AUC "+model.roc_auc.toFixed(3)+". The validation threshold produced "+number.format(model.confusion_matrix[0][1])+" false positives on the later test set. Keep it out of automatic routing.";
+    restore();
+    window.onpopstate=restore;
+    $("month").onchange=update;
+    $("dimension").onchange=()=>{$("search").value="";update();};
+    $("search").oninput=()=>{page=0;renderTable();};
+    $("share").oninput=$("spend").oninput=scenario;
+    $("back").onclick=()=>{page--;renderTable();};
+    $("next").onclick=()=>{page++;renderTable();};
+    $("reset").onclick=()=>{$("search").value="";$("month").value="";$("dimension").value="geography";update();};
+    $("export").disabled=false;
+    $("export").onclick=()=>download(selected(),"monthly");
+    $("download").onclick=()=>download(rows,$("dimension").value);
+  }catch{
+    $("status").textContent="Historical data unavailable. Refresh to retry.";
+    document.querySelectorAll("main input,main select,main button").forEach(control=>control.disabled=true);
+  }
 }
 init();
+if(!matchMedia("(prefers-reduced-motion: reduce)").matches) import("./emblem.js");

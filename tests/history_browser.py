@@ -1,0 +1,57 @@
+"""Run with Playwright after installing Chromium or Edge."""
+import os
+from functools import partial
+from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
+from threading import Thread
+
+from playwright.sync_api import sync_playwright
+
+server = ThreadingHTTPServer(("127.0.0.1", 0), partial(SimpleHTTPRequestHandler, directory="web"))
+Thread(target=server.serve_forever, daemon=True).start()
+url = os.getenv("CHECK_URL", f"http://127.0.0.1:{server.server_port}/")
+with sync_playwright() as pw:
+    browser = pw.chromium.launch(channel=os.getenv("BROWSER_CHANNEL","msedge"))
+    page = browser.new_page(viewport={"width":1440,"height":960})
+    errors = []
+    page.on("pageerror", lambda error: errors.append(str(error)))
+    page.goto(url)
+    page.wait_for_selector(".card", timeout=12000)
+    assert "99,441" in page.locator("#cards").inner_text()
+    print("Navigation ms",page.evaluate("performance.getEntriesByType('navigation')[0].duration"))
+    if os.getenv("CAPTURE"):
+        page.screenshot(path="web/overview.png")
+    page.select_option("#month","2018-01")
+    assert page.locator("#trend div").count()==1
+    for option in page.locator("#dimension option").all():
+        page.select_option("#dimension",option.get_attribute("value"))
+        assert page.locator("tbody tr").count()>0
+    page.reload()
+    page.wait_for_selector("tbody tr")
+    assert page.input_value("#dimension")=="segments"
+    page.fill("#search","impossible-value")
+    assert page.is_disabled("#download")
+    page.click("#reset")
+    page.click("#next")
+    page.click("#back")
+    for selector in ["#download","#export","[href$='.xlsx']","[href$='.zip']"]:
+        with page.expect_download() as result:
+            page.click(selector)
+        assert result.value.path().stat().st_size>0
+    page.click("#theme")
+    page.reload()
+    page.wait_for_selector("html.dark")
+    for width in [320,390,768,1024,1440]:
+        page.set_viewport_size({"width":width,"height":900})
+        assert page.evaluate("document.documentElement.scrollWidth<=innerWidth"),width
+    page.click("text=Support simulation")
+    page.wait_for_selector(".js-plotly-plot")
+    page.emulate_media(reduced_motion="reduce")
+    page.goto(url)
+    page.wait_for_selector(".card")
+    assert not page.locator("canvas").count()
+    page.route("**/olist-monthly.json",lambda route:route.abort())
+    page.reload()
+    page.wait_for_selector("#status:has-text('unavailable')")
+    assert not errors, errors
+    browser.close()
+server.shutdown()
