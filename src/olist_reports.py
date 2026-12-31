@@ -1,6 +1,5 @@
 """Publish downloadable Olist Excel and Power BI reports using aggregate inputs."""
 import json
-from pathlib import Path
 from zipfile import ZIP_DEFLATED, ZipFile
 
 import pandas as pd
@@ -46,7 +45,10 @@ def build():
     fields = list(monthly.columns)
     table["columns"] = [{"name":k,"sourceColumn":k,"dataType":"string" if k=="month" else "double"} for k in fields]
     mrows = ["{"+", ".join(json.dumps(v) for v in row)+"}" for row in monthly.itertuples(index=False,name=None)]
-    table["partitions"][0]["source"]["expression"] = ["#table({"+", ".join(map(json.dumps,fields))+"}, {",",\n".join(mrows),"})"]
+    types = ", ".join(field + (" = text" if field=="month" else " = number") for field in fields)
+    table["partitions"][0]["source"]["expression"] = [
+        "#table(type table [" + types + "], {", ",\n".join(mrows), "})"
+    ]
     measures = {"Order count":("SUM(CX[orders])","#,0"),"Late deliveries":("DIVIDE(SUM(CX[late]),SUM(CX[eligible]))","0.0%"),
                 "Review average":("DIVIDE(SUM(CX[scores]),SUM(CX[responses]))","0.00"),"Merchandise BRL":("SUM(CX[merchandise])","#,0.00")}
     table["measures"]=[{"name":k,"expression":v,"formatString":fmt} for k,(v,fmt) in measures.items()]
