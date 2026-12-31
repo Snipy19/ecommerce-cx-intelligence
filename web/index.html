@@ -13,7 +13,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="cx.svg">
 <link rel="stylesheet" href="history.css">
-<script defer src="history.js"></script>
+<script defer src="decisions.js"></script><script defer src="history.js"></script>
 </head>
 <body>
 <header>
@@ -43,9 +43,25 @@
 <button id="download" disabled>Export table</button></div>
 <p id="definition"></p><div class="scroll" tabindex="0" aria-label="Scrollable analysis"><table id="table"></table></div>
 <div class="controls"><button id="back">Previous</button><span id="page" role="status"></span><button id="next">Next</button></div></section>
-<section class="panel"><h2>Delivery pilot calculator</h2><p>Estimate the cost of preventing a late delivery in the selected period. Both inputs are illustrative assumptions.</p>
+<section class="panel"><h2>Ask about this period</h2>
+<label>Evidence question<select id="question">
+<option value="category">Which category led merchandise sales?</option>
+<option value="region">Which customer state had the highest late rate?</option>
+<option value="reviews">How do ratings compare for late and on-time orders?</option>
+<option value="segment">Which segment contributed most over the full history?</option>
+<option value="cancel">What was the cancellation rate?</option>
+<option value="volume">How did the latest month's order volume change?</option>
+</select></label><p id="answer" role="status"></p>
+<p>Calculated locally from Olist aggregates. Use Explore to review the contributing rows.</p></section>
+<section class="panel"><h2>Delivery investigations</h2>
+<p>Unconfirmed historical signals compare the monthly late rate with the preceding three observed months. Watch begins at a 2 percentage point increase and High at 5 points. Minimum volumes are 100 current and 300 baseline deliveries.</p>
+<label>Severity<select id="severity"><option value="">All signals</option><option>High</option><option>Watch</option></select></label>
+<ul id="signals"></ul><button id="incidentCSV" disabled>Download investigations</button></section>
+<section class="panel"><h2>Delivery pilot calculator</h2><p>Estimate the cost of preventing a late delivery in the selected period. The inputs are illustrative assumptions.</p>
 <div class="controls"><label>Preventable share (%) <input type="number" id="share" min="0" max="100" value="10"></label>
-<label>Pilot spend (BRL) <input type="number" min="0" id="spend" value="1000"></label></div><p id="scenario" role="status"></p></section>
+<label>Pilot spend (BRL) <input type="number" min="0" id="spend" value="1000"></label></div><label>Assumed cost per late arrival (BRL)<input id="eventCost" type="number" min="0" value="20"></label>
+<p id="scenario" role="status"></p><h3>Modeled benefits under illustrative assumptions</h3>
+<div id="economics" role="status"></div><button id="benefitsCSV" disabled>Download modeled scenarios</button></section>
 <section class="panel" id="reports"><h2>Historical reports</h2><p>Full-period exports · September 2016 to October 2018 · BRL</p>
 <nav><a href="reports/olist-operations.xlsx" download>Excel workbook</a><a href="reports/olist-powerbi.zip" download>Power BI project</a><button onclick="window.print()">Print view</button></nav></section>
 <details id="method"><summary>Data source, KPI dictionary and limitations</summary>

@@ -13,3 +13,4 @@ Follow-up: rebuilt Olist customer, seller, category, review and geography marts 
 0e26abd adds calibration and operating-point diagnostics. Historical Excel and Power BI project ZIP now build directly from reconciled aggregate exports.
 88d8257 published both historical reports. Edge verified nine analysis views, CSV and report downloads, persistent theme, URL restoration, reduced motion, unavailable data and widths from 320 to 1440 px.
 de59d97 published the interactive dashboard. PR 2 tracks the historical analysis release, data dictionary, metric definitions and deployment checks.
+3800804 documented the release. PR 2 merged at d95a528. Browser tests verified six supported evidence questions, incident and financial exports, and zero-spend ROI handling.
