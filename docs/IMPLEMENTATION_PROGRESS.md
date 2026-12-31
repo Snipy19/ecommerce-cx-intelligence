@@ -8,3 +8,4 @@ dba5939 published the historical importer. The historical default page now rende
 cf55190 published the historical dashboard. Delivery-risk evaluation ran on 25,352 later purchases with a strictly historical training-label cutoff.
 9c68742 published the delay benchmark. The historical preview reached READY on Vercel Hobby. The local mobile smoke check and aggregate regression checks cover the new entry point.
 fc75448 added snapshot regression coverage. PR #1 opened; interview materials prepared from the release evidence.
+Follow-up: rebuilt Olist customer, seller, category, review and geography marts from source. Regression checks reconcile sales, reviews and customer counts.
