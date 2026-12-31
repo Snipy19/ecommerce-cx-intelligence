@@ -62,6 +62,9 @@ function render() {
     return line;
   }));
   scenario();
+  economics();
+  investigation();
+  $("answer").textContent=answerQuestion();
   renderTable();
 }
 function renderTable(){
@@ -72,7 +75,11 @@ function renderTable(){
     && Object.values(row).join(" ").toLowerCase().includes(term));
   if(view==="cohorts") rows=rows.map(r=>({...r,retention_pct:100*r.active/r.acquired}));
   if(view==="geography") rows=rows.map(r=>({...r,late_pct:r.eligible?100*r.late/r.eligible:null}));
-  if(sortKey) rows.sort((a,b)=>direction*String(a[sortKey]).localeCompare(String(b[sortKey]),"en",{numeric:true}));
+  if(sortKey) rows.sort((a,b)=>{
+    const left=a[sortKey], right=b[sortKey];
+    if(left===null || right===null)return Number(left===null)-Number(right===null);
+    return direction*(typeof left==="number" ? left-right : left.localeCompare(right));
+  });
   const table=$("table");
   table.replaceChildren();
   if(rows.length){
@@ -151,10 +158,12 @@ async function init(){
     $("month").onchange=update;
     $("dimension").onchange=()=>{$("search").value="";update();};
     $("search").oninput=()=>{page=0;renderTable();};
-    $("share").oninput=$("spend").oninput=scenario;
+    $("share").oninput=$("spend").oninput=$("eventCost").oninput=()=>{scenario();economics();};
+    $("question").onchange=()=>{$("answer").textContent=answerQuestion();};
+    $("severity").onchange=investigation;
     $("back").onclick=()=>{page--;renderTable();};
     $("next").onclick=()=>{page++;renderTable();};
-    $("reset").onclick=()=>{$("search").value="";$("month").value="";$("dimension").value="geography";update();};
+    $("reset").onclick=()=>{$("severity").value="";$("search").value="";$("month").value="";$("dimension").value="geography";update();};
     $("export").disabled=false;
     $("export").onclick=()=>download(selected(),"monthly");
     $("download").onclick=()=>download(rows,$("dimension").value);

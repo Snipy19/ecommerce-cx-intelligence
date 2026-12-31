@@ -31,9 +31,16 @@ with sync_playwright() as pw:
     page.fill("#search","impossible-value")
     assert page.is_disabled("#download")
     page.click("#reset")
+    for question in page.locator("#question option").all():
+        page.select_option("#question",question.get_attribute("value"))
+        assert page.locator("#answer").inner_text()
+    page.fill("#spend","0")
+    assert "Unavailable" in page.locator("#economics").inner_text()
+    page.fill("#spend","1000")
+    assert page.locator("#signals button").count()
     page.click("#next")
     page.click("#back")
-    for selector in ["#download","#export","[href$='.xlsx']","[href$='.zip']"]:
+    for selector in ["#download","#export","#benefitsCSV","#incidentCSV","[href$='.xlsx']","[href$='.zip']"]:
         with page.expect_download() as result:
             page.click(selector)
         assert result.value.path().stat().st_size>0
