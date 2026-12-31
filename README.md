@@ -117,3 +117,11 @@ These static data previews show the two report views on synthetic data. Power BI
 - [SQL marts](sql/02_cx_marts.sql), [model evaluation](outputs/nlp_eval_metrics.json) and [alert evaluation](outputs/spike_eval_metrics.json)
 
 All customers, policies, incidents and costs are simulated. The post-fix comparison describes programmed recovery. A live pilot would need reviewed incident labels, operational records and observed costs before making a savings claim.
+
+## Historical operations
+
+The [public application](https://ecommerce-cx-intelligence.vercel.app/) opens on Olist. Use Explore for state, category, seller, payment, delivery duration, Portuguese review theme, rating, retention and segment tables. Select a month, share the resulting URL, search rows or export the current table. The calculator uses editable operating assumptions.
+
+[Historical Excel workbook](web/reports/olist-operations.xlsx) · [Power BI project](web/reports/olist-powerbi.zip) · [KPI definitions](docs/KPI_DEFINITIONS.md) · [Data dictionary](docs/DATA_DICTIONARY.md) · [Limitations](docs/DATA_LIMITATIONS.md) · [Business case](docs/BUSINESS_CASE_STUDY.md) · [Testing](docs/TESTING.md) · [Deployment](docs/DEPLOYMENT.md)
+
+![Historical operations dashboard](web/overview.png)
